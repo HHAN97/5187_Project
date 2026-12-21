@@ -1,0 +1,14 @@
+# Python packages for the CSI5187 Google Colab notebooks
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+joblib
+torch
+nltk
+spacy
+sentence-transformers
+
+# Run the notebook setup cells for WordNet, the English POS tagger,
+# en_core_web_sm and all-MiniLM-L6-v2. GloVe files belong in resources/.
