@@ -7,9 +7,10 @@ This project compares six models for detecting ambiguity in English software req
 
 ## How to run
 
-1. Download and extract the repository. Upload the project folder to Google Drive as `My Drive/CSI5187_Final_Project`.
-2. Open the [notebooks](notebooks/) in Google Colab. Run the setup cells to mount Drive and load dependencies. Update `PROJECT_ROOT` if you use a different folder.
-3. Run notebooks 01–02 for preprocessing, 03 for annotation analysis, 04–09 for the models and 10 for comparison. To compare saved predictions without retraining, go directly to notebook 10.
+1. Install the required dependencies using `pip install -r requirements.txt`.
+2. Download and extract the repository. Upload the project folder to Google Drive as `My Drive/CSI5187_Final_Project`.
+3. Open the [notebooks](notebooks/) in Google Colab. Run the setup cells to mount Drive and load dependencies. Update `PROJECT_ROOT` if you use a different folder.
+4. Run notebooks 01–02 for preprocessing, 03 for annotation analysis, 04–09 for the models and 10 for comparison. To compare saved predictions without retraining, go directly to notebook 10.
 
 ## Results
 
@@ -25,7 +26,7 @@ This project compares six models for detecting ambiguity in English software req
 M1 achieved the highest test Macro-F1. Neural scores are averages over three seeds. The ± values show the standard deviation.
 
 ## Files
-
+- [requirements.txt](requirements.txt) — Python dependencies required to run the notebooks.
 - [data/](data/) — Dataset, annotations, splits and linguistic features.
 - [notebooks/](notebooks/) — Colab notebooks for preprocessing, training and evaluation.
 - [resources/](resources/) — Cached GloVe embeddings.
