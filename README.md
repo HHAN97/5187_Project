@@ -33,6 +33,8 @@ M1 achieved the highest test Macro-F1. Neural scores are averages over three see
 
 ## References
 
-- [Fault-Prone SRS dataset on Kaggle](https://www.kaggle.com/datasets/corpus4panwo/fault-prone-srs-dataset)
+- [Fault-Prone SRS Dataset](https://www.kaggle.com/datasets/corpus4panwo/fault-prone-srs-dataset)
 - Muhamad et al. (2023). [Fault-Prone Software Requirements Specification Detection Using Ensemble Learning for Edge/Cloud Applications](https://doi.org/10.3390/app13148368).
-- Abdeahad et al. (2026). [Accurate and robust ambiguity detection in software requirements documents using a GloVe-BiLSTM deep learning framework with data augmentation](https://doi.org/10.1038/s41598-026-48700-2).
+- Abdeahad et al. (2026). [Accurate and Robust Ambiguity Detection in Software Requirements Documents Using a GloVe-BiLSTM Deep Learning Framework with Data Augmentation](https://doi.org/10.1038/s41598-026-48700-2).
+- [spaCy English Language Models](https://spacy.io/models/en)
+- Zhang et al. (2018). [Graph Convolution over Pruned Dependency Trees Improves Relation Extraction](https://aclanthology.org/D18-1244/).
