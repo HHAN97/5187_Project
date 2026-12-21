@@ -1,0 +1,304 @@
+sample_id,normalized_text,true_label,true_class,majority_pred_label,initial_svm_pred_label,predicted_label,predicted_class,is_correct
+3603,"Ability to add, delete, or suspend (for each user-defined time period) and itemize service charges and/or each miscellaneous fees to utility bill.",6,Clean,6,6,2,Syntactic,False
+4592,Ability to track domestic partner benefits status,4,Syntax,6,6,3,Semantic,False
+4392,Ability for employee's leave accruals to adjust as necessary with each employee type change (i.e. part time to full time).,1,Lexical,6,6,2,Syntactic,False
+5411,The system shall automatically filter the Species Habitat form with the selected features.,1,Lexical,6,6,6,Clean,False
+1002,"Info panel shall be required for website and its working behavior (how to operate, assumptions etc.)",5,Pragmatic,6,6,6,Clean,False
+4115,Ability to collect necessary information for generation of Federal 1099s only at year-end (both manually and per IRS approved file).,2,Syntactic,6,6,6,Clean,False
+4806,Zoning Change or Activity Report only by user defined data range,4,Syntax,6,5,5,Pragmatic,False
+6411,The system shall allow the user to create each account.,3,Semantic,6,6,6,Clean,False
+5712,Must contain each easy interface with little to no learning curve.,3,Semantic,6,6,6,Clean,False
+5224,A short movie to set up the storyline of the game and provide information to help the user complete the fraction questions.,1,Lexical,6,6,6,Clean,False
+3076,All 54 actors have to log-on before consuming the functionality. E.g. if each user tries to log in to the web application with each non-existing account then the user must not be logged in. The user shall be notified about log-in failure. Interface calls must use HTTPS using TLS with each strong encryption,3,Semantic,6,6,6,Clean,False
+919,The Problem Work Order shall be each separate display each of which allows the user to enter information about each system problem.,5,Pragmatic,6,3,3,Semantic,False
+2492,View overall ratings for each criteria given to each specific individual/group shall be viewed,6,Clean,6,6,3,Semantic,False
+4715,Ability to exporting work order data and coordinates to GPS for use in field with mobile devices.,2,Syntactic,6,6,6,Clean,False
+900,The GUI shall provide each option each of which allows the system user to issue commands each of which monitor and control opening and closing events.,5,Pragmatic,6,1,1,Lexical,False
+939,"The 27 software in the field shall first identify the its unit when it starts, only by reading the cabinet id.",5,Pragmatic,6,6,6,Clean,False
+6868,Online and offline health survey,4,Syntax,6,6,6,Clean,False
+5680,Show CA Request Details/Show CA Request Details as End-user,6,Clean,6,5,5,Pragmatic,False
+3963,"Small capital expenses (e.g., remodeling)",5,Pragmatic,6,6,6,Clean,False
+4236,Purchase price variances,5,Pragmatic,6,5,2,Syntactic,False
+88,"Users shall be able to reserve books, irrespective of whether or not the requested book is on loan.",2,Syntactic,6,1,1,Lexical,False
+930,The 27 shall monitor each field device sensors.,3,Semantic,6,6,6,Clean,False
+431,"There shall be maximally 100 results displayed. If the result contains more restaurants than what can be displayed on the screen only at one time, the user shall be able to scroll only through them",2,Syntactic,6,6,3,Semantic,False
+1412,The software must retain date and time details and the ID of the user who initially indexed the documents,6,Clean,6,6,2,Syntactic,False
+5241,The user can select either to end the game or return to the main menu via mouse clicks.,1,Lexical,6,4,4,Syntax,False
+801,Get each flights whose arrival and departure times are on time/delayed.,2,Syntactic,6,3,3,Semantic,False
+106,"If each book has not been reserved, each user shall be able to borrow it. ACME University Library Information System SRS Page 12",3,Semantic,6,4,4,Syntax,False
+518,The user shall also over-ride the Default Fares for the Run only by clicking the View/Edit Fares button,6,Clean,6,2,2,Syntactic,False
+6168,"When monitoring each product, each option is given to receive suggestions of similar products, this gives the users each list of cheaper products from each sites each of which are the same or very similar to the original product he requested the monitoring for. This system is executed as follows: Products Data Collection Stage: Checks the product url page if it contains similar products section to be collected Searches in each e-commerce websites with the original product title, the output search results product are collected The output result is each large list of products containing each URL, title, price, image for each product",6,Clean,6,6,5,Pragmatic,False
+3561,Ability for scheduled reports to be emailed to each user.,6,Clean,6,2,2,Syntactic,False
+4998,The system must be quickly accessible only by both managers and chefs.,2,Syntactic,6,6,6,Clean,False
+5987,Allow the user to change the difficulty of the game,4,Syntax,6,6,6,Clean,False
+4445,Ability to view employee's schedule with shift and off day information only at each time.,2,Syntactic,6,6,6,Clean,False
+6403,The system allows User to give feedback about the problem/complain,4,Syntax,6,6,6,Clean,False
+4211,Ability to support two-way and three-way matching of documents.,2,Syntactic,6,6,6,Clean,False
+3962,Ability to accommodate each variety of projects such as:,5,Pragmatic,6,6,6,Clean,False
+4367,"Ability to accumulate earnings and deductions on each weekly, bi-weekly, monthly, quarterly, annual, period, or multi-fiscal year basis.",2,Syntactic,6,3,3,Semantic,False
+6920,The system shall be able to verify username and password of the user before granting access.,6,Clean,6,6,2,Syntactic,False
+5879,The system shall turn off power to each cooking devices in the case of fire alarm.,3,Semantic,6,6,6,Clean,False
+3051,"The 54 Waterway User wants to display the Riverbed Morphology of each certain Bottleneck of the river Danube using one uniform horizontal reference system. The 54 client shows each list with each bottlenecks, sorted only by river-kilometre with the latest survey for this bottleneck. This list can be sorted only by each available fields and it is also possible to change the content, to show each surveys sorted only by date to search one bottleneck with each surveys",5,Pragmatic,6,6,1,Lexical,False
+725,Whiteboard functionality,5,Pragmatic,6,6,6,Clean,False
+5372,The tool shall provide the ability to duplicate spatial and attribute data from one feature/record to each new feature/record.,3,Semantic,6,6,6,Clean,False
+3059,"Display Water Level Description: The 54 Waterway User wants to see the current and historical water level of each gauge. The values were checked with regard to plausibility (see SUC15). To get this information each gauges are displayed in the map showing the latest measured value directly in the map. When clicking in the map on each gauge each chart with the current and historical values is displayed. The time period of the displayed data is adjustable e.g. last days, weeks, month, year or each freely selectable period.",6,Clean,6,1,1,Lexical,False
+5105,Clicking on the total count of Key Indicators shall take user to the each Key Indicators content page under Statistics Section,1,Lexical,6,3,3,Semantic,False
+6703,The system shall allow admin to export the labelling result in excel format,4,Syntax,6,6,6,Clean,False
+6692,The system shall allow the users to submit their labelled tweets provided each of which each the tweets already being labelled,4,Syntax,6,6,6,Clean,False
+458,"When sorting only by restaurant name, specific dish or restaurant type the results shall be ordered alphabetically.",2,Syntactic,6,4,4,Syntax,False
+6585,Profile details for individual institutions can be downloaded in Excel or PDF format,6,Clean,6,6,5,Pragmatic,False
+6689,The system shall notify user if there are un-labelled tweets,4,Syntax,6,6,6,Clean,False
+5698,"The 66 shall provide evaluation of computation resources (CPU, GPU, RAM, etc.) using each common evaluation unit. It shall enable both standard and custom exchange rate for various resources.",1,Lexical,6,6,2,Syntactic,False
+7057,The system shall get notifications about their food status.,1,Lexical,6,6,6,Clean,False
+6423,The system shall display the progress for each group to the user.,3,Semantic,6,6,6,Clean,False
+4836,"Ability to track building systems (e.g. sprinkler systems, elevators, etc.)",5,Pragmatic,6,6,6,Clean,False
+4729,area,5,Pragmatic,6,6,6,Clean,False
+4702,Ability to execute tasks sequentially or in each order.,3,Semantic,6,6,6,Clean,False
+4669,Ability to generate multiple work orders from one service request and maintain tracking of the original service requests.,2,Syntactic,6,6,6,Clean,False
+3019,"All tasks and actions of the 54 System are logged in the 54 Database. The 54 System administrator wants to see each log files divided into the following categories. Performance and Resources: Logging of memory, CPU, disk and network over time. Exceptions and Warnings: Logging of errors and warnings for applications, systems or network devices. User Actions: Logging user access and actions within the system of 54. Interface Metrics: Metrics relating to the interfaces, activities to assess the update rate per country. Errors in data consolidation and processing are also traced and logged.",3,Semantic,6,6,6,Clean,False
+2460,Single available time is scheduled for each presentation. New booking shall overwrite prior booking,6,Clean,6,5,5,Pragmatic,False
+3088,Wizard-type functionality for users allowing to understand the type of licences each of which shall be used for specific content,6,Clean,6,6,4,Syntax,False
+4888,Ability to accommodate sales tax calculations,4,Syntax,6,6,6,Clean,False
+153,"Performance shall mostly likely have to be specified later, once each prototype is available on which performance tests can be run.",5,Pragmatic,6,3,3,Semantic,False
+953,The appropriate Message Digest table shall shall be maintained in non-volatile memory in each system control unit.,6,Clean,6,1,1,Lexical,False
+6765,"The system must display the time table, FAQ or Conference/Seminar Ingo based on the user request only after each user has logged in. Users shall be able to see the requested info .",6,Clean,6,6,1,Lexical,False
+5183,"As the system is provisioned to be built on SharePoint 2013 platform, there is no explicit instruction or requirement on data storage. SharePoint 2013 automatically handles the data manipulating part with SQL Server only at the back end.",1,Lexical,6,6,2,Syntactic,False
+1337,Order details sent via email only after the checkout has completed,6,Clean,6,4,4,Syntax,False
+4459,No limit to number of automatic direct deposit accounts,5,Pragmatic,6,1,1,Lexical,False
+5129,The banner image web part on each surveys page shall be just each image and not clickable. There shall be different images for EN and AR cultures,1,Lexical,6,3,3,Semantic,False
+964,The system shall provide for password aging.,2,Syntactic,6,6,6,Clean,False
+18,"Stakeholder 3: Logistics Manager If no ambulance operators (drivers/medics) are available for each ambulance, then the ambulance is not the nearest available ambulance.",6,Clean,6,6,2,Syntactic,False
+6293,The system shall be able to display the table each of which consists of each list of (FAQ) and Term & Condition.,3,Semantic,6,6,6,Clean,False
+2770,The system is capable of validating street addresses and parcel information only by interfacing with each ESRI GIS system.,6,Clean,6,6,3,Semantic,False
+1392,"Should the required number of sides not be received for each standard document, the software must alert the user and scanner. each override facility must be provided",1,Lexical,6,6,3,Semantic,False
+1345,There is each 30-minute session time out only after which each logged in user shall be logged out automatically,1,Lexical,6,5,5,Pragmatic,False
+4820,System must have conflict resolution features so each of which two different users shall not update each record differently only at the same time.,1,Lexical,6,6,6,Clean,False
+4776,Items demand history report,5,Pragmatic,6,6,4,Syntax,False
+5751,"Map layers shall be grouped into main groups, like Admin Units, Water, Soil and land-use, and Industries and emissions, which further shall be divided into subgroups and sub-subgroups, such as { Water { Surface water { Monitoring stations { River water quality, Lake water quality, Gauging stations, ¦} ¦ } ¦ } ¦ }. This hierarchy invites for each tree-view control as the tool for selecting map layers only by the user.",4,Syntax,6,5,3,Semantic,False
+294,The application shall allow users to open each document from each chosen file.,3,Semantic,6,6,6,Clean,False
+154,"RMS shall be designed to achieve two objectives: · First, RMS shall obviously conform to the requirements specified herein. · Second, RMS shall not very demanding in terms of the hardware and underlying operating system so each of which it can operate efficiently on low-cost machines and, whenever possible, use non-proprietary software.",5,Pragmatic,6,6,6,Clean,False
+5675,Mark Machines each of which didnt inform about its statuses as inactive.,3,Semantic,6,5,5,Pragmatic,False
+5944,MDT shall use each Windows Standard user interface.,6,Clean,6,6,3,Semantic,False
+6856,Identifying the working locations of healthcare workers,4,Syntax,6,6,6,Clean,False
+4688,Ability to track each group of work orders to each project.,3,Semantic,6,6,6,Clean,False
+4346,The software must provide each mechanism for balancing hours input to hours accepted and to be processed.,2,Syntactic,6,6,6,Clean,False
+6604,FDP Administrators designate first primary user for entity,6,Clean,6,6,2,Syntactic,False
+893,The system shall let the use to enter the information about the items into the database for its initial construction and evolution.,5,Pragmatic,6,6,6,Clean,False
+5190,This section states the list of Design (PSD) files missing or not updated for both the Desktop and Small Devices only at the time of writing this document.,3,Semantic,6,1,1,Lexical,False
+2432,Previously cast votes on topics shall be resubmitted. Previous votes shall be displayed and shall be changed.,6,Clean,6,6,5,Pragmatic,False
+4499,Ability to run preliminary payrolls each of which do not update year-to-date balances but simulate the update of year-to-date balances with simulated postings to the general ledger (e.g. each test run).,1,Lexical,6,6,6,Clean,False
+5278,The graphical presentation of fault session history requires Java Applet and web browser with Java enabled.,2,Syntactic,6,3,3,Semantic,False
+4944,The system provides each integrated data warehouse,3,Semantic,6,6,6,Clean,False
+212,"The system shall provide online help, FAQ customer support, and sitemap options for customer support.",2,Syntactic,6,6,6,Clean,False
+51,"The response shall contain more than one line of text, so the presence of ASCII CR or ASCII LF characters does not indicate the end of the response.",2,Syntactic,6,6,6,Clean,False
+1480,close the document as completed,5,Pragmatic,6,6,4,Syntax,False
+5593,Allows to define parameter values for Data Stores as specified only by the Computation Application. This use case can be used dynamically only during computations to change e.g. ways in which the Computation Application interacts with the App user (pauses for data input etc.).,2,Syntactic,6,3,3,Semantic,False
+5448,The tool shall reconcile data each of which has been flagged obsolete (no previous mention of this term) this needs more discussion in section 4.4.,3,Semantic,6,1,1,Lexical,False
+4486,Ability to view and sign up for available training courses o line,2,Syntactic,6,4,4,Syntax,False
+4164,Ability to automatically update the budget with changes/cancellations when each check is cancelled.,3,Semantic,6,6,6,Clean,False
+4617,"Identify reason for leave (i.e. birth of child, own illness, military, FMLA, etc.)",2,Syntactic,6,6,6,Clean,False
+4868,"Provision of error checking and permit validation routines each of which verify each of which each required fees have been paid, contractor licenses are valid, permit has not expired, etc. before an inspection is scheduled.",4,Syntax,6,6,6,Clean,False
+3025,"The 54 Waterway User wants to login to the 54 System. Therefore the user opens the 54 application in each browser window and in sense of each role-based access control the user has to enter login and password in each login page. only after the authentication the 54 client starts, shows the base information and sets the language and the spatial extent stored with the user account. The login page as well as the 54 client pages show each required programme and project logos",3,Semantic,6,1,1,Lexical,False
+4579,Training Module to schedule and track each required training for each employee,2,Syntactic,6,3,3,Semantic,False
+3904,Interfaces with the Work Order system to capture project costs for aggregate / project assets,6,Clean,6,6,4,Syntax,False
+3320,Leverage each of the tools within Excel.,6,Clean,6,6,3,Semantic,False
+5019,The connection between the Database and the System is achieved using ODBC connection available only at hand in Visual Studio 2010.,3,Semantic,6,6,2,Syntactic,False
+6752,"The users along with the course administrators shall be able to upload various types of files (PowerPoint presentation, Portable document format, AV Clips, Spread sheets, Documents, Programs etc.) for others to download/view.",6,Clean,6,2,2,Syntactic,False
+4430,"Ability to comply with INPRS retirement deduction rules each of which require voluntary employee contributions, which are each percentage of gross pay, to be rounded down to the nearest penny.",3,Semantic,6,6,6,Clean,False
+4970,"Ability to sort or rank order data. Ability to modify the data only by applying if then statements, formulas or equations to the data set as part of the analysis process.",1,Lexical,6,6,6,Clean,False
+4819,"System shall have each clear and consistent relationship between tables containing applicant data, project data, permit data, and inspection data.",3,Semantic,6,6,6,Clean,False
+509,"Schedules for individual routes shall be configured in the Back-office system in advance. This schedule shall serve as each template for each the regularly scheduled runs. On each given date, the scheduled run shall become each against which Tickets are sold. The ability to alter the details of each specific Leg (i.e. for each particular date and time) is critical.",1,Lexical,6,6,6,Clean,False
+4720,Ability to move scheduled preventive maintenance when downtime or outages present performance opportunities.,2,Syntactic,6,6,6,Clean,False
+6597,"System shall also be able to send reminders on certain data elements when the data has become out of date (SAM expiration date, Audit date, etc) each list of these data elements shall be developed only by the ECWG and provided to the ECSDWG",6,Clean,6,6,4,Syntax,False
+1552,A sales agent shall be able to use the system in his job only after x days of training.,5,Pragmatic,6,6,6,Clean,False
+5794,The last role can only be taken only by one user (Admin) and Admin cannot remove himself. each users can change their own password only after login.,5,Pragmatic,6,6,2,Syntactic,False
+5488,View the operations which are required to be performed to produce each Part in the Work Order .,3,Semantic,6,1,1,Lexical,False
+1505,"The audit trail must include date and time of each document movements, date, time and user details for each status, indexing and other changes, who accessed the document and when",3,Semantic,6,2,2,Syntactic,False
+4141,Ability to have each unlimited number of detail and description lines per individual invoice transaction.,1,Lexical,6,6,6,Clean,False
+5474,User shall request to update each Work Order. System shall display the Work order,4,Syntax,6,3,3,Semantic,False
+3802,Ability for user to list budget issues only at each level in the hierarchical structure.,6,Clean,6,6,1,Lexical,False
+1307,All code shall be fully documented. Each function shall be commented with pre- and post-conditions. each program files shall include comments concerning authorship and date of last change.,6,Clean,6,6,2,Syntactic,False
+304,"The application shall display the document in each requirements table containing the following columns: ID, Description, Discussion, Links and each column for each custom requirement attribute.",2,Syntactic,6,6,6,Clean,False
+5521,The system shall prompt the product manager for the part description.(This field shall be empty).,1,Lexical,6,6,6,Clean,False
+169,NFR-1. The system shall communicate with the panels only through the Internet using each panels IP or their broadcast IP.,5,Pragmatic,6,6,6,Clean,False
+1042,"Additional features such as, company name, logo, tool assumptions etc. shall be required.",6,Clean,6,6,5,Pragmatic,False
+3808,"Ability to forecast real account balances, revenues and expenditures for the remainder of the year based on historical trends, percentages, or other specified parameters and allows for adjustments to the forecast.",6,Clean,6,6,2,Syntactic,False
+6105,Install and deployment errors must be reported to the user so each of which he is able to handle the problem.,4,Syntax,6,6,6,Clean,False
+6370,The location filter shall display the household categories available for update for this location.,5,Pragmatic,6,6,6,Clean,False
+6273,The system shall allow users to filter and search the list of tax exemption requests.,6,Clean,6,6,3,Semantic,False
+48,A WHOIS server listens on TCP port 43 for requests from WHOIS clients.,2,Syntactic,6,5,5,Pragmatic,False
+3930,"Valuation (orig. cost, acc. depr., book value)",5,Pragmatic,6,6,6,Clean,False
+4695,Ability to generate automatic form letters (notification documents) to notify specified users when preventative maintenance is due.,1,Lexical,6,6,2,Syntactic,False
+6704,The excel generated shall contains experts labelling and the majority result column (majority sentiment labelled for each tweet),4,Syntax,6,6,2,Syntactic,False
+5152,The overview text shall be updateable only by content managers and shall be retrieved from each SharePoint list for overviews in Interactive Tools.,1,Lexical,6,4,4,Syntax,False
+4826,Provide the ability to assess fees and collect payments for planning projects. Fees displayed only during processing shall be determined only by the type of project with only the fees applicable to the project type displayed,2,Syntactic,6,6,4,Syntax,False
+6166,"From the previous step, each option is given to the user to either set each custom criteria for monitoring and tracking each specific product, or let our system choose whatever price range and frequency checks is adequate (Smart Detection). This system works as follows: Takes the product url as input Checks the price with 6 hours interval If each the first 4 checks prices are equal or difference is less than 2%, Increase the frequency checks to 12 hours instead of 6 This process is repeated only until the max frequency checks interval is 60 hours When the frequency checks interval is greater than 40 hours, each 2 small checks 6 hours apart are made randomly within the 40 hours, if the price differs decrease the checks frequency only by half. If the price drops from the original price only by more than 7% ( also dependent on the product price), it fulfills the required condition to send the price drop notification. Another option where it meets the alert condition where the current price this day is the cheapest from the previous 2 weeks or months only by each difference of each min of 4% Register each check time frequency and price in the databases to be displayed as each graph when needed or to be learned from for future checks",6,Clean,6,6,2,Syntactic,False
+5940,MDT shall run in the Microsoft Windows 7 operating system.,1,Lexical,6,6,6,Clean,False
+4075,"Ability to check on the status of each check (e.g., outstanding, voided, cancelled, stale-dated, etc.).",3,Semantic,6,6,6,Clean,False
+5922,The MDT shall keep track of calculated minutia deviations and the associated minutia pairs only during the active session.,6,Clean,6,3,3,Semantic,False
+6329,The user interface shall be intuitive and easy to use,4,Syntax,6,2,2,Syntactic,False
+1440,It must be possible to instigate each search on the software (both online and from storage) for each record or document using each general match or search word,1,Lexical,6,6,6,Clean,False
+5708,"The 66 shall offer as simple means of application definition as possible. Average end-user shall be able to understand the basic control and data flow of the application. Learning to develop the computation application shall not take lots of time and efforts (e.g., one lecture).",3,Semantic,6,6,2,Syntactic,False
+6784,"The system shall be available only at each times, meaning the user can access it using each web browser, only restricted only by the down time of the server on which the system runs.",6,Clean,6,6,3,Semantic,False
+6504,The system shall allow the learner to view details of passing grade for the selected level.,2,Syntactic,6,6,6,Clean,False
+4891,Ability to capture impervious allocation for current and future storm water management,4,Syntax,6,6,6,Clean,False
+4698,Ability to create work orders each of which contain multiple tasks.,3,Semantic,6,6,6,Clean,False
+5161,The links in E-Books content shall point to kindle apps store similar to Mobile Apps content items links.,1,Lexical,6,6,6,Clean,False
+734,Payment for lessons and courses online,5,Pragmatic,6,2,2,Syntactic,False
+1380,Documents (or document windows) must be scaleable to fit each screens size.,3,Semantic,6,6,6,Clean,False
+6595,Data Integrity,5,Pragmatic,6,4,4,Syntax,False
+2530,All the tools used in the development of the 502 software must be available only at least only until the end of 2018.,3,Semantic,6,6,2,Syntactic,False
+2779,"Ability for registered external users to save information, log off, and resume only at each later time.",6,Clean,6,2,2,Syntactic,False
+5888,The system shall space alerts each 15 minutes.,3,Semantic,6,6,6,Clean,False
+1286,"If the user requests to close each window or exit the system only after making uncommitted changes to each screen, the system shall prompt the user to commit or cancel those changes.",3,Semantic,6,6,6,Clean,False
+2582,Ability to identify duplicate permits and cross reference with the same information.,6,Clean,6,6,2,Syntactic,False
+6855,Acquire health worker user information,4,Syntax,6,5,5,Pragmatic,False
+763,There shall be each screen displaying information about product each of which the shop having.,5,Pragmatic,6,3,3,Semantic,False
+3224,Cut and paste capability from data fields and screens to other applications,6,Clean,6,5,5,Pragmatic,False
+4580,Ability to load individual classes and create each course catalogue,3,Semantic,6,5,5,Pragmatic,False
+4351,The software must support one-time payments either taxable or non-taxable.,2,Syntactic,6,6,6,Clean,False
+2517,Uses the Oracle 9i Systems,6,Clean,6,5,5,Pragmatic,False
+4832,Ability to track well and septic information of environmental health permits,5,Pragmatic,6,6,6,Clean,False
+4879,Includes and distinguishes county and state fees.,2,Syntactic,6,6,6,Clean,False
+1112,There shall exist each mechanism (controller) capable of interconnecting modules each of which results in each working emulator.,5,Pragmatic,6,6,6,Clean,False
+5444,The tool shall import each record each of which has been modified in the disconnected database.,1,Lexical,6,6,4,Syntax,False
+4292,Ability to create each unlimited number of user defined fields on each requisition,1,Lexical,6,6,4,Syntax,False
+4050,"Ability to maintain pricing information, quantity breaks, freight terms and shipping information for each vendor.",6,Clean,6,6,2,Syntactic,False
+1501,"The software must be able to store miscellaneous documents which are not part of each case or process with the same capture, storage, retrieval, reporting and printing facilities as the scanned images forming part of each workflow or other process",6,Clean,6,6,1,Lexical,False
+6032,Offers multiple language support for global use.,2,Syntactic,6,6,6,Clean,False
+448,Mobile application - Search only by restaurant type,4,Syntax,6,5,5,Pragmatic,False
+4088,Ability to automatically balance encumbrances in expenditure accounts to control accounts and reserve for encumbrance accounts.,2,Syntactic,6,6,6,Clean,False
+4995,"The System calculates and predicts the amount of usage for specific set days each of which are pre-set only by the user(admin) , it also alerts the user of each impending action to order ingredients before the specific day set only by the user. Therefore the user never has to worry about manually calculating the estimated usage of the ingredients as the System does it for the user",2,Syntactic,6,1,1,Lexical,False
+5174,The services submit CV page shall just have each Services Generic Information web part which shall be configured to display Training information to users along-with links to Statistical Training site.,1,Lexical,6,5,5,Pragmatic,False
+5336,The input to the viewer is the troubleshooting session XML document. Processing The viewer extracts the different events from the troubleshooting session,6,Clean,6,3,3,Semantic,False
+2363,"If the list is incomplete, it is submitted to the Design Project Manager to provide the missing information.",6,Clean,6,6,5,Pragmatic,False
+928,The GUI shall provide each screen for authorized users to change system mode.,2,Syntactic,6,6,6,Clean,False
+6796,"Browse, query, and download individual sampling station data and metadata",4,Syntax,6,6,5,Pragmatic,False
+6627,Students Current Schedule,5,Pragmatic,6,6,6,Clean,False
+4602,"Ability to track turnover data, identifying reasons for turnover (e.g. resignation, transfer, promotions.)",2,Syntactic,6,6,6,Clean,False
+5104,Color of the Key Indicators theme shall be fetched from color codes SharePoint list. For example in the figure above Agriculture and Environment text and the left border of the container is being displayed in its respective RGB color code,4,Syntax,6,2,2,Syntactic,False
+4556,System produces statistical reports reflecting historical EEO data on applicants.,6,Clean,6,5,2,Syntactic,False
+1494,"The software shall feature the availability of pre-set standard paragraphs and phrases in user generated documents and allow the user to email, fax or print these",6,Clean,6,2,2,Syntactic,False
+3944,"Grant Associated Valuation (orig. cost, acc. depr., book value)",5,Pragmatic,6,6,6,Clean,False
+1450,The software shall present each summary line for each document with the option to reveal document images and free text notes each of which shall have been added to the document only during processing,3,Semantic,6,6,6,Clean,False
+4849,Routes certain license/permit only through multiple departments or external agencies for approval. Different license/permit shall need different routing processes.,2,Syntactic,6,6,6,Clean,False
+4862,"Ability to specify levels on inspections to control the sequence, ordering, and dependencies amongst inspections",6,Clean,6,6,4,Syntax,False
+5033,Email sent to public users shall be plain text and shall not be based on each content template.,2,Syntactic,6,3,3,Semantic,False
+3115,Faceted search possibility on the basis of selected elements of the metadata model.,5,Pragmatic,6,6,6,Clean,False
+6496,The system shall allow the learner to answer each given questions.,3,Semantic,6,6,6,Clean,False
+2945,Ability to see the parameters selected for each report generated,6,Clean,6,6,3,Semantic,False
+2394,"Numerous tasks shall be created only by the following: Task Type - shall be one of Brainstorm, Signup, Schedule, Submit or Assessment Task Title Task Description Task Commencement Date Task Completion Date Task Late Submission Date Details specific to individual tasks",2,Syntactic,6,6,5,Pragmatic,False
+2242,"Ability to place each hold each of which can be filled only by one or more formats or editions, as specified only by the patron. For example, each patron could place each hold on ""War and Peace"" each of which could be filled only by each editions of the book, or only by the audiobook, but not only by the DVD.",6,Clean,6,6,1,Lexical,False
+114,Library staff shall be able to access and cancel user suspensions.,2,Syntactic,6,6,1,Lexical,False
+4291,Ability to merge requisitions into single PO to be sent to vendor,6,Clean,6,6,2,Syntactic,False
+515,The system shall consider each Run to be unique if the combination of Time/Vessel/Day is unique.,3,Semantic,6,6,6,Clean,False
+3645,Provide the option for each customer to apply deposits toward final payment.,6,Clean,6,6,3,Semantic,False
+6364,Users with admin or staff privilege are allowed to register new users/ admins/staff,6,Clean,6,6,5,Pragmatic,False
+3925,"property type, location, and their associated cost or replacement value, and accumulated depreciation.",5,Pragmatic,6,6,6,Clean,False
+4176,Ability to void checks only by check number or group of check numbers.,1,Lexical,6,6,6,Clean,False
+1989,unlimited number of temporary record sets,6,Clean,6,6,5,Pragmatic,False
+7002,The robot shall be able to identify and move past each obstacles or walls while cleaning without the need of human help.,6,Clean,6,6,2,Syntactic,False
+4260,Ability to provide for multiple lines of input per individual requisition.,2,Syntactic,6,6,6,Clean,False
+6157,"Product shall be used via each web browser. Each user shall have his own experience, and he must be logged in to the server to access his activities. Hence, first-time users must perform complete registration process. To register to the system, user must specify each information asked only during registration. only after validation, registration shall be completed, and user shall be informed.",6,Clean,6,6,2,Syntactic,False
+1438,All documents must be retrievable only by the selection of one or more identifiers,2,Syntactic,6,6,6,Clean,False
+4923,Tracking of restrictions and hazards associated with each property.,5,Pragmatic,6,6,3,Semantic,False
+1159,"The software shall be accessible via the internet (downloadable, running within each browser, or launched from each browser, etc).",6,Clean,6,6,2,Syntactic,False
+6567,Rank page shall provide users with their rank together with their points,4,Syntax,6,5,5,Pragmatic,False
+512,"The user shall first select each Route from each drop-down list. The system shall display the Standard Schedule as it is currently configured, sorted only by departure time.",5,Pragmatic,6,6,6,Clean,False
+5361,The tool shall run each process each of which uses the configuration found in the application to gather feature metadata information from the selected feature classes and stores this metadata information into the appropriate table.,1,Lexical,6,6,6,Clean,False
+5234,"This component shall display each question, and then wait only until the user chooses each answer.",3,Semantic,6,6,1,Lexical,False
+6383,The system shall migrate each the data for the previous month from the mobile app database on the first of the next month.,3,Semantic,6,6,6,Clean,False
+513,"The user shall first enter each Departure Time and select each Vessel (drop-down), and shall enter the duration of the run in minutes. The next step is to specify the days of the week each of which the run shall occur, using check boxes.",5,Pragmatic,6,6,3,Semantic,False
+4838,Ability to track sub-divisions,5,Pragmatic,6,6,6,Clean,False
+5209,System shall view commenting interface only for the friends shared items.,2,Syntactic,6,6,6,Clean,False
+446,Accepted input for price and destination search,4,Syntax,6,2,2,Syntactic,False
+6874,The system shall check the credentials for verification,4,Syntax,6,6,6,Clean,False
+2954,Supports integration between treasury module and settlement modules,6,Clean,6,6,5,Pragmatic,False
+4054,Ability to maintain each accumulated purchase history for each vendor in system.,6,Clean,6,6,3,Semantic,False
+945,The 27 shall present scheduled command operations to the operator only at the GUI for confirmation prior to executing the command.,2,Syntactic,6,3,3,Semantic,False
+2817,Adequate Financial Controls with granular security,6,Clean,6,6,5,Pragmatic,False
+5725,"The interfaces with other software components or products, including other systems, utility software, databases, and operating systems",2,Syntactic,6,6,6,Clean,False
+737,"Payments list within each selected period, teacher or student.",5,Pragmatic,6,3,3,Semantic,False
+2515,The Interface must no require software each of which is not already installed on the CISE Server,6,Clean,6,3,3,Semantic,False
+3193,Software enhancements provided to other customers shall be made available to the client only at no charge.,6,Clean,6,3,3,Semantic,False
+100,Library users shall be able to borrow books.,6,Clean,6,6,5,Pragmatic,False
+1860,"Have map be able to show quantity of pumpage. Hover over or click each point in the map and see the average rolling 12, peak month, and max month compared to the pumpage of the well. Also get the cumulative quantities for each area you enter manually.",6,Clean,6,6,2,Syntactic,False
+4140,Ability to allow for decentralized payment approval with centralized check printing.,2,Syntactic,6,6,6,Clean,False
+5325,Mining results as described in Processing is stored to tables in the database.,6,Clean,6,6,2,Syntactic,False
+1393,The software shall feature each facility to recognise content on each page and omit blank pages thereby reducing file size,1,Lexical,6,6,6,Clean,False
+5919,The MDT shall present deviation results to the user in the GUI window.,6,Clean,6,3,3,Semantic,False
+6673,"This application also requires each of which the user has access to each Emotiv Epoc+. While using the Emotiv to interact with the application, the Emotiv is attached to the users head. The user shall refrain from exposing the Emotiv to water or similar liquids. They shall also protect it from falls, or rough treatment. Otherwise, the Emotiv is each passive device each of which only collects data from the user, and shall not cause each harm while worn. The device shall need to be re-adjusted periodically as the nodes can cause pain to areas of the head if worn for each long time, since they are applying each slight pressure.",6,Clean,6,6,3,Semantic,False
+2534,"Operating modes The system shall manage the operating mode of the satellite as defined in section 5.5. if not explicitly stated, the functional requirements defined in this section refer to nominal mode.",5,Pragmatic,6,6,6,Clean,False
+2494,A list of each comments given to specific students/groups shall be viewed,3,Semantic,6,6,6,Clean,False
+2689,Ability to apply depreciation to selected features and other buildings,6,Clean,6,5,5,Pragmatic,False
+130,Req(05) The change of the operational status of the resources shall be immediately visible only at each levels higher up in the hierarchy.,3,Semantic,6,5,5,Pragmatic,False
+784,"It shall provide schedule/timetable without each of clashes among faculties, day, time and room each of which must be visible to all.",5,Pragmatic,6,3,3,Semantic,False
+782,System shall connect with the telephone lines.,6,Clean,6,4,4,Syntax,False
+5822,"Corrections to the software only after delivery, which are considered new features, shall be implemented based on negotiations between contractor and developer.",5,Pragmatic,6,2,2,Syntactic,False
+2063,Ability to support each children's catalog using LC annotated card subject headings.,5,Pragmatic,6,6,6,Clean,False
+4574,Ability to track post retirement benefit costs and who is eligible.,2,Syntactic,6,6,6,Clean,False
+5041,This single column content page layout shall be created to achieve the same look and feel for each other page in the website.,1,Lexical,6,3,3,Semantic,False
+2301,Include each system log each of which records on each daily basis how each of many checkouts and renewals occurred only at each terminal per hour.,6,Clean,6,6,3,Semantic,False
+5669,Run benchmarks on randomly selected set of Machines,5,Pragmatic,6,1,1,Lexical,False
+5715,"After in each user name, email address and password, the user can register with our site.",5,Pragmatic,6,3,3,Semantic,False
+1926,Follow District change management standards.,6,Clean,6,6,1,Lexical,False
+2424,Topics shall be assigned to students or groups.,6,Clean,6,5,5,Pragmatic,False
+3669,Utility Type,5,Pragmatic,6,6,6,Clean,False
+4570,Provide for each separate file for terminated employees,3,Semantic,6,2,2,Syntactic,False
+792,CORRECTNESS: The system shall generate each appropriate report about different activities of the lab and shall keep track of each records.,2,Syntactic,6,6,6,Clean,False
+6021,The system shall only run infrequently.,5,Pragmatic,6,6,6,Clean,False
+1111,It shall be possible to re-use emulated components for multiple emulator configurations.,2,Syntactic,6,6,6,Clean,False
+5815,"Export charts and other graphs, including each logo, as PDF or JPG files",3,Semantic,6,2,2,Syntactic,False
+5538,The system must allow users to edit each parts description.,3,Semantic,6,6,6,Clean,False
+4786,Ability to query and/or report on the following parcel characteristics,4,Syntax,6,6,6,Clean,False
+2226,Support inventory processes on mobile devices.,6,Clean,6,5,5,Pragmatic,False
+6676,"Using only each single action, keyboard input can be quite slow. Different keyboard layouts shall need to be implemented and testing to make sure they do not restrict the abilities of the user.",6,Clean,6,6,3,Semantic,False
+3022,Manage System Configuration,5,Pragmatic,6,4,4,Syntax,False
+1133,The system shall allow the administrator to edit/erase user records.,6,Clean,6,6,4,Syntax,False
+1523,The software shall permit the storage of specific documents in each separate structure,6,Clean,6,3,3,Semantic,False
+1441,"The software must be able to gather together relevant documents relating to specific cases, accounts, or other user-definable attributes",2,Syntactic,6,6,6,Clean,False
+5012,The data can be exported to the manager so as to make the system more portable.,2,Syntactic,6,6,6,Clean,False
+3018,Display System Logs,5,Pragmatic,6,6,6,Clean,False
+5597,Stops execution of each running Computation Task. each the computations are aborted and cannot be activated in the future. Appropriate billing for the computations performed so far is calculated.,3,Semantic,6,5,2,Syntactic,False
+4701,Ability to automatically schedule tasks to the assigned trade group only at the first available time slot only after the scheduled start date.,2,Syntactic,6,6,6,Clean,False
+3967,"Ability to classify project costs according to task (i.e., inspection, design).",5,Pragmatic,6,6,6,Clean,False
+452,Mobile application - Free-text search,4,Syntax,6,5,5,Pragmatic,False
+2500,The loading time of each page/interface from the Product Module shall be consistent with the other pages already in 48. Each page/interface shall load in less than 30 seconds.,6,Clean,6,6,3,Semantic,False
+2073,"Allow systemwide and per-user setting of default tab order in search and editing screens. For example, user shall select which search field the cursor is in only at the beginning of each new search",6,Clean,6,6,1,Lexical,False
+6813,The software system must provide each RESTful API for curating data in the database,4,Syntax,6,6,6,Clean,False
+4543,"System tracks whether degrees, licenses and certifications have been verified, the date verified and only by whom.",4,Syntax,6,6,2,Syntactic,False
+4233,Ability to allow the selective inactivation or purging of vendor records only by user-defined criteria.,2,Syntactic,6,6,6,Clean,False
+2434,A list of each possible topics must be viewable,6,Clean,6,6,5,Pragmatic,False
+1364,Responding to requests for information,5,Pragmatic,6,2,2,Syntactic,False
+5031,Emails sent from SharePoint internally shall not be customized and shall be in English.,4,Syntax,6,6,2,Syntactic,False
+4553,System allows inquiry against applicant list.,6,Clean,6,2,2,Syntactic,False
+3863,Ability to view the originating transaction documentation via each document management program for each specific check.,6,Clean,6,6,3,Semantic,False
+5732,"This shall be done via Drupal, with Drupal storing the username, password and email address in the MySQL database with encryption.",2,Syntactic,6,5,3,Semantic,False
+4723,Ability to track facility inventory including:,5,Pragmatic,6,6,6,Clean,False
+4762,Process to transfer issues to GL and to Project module.,2,Syntactic,6,6,6,Clean,False
+5030,All the information except for Eservices shall be stored in SharePoint lists not in SQL Servers.,3,Semantic,6,6,2,Syntactic,False
+4748,Define reorder points per item.,5,Pragmatic,6,6,6,Clean,False
+1160,A request for data or commands submitted only by the operator or from each operators station shall take precedence over requests and submissions only by non-operators.,6,Clean,6,2,2,Syntactic,False
+6234,The system shall have support for blind people (later).,5,Pragmatic,6,6,6,Clean,False
+3365,Ability to generate statements showing activity and beginning and ending balances for any user-defined time period.,6,Clean,6,2,2,Syntactic,False
+7046,The system should be able to display all images fetched from Twitter,3,Semantic,6,6,6,Clean,False
+6713,The system shall allow users to make deposit payment if they have filled up the reservation form,6,Clean,6,5,5,Pragmatic,False
+5159,"The links in InfoGraphics content item shall not navigate the user to each other domain or app store link, but shall actually be downloadable PDF documents.",1,Lexical,6,3,3,Semantic,False
+6036,Questions can be categorized using flags so each of which they can be manipulated more effectively and to show questions on each particular domain only.,3,Semantic,6,5,5,Pragmatic,False
+129,"Req(04) RMS shall provide each option for changing the operational status of the resources· The possible operational statuses of the resources shall be: o Available, when the resource can be mobilized to attend each alert or emergency. each resource is available when: § It has been mobilized § It has completed its mission and returns to base. § When, in the event of each alert, it has been mobilized to take action, but no incident has ma28alized. o Unavailable, when for each reason the resource cannot be mobilized. o On its way to the scene, when the resource has been mobilized to take action and has not yet reached the scene. o only at the scene, when the resource has reached the scene and is taking the action with which it has been charged. Page 18 · The command centre each of which has control over the resources shall be able to change the operational status of the resources. · The operational status of the resources shall differ depending on whether or not the command centre to which they belong has declared each alert or emergency: o If no alert or emergency has been declared, the only possible operational status of the resources is available. o In the event of each alert, the possible operational statuses of the resources are confined to available (at base), available (at the scene) or unavailable. o In the event of each emergency, each operational status is possible.",4,Syntax,6,5,5,Pragmatic,False
+6318,The system shall send email to the donor with information provided only by the user,4,Syntax,6,6,6,Clean,False
+590,Trigger each harvesting job,6,Clean,6,5,5,Pragmatic,False
+4595,Ability to accommodate salary table linked to job/position class.,6,Clean,6,1,1,Lexical,False
+4066,The software must allow checks to be reconciled manually or via cleared check files.,6,Clean,6,2,2,Syntactic,False
+5397,The tool displays selected REGAP layer as each background,4,Syntax,6,3,3,Semantic,False
+5060,Items marked (bold in the following list) and having child menu items as shown below shall have each dropdown arrow along with the text to let user know each of which there are child menu items available for the menu item.,3,Semantic,6,2,2,Syntactic,False
+4261,Ability to provide reports to users and management on requisition status.,2,Syntactic,6,6,6,Clean,False
+5717,The user can accept and reject tasks within this menu.,5,Pragmatic,6,6,3,Semantic,False
+5351,"The system shall prompt the user to set the default values for Wildlife Area Unit, verification source and source type and method.",1,Lexical,6,6,6,Clean,False
+1758,Enable each user to view questions and their corresponding answers,6,Clean,6,6,4,Syntax,False
+6409,The website shall be designed in each way each of which it is easy to do maintenance update,4,Syntax,6,3,3,Semantic,False
+6044,"Performance: checking the fact each of which the system must perform as what each user expects .So in each action-response of the system,there are no immediate delays. In case of opening windows forms, of popping error messages and saving the settings or sessions there is delay much below 2 seconds,In case of opening databases,sorting questions and computing there are no delays and the operation is performed in less than 2 seconds for opening,sorting,computing > 95% of the files. Also when connecting to the server the delay is based on the distance of the 2 systems and the configuration between them so there is high probability each of which there shall be or not each successful connection in less than 20 seconds.",5,Pragmatic,6,6,6,Clean,False
+5709,"This product is designed to run each each system each of which is capable of running Drupal. This covers each wide variety of machines, including operating systems Mac OS X, Windows XP and Vista and Linux. The sole requirement for the user is each web browser (Safari, Firefox or Internet Explorer) with each active internet connection.",5,Pragmatic,6,3,3,Semantic,False
+2468,The current session each of which has been booked shall be viewed. The following details shall appear: Start and End Time of session Date,6,Clean,6,6,4,Syntax,False
+4551,System produces only at least the following reports:Individual applicant profile Vacant position listing List each applicants only by name (show other data elements - user definable) List each applicants only by job code Test / Interview schedule list Unqualified applicants list Qualified applicants list Eligibility extended list Eligibility expired list,6,Clean,6,6,5,Pragmatic,False
+4257,Ability to display multiple account numbers on each line item on requisitions.,3,Semantic,6,6,6,Clean,False

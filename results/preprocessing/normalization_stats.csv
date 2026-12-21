@@ -1,0 +1,7 @@
+metric,count
+Original records,7061
+Whitespace-normalized records,2290
+Empty normalized texts,0
+Unique original texts,6810
+Unique normalized texts,6808
+Unique duplicate keys,6805

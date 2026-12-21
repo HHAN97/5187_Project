@@ -1,0 +1,31 @@
+sample_id,error_frequency,case_type,requirement,label,true_class
+88,3,Lexical False Positive,"Users shall be able to reserve books, irrespective of whether or not the requested book is on loan.",2,Syntactic
+1501,3,Lexical False Positive,"The software must be able to store miscellaneous documents which are not part of each case or process with the same capture, storage, retrieval, reporting and printing facilities as the scanned images forming part of each workflow or other process",6,Clean
+3025,3,Lexical False Positive,"The 54 Waterway User wants to login to the 54 System. Therefore the user opens the 54 application in each browser window and in sense of each role-based access control the user has to enter login and password in each login page. only after  the authentication the 54 client starts, shows the base information and sets the language and the spatial extent stored with the user account. The login page as well as the 54 client pages show each required programme and project logos",3,Semantic
+3051,3,Lexical False Positive,"The 54 Waterway User wants to display the Riverbed Morphology of each certain Bottleneck of the river Danube using one uniform horizontal reference system. The 54 client shows each list with each bottlenecks, sorted only by  river-kilometre with the latest survey for this bottleneck. This list can be sorted only by  each available fields and it is also possible to change the content,  to show each surveys sorted only by  date  to search one bottleneck with each surveys",5,Pragmatic
+4257,3,Lexical False Positive,Ability to display multiple account numbers on each line item on requisitions.,3,Semantic
+4551,3,Lexical False Positive,"System produces only at  least the following reports:Individual applicant profile
+  Vacant position listing
+  List each applicants only by  name (show other data elements - user definable)
+  List each applicants only by  job code
+  Test / Interview schedule list
+  Unqualified applicants list
+  Qualified applicants list
+  Eligibility extended list
+  Eligibility expired list",6,Clean
+4595,3,Lexical False Positive,Ability to accommodate salary table linked to job/position class.,6,Clean
+5389,3,Lexical False Positive,The system loads the species habitat form. The application prompts the user if database and/or feature layers in the MXD document are not connecting properly.,2,Syntactic
+5669,3,Lexical False Positive,Run benchmarks on randomly selected set of Machines,5,Pragmatic
+5692,3,Lexical False Positive,66 shall be able to take into the account the distance (Strength of network connection) between Data Source where data resides and the Computation Node where the computation occurs. The computation shall take place as close as possible to the data source. The same principle shall be used when parallelization is done only by  distributing computations over separate physical nodes  the optimization of overhead for data transmission shall be made.,2,Syntactic
+82,3,Lexical False Negative,"Users shall be notified of the availability of or the need to return each book, to mention but two examples, via webmail (e-mail).",1,Lexical
+702,3,Lexical False Negative,"Sustainability embedded only at  each stage of development. The developers of the NPT shall be mindful of the strategic implications of development choices to the long term sustainability of the NPT in each number of key areas: underlying hardware and software; development tools and frameworks; level of effort for system administrators and portal managers; level of interest and engagement of users, including researchers, data providers and other interested visitors.",1,Lexical
+1345,3,Lexical False Negative,There is each 30-minute session time out only after  which each logged in user shall be logged out automatically,1,Lexical
+1392,3,Lexical False Negative,"Should the required number of sides not be received for each standard document, the software must alert the user and scanner. each override facility must be provided",1,Lexical
+1393,3,Lexical False Negative,The software shall feature each facility to recognise content on each page and omit blank pages thereby reducing file size,1,Lexical
+1464,3,Lexical False Negative,The software must allow the linking of documents with the same reference number,1,Lexical
+4141,3,Lexical False Negative,"Ability to have each unlimited number of detail and description lines per individual invoice
+  transaction.",1,Lexical
+4176,3,Lexical False Negative,Ability to void checks only by  check number or group of check numbers.,1,Lexical
+4292,3,Lexical False Negative,Ability to create each unlimited number of user defined fields on each requisition,1,Lexical
+4499,3,Lexical False Negative,"Ability to run preliminary payrolls each of which  do not update year-to-date balances but simulate the update
+  of year-to-date balances with simulated postings to the general ledger (e.g. each test run).",1,Lexical

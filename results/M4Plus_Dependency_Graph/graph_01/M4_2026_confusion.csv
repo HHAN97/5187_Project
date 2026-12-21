@@ -1,0 +1,7 @@
+,Lexical,Syntactic,Semantic,Syntax,Pragmatic,Clean
+Lexical,29,6,10,2,2,18
+Syntactic,5,30,6,1,4,41
+Semantic,3,5,43,2,4,30
+Syntax,0,3,4,37,7,17
+Pragmatic,5,3,7,2,74,29
+Clean,5,22,20,13,16,495

@@ -1,0 +1,65 @@
+sample_id,requirement,label,class_name
+5744,"Searches shall create tables with each configurable number of Tasks included, much like Google allows each varying number of results. The range shall span from as each of few  as 1 to only up to  100.",1,Lexical
+5769,"Besides plotting raw data as line graphs and bar charts, whenever possible, the webpage shall offer calculation of various statistics. As each minimum, for time-series, average, standard deviation, min, max, N and coefficient of variation (CV %) shall be derived and shown as graphs or tables.",1,Lexical
+67,Users shall be entitled to borrow each books except reference works.,1,Lexical
+6348,The system shall generate advice according to the set of advice provided.,1,Lexical
+268,The customers web browser shall never display each customers password. It shall always be echoed with special characters representing typed characters.,1,Lexical
+135,"Req(10) RMS shall provide each option for defining actions  · The actions are defined as part of each particular incident, except in the event of alerts, where actions can be defined each of which  are not associated with each incident - see Req(04)-. It shall be possible to define each actions for each incident.  · The actions shall be entered as free text. No limits shall be placed on the size of the text to be stored in RMS, as this text shall describe in precise detail what constitutes the action. Alongside the text of the action,",1,Lexical
+5872,Customer shall be able to function the security system only through  traditional interfacing.,1,Lexical
+5115,"The web part shall also include each captcha control for each word verification where only numbers and alphabets shall be allowed. Selecting the option and submitting comment shall reveal captcha for words verification, once the captcha verifies the information shall be saved.",1,Lexical
+969,The system shall shall employ each one-way hash function as each aid to encrypting and maintaining the integrity of the data and software in the field,1,Lexical
+514,"If the user selects each Vessel and Time each of which  already exists in the standard schedule, each message shall be displayed stating: This Run is already defined. shall you like to edit this run, or Add New? Edit/Add New. If user selects Edit, Clicking Add New shall present the existing Run details, with the Day check boxes grayed out (disabled) for the days each of which  the Run is already defined. This could be used to create each Run with unique characteristics on specific Days",1,Lexical
+4214,"Ability to maintain history of each purchasing processes including requisitions and multiple
+  types of purchases.",2,Syntactic
+4506,"System allows for recruiting, tracking, and monitoring of vacancy postings to determine an
+  internal candidate pool.",2,Syntactic
+4768,Capability to review cost history on each items only during  each specific time period.,2,Syntactic
+7031,Manager should be able to add athlete information for registration.,2,Syntactic
+1362,Production of acknowledgements or receipts for correspondence where required,2,Syntactic
+6808,Browse and query watershed metadata only by  theme or location,2,Syntactic
+4088,"Ability to automatically balance encumbrances in expenditure accounts to control accounts
+  and reserve for encumbrance accounts.",2,Syntactic
+10,"The initial requirements call for the program to only be able to work with each single address book only at  each time; therefore, if the user chooses the New or Open menu option, each current address book shall be closed before creating/opening each new one. each later extension shall allow for multiple address books to be open, each with its own window which can be closed separately, with closing the last open window resulting in terminating the program. In this case, New and Open shall result in creating each new window, without affecting the current window.",2,Syntactic
+4274,Ability for requisition to specify multiple delivery dates and locations only by  line item.,2,Syntactic
+801, Get each flights whose arrival and departure times are on time/delayed.,2,Syntactic
+5216,System shall not let administrators to take actions to the complaints each of which  are completed.,3,Semantic
+5277,"Communicates with parse_process stored procedure on the Oracle side. Troubleshooting status information is sent to parse_process. The next physical step for the session is determined only by  parse_process according to the status information. Upon quitting/finishing each fault session, control is turned over the TSS main menu page of the Login component.",3,Semantic
+4154,Ability to enter one-time comments on the check 90 to each single vendor.,3,Semantic
+7020,The system should be able to resolve all the conflicts during real time collaboration,3,Semantic
+2404,Topics shall be added to each brainstorm list.,3,Semantic
+6338,This feature shall give recommendation to user only by  notify them of each tips once each week.,3,Semantic
+5071,End users shall be able to subscribe to SCADs Newsletter. Email address of each user subscribing to SCADs Newsletter shall be saved in each SharePoint List.,3,Semantic
+6,"Additionally, the operator can stop the system only at  each time via the operator desk.",3,Semantic
+5191,All static links and configurable items shall be read from resource or each configuration list.,3,Semantic
+977,The system must allow the scheduled operations only at  each minimum only during  normal operational mode,3,Semantic
+5397,The tool displays selected REGAP layer as each background,4,Syntax
+6257,Able to search idea,4,Syntax
+6905,The system shall send each notification to the patient to remind them of their upcoming appointment,4,Syntax
+4298,Ability to copy line items within each requisition or copy the entire requisition to each new one,4,Syntax
+6326,The system shall allow user to select the date to view the statistic only by  state only at  the specific date,4,Syntax
+4508,Ability to notify the applicant each of which  their application has been received via e-mail.,4,Syntax
+6891,The system shall allow admin to view admin dashboard,4,Syntax
+4937,Ability for residents and contractors to make payment online,4,Syntax
+6885,The system shall auto-deduct the number of inventory used only after  each treatment,4,Syntax
+6914,The system shall be able to use only at  each dental clinics in Malaysia,4,Syntax
+5608,Show Development Shelf,5,Pragmatic
+6790,Modeling support,5,Pragmatic
+2425,Unassign Topic,5,Pragmatic
+6622,Student Authentication/Change PIN,5,Pragmatic
+967,The 27 shall utilize each open architecture each of which  is modular and scaleable.,5,Pragmatic
+5800,Users shall be assisted with tooltips each of which  show when hovering over non-obvious options or concepts,5,Pragmatic
+6788,Database design,5,Pragmatic
+524,Modify each scheduled Leg (specific Route/Date/Time/Vessel),5,Pragmatic
+2064,"Ability to delete each record types singly or via batch processing, with capability to recover or restore deleted data.",5,Pragmatic
+4963,Provides the ability to combine data from each number of source systems,5,Pragmatic
+3975,"Ability to perform flexible budgeting for projects while adhering to the level of
+  budgetary controls established in the General Ledger.",6,Clean
+1921,"A web application is preferred. If ArcMap, has to be able to run in Citrix ArcView.",6,Clean
+3650,Ability to designate each account for lien filing.,6,Clean
+2793,Interfaces To / From State Dept of Revenue - accepts files from DOR in format provided only by  DOR,6,Clean
+1943,"Full integration with Automated materials Handling System (AMH) via SIP2/NCIP2, including ability to change each status types to checked-in status. materials handling via SIP shall result in exactly the same results as manual processes. SIP2 messages currently used only by  AMH include 09, 10, 11, 12, 17, 18, 63, and 64.",6,Clean
+869,2. The Editor selects each author.,6,Clean
+2985,The program must be able to display each specific nodes statistics to the user.,6,Clean
+1074,The system shall conform to HL-7 standards in each data storage and message passing protocols.,6,Clean
+1538,"The system shall allow for on-line product ordering only by  either the customer or the sales agent. For customers, this shall eliminate the current delay between their decision to buy and the placement of the order. This shall reduce the time each sales agent spends on each order only by  x%. The cost to process each order shall be reduced to $y.",6,Clean
+2245,Maintain single hold queue for bibliographic and item level holds. Ability to specify items only by  barcode,6,Clean

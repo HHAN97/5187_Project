@@ -1,0 +1,7 @@
+label,class_name,count,percentage
+1,Lexical,474,6.71
+2,Syntactic,615,8.71
+3,Semantic,614,8.7
+4,Syntax,504,7.14
+5,Pragmatic,834,11.81
+6,Clean,4020,56.93

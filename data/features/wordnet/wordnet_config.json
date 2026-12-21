@@ -1,0 +1,21 @@
+{
+    "wordnet_version": "3.0",
+    "nltk_version": "3.10.4",
+    "feature_names": [
+        "avg_candidate_senses",
+        "polysemy_ratio"
+    ],
+    "number_of_features": 2,
+    "input_column": "normalized_text",
+    "tokenization_pattern": "\\b[A-Za-z]+\\b",
+    "lowercase": true,
+    "stopwords_removed": false,
+    "pos_filtering": false,
+    "morphological_normalization": "WordNet lookup",
+    "unknown_word_sense_count": 0,
+    "normalization": "StandardScaler",
+    "scaler_fit_on": "Original training set only",
+    "train_samples": 4662,
+    "validation_samples": 999,
+    "feature_extraction_time_seconds": 3.4971404240000084
+}

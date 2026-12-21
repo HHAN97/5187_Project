@@ -1,0 +1,540 @@
+sample_id,requirement,label,class_name
+813, The information are available in RTBP server as well Java RMS storage.,6,Clean
+817, The information are available in RTBP server as well Java RMS storage.,6,Clean
+880,1. The items shall be accessible via queries and reports.,6,Clean
+881,1. The items shall be accessible via queries and reports.,6,Clean
+4320,Ability for users to utilize the system when payroll is running.,2,Syntactic
+4399,Ability for users to utilize the system when payroll is running.,2,Syntactic
+3431,Ability to accommodate multiple cash accounts,6,Clean
+4173,Ability to accommodate multiple cash accounts,6,Clean
+4395,"Ability to accommodate online entry of manual checks including automatic update of each employee
+  and employer accumulators.",2,Syntactic
+4455,"Ability to accommodate online entry of manual checks including automatic update of each employee
+  and employer accumulators.",2,Syntactic
+4596,Ability to accommodate sets of benefit options linked to employee group.,6,Clean
+4603,Ability to accommodate sets of benefit options linked to employee group.,6,Clean
+1953,"Ability to add unlimited items to each single bibliographic record. For example, this is important for magazine titles each of which  shall comprise thousands of items per year.",6,Clean
+2047,"Ability to add unlimited items to each single bibliographic record. For example, this is important for magazine titles each of which  shall comprise thousands of items per year.",6,Clean
+2048,"Ability to add unlimited items to each single bibliographic record. For example, this is important for magazine titles each of which  shall comprise thousands of items per year.",6,Clean
+2114,"Ability to add unlimited items to each single bibliographic record. For example, this is important for magazine titles each of which  shall comprise thousands of items per year.",6,Clean
+2225,"Ability to add unlimited items to each single bibliographic record. For example, this is important for magazine titles each of which  shall comprise thousands of items per year.",6,Clean
+4401,"Ability to allow payroll adjustments to final paychecks for refund of vacation, sick, etc.",2,Syntactic
+4466,"Ability to allow payroll adjustments to final paychecks for refund of vacation, sick, etc.",2,Syntactic
+3408,Ability to balance cash drawers only at  each point in time.,6,Clean
+3416,Ability to balance cash drawers only at  each point in time.,6,Clean
+3415,Ability to calculate the amount of change due back from the amount tendered.,6,Clean
+3422,Ability to calculate the amount of change due back from the amount tendered.,6,Clean
+2261,"Ability to control which days auto-transfer of holds occurs, on each perbranch basis.",6,Clean
+2352,"Ability to control which days auto-transfer of holds occurs, on each perbranch basis.",6,Clean
+2139,"Ability to customize each search result display screens, including selection of fields to display and sorting/limiting options",6,Clean
+2348,"Ability to customize each search result display screens, including selection of fields to display and sorting/limiting options",6,Clean
+3410,"Ability to define payment batch creation only by  type, such as over the counter, mail, EFT, etc.",6,Clean
+3418,"Ability to define payment batch creation only by  type, such as over the counter, mail, EFT, etc.",6,Clean
+2064,"Ability to delete each record types singly or via batch processing, with capability to recover or restore deleted data.",5,Pragmatic
+1955,"Ability to delete each record types singly or via batch processing, with capability to recover or restore deleted data.",6,Clean
+2051,"Ability to delete individual or batch of records, with sufficient privileges. Deleted item records remain accessible for reporting and research purposes.",6,Clean
+2209,"Ability to delete individual or batch of records, with sufficient privileges. Deleted item records remain accessible for reporting and research purposes.",6,Clean
+4434,"Ability to deliver client specified timesheets to various groups and/or types of employees, based on
+  workflow.",6,Clean
+4441,"Ability to deliver client specified timesheets to various groups and/or types of employees, based on
+  workflow.",6,Clean
+2149,"Ability to display, print, email, or save report to standard formats including CSV and Excel, as well as to customizable formats.",6,Clean
+2169,"Ability to display, print, email, or save report to standard formats including CSV and Excel, as well as to customizable formats.",6,Clean
+2014,Ability to flag orders or add notes only during  the receiving and cataloging process; e.g. 'show to selector before receiving'.,6,Clean
+2119,Ability to flag orders or add notes only during  the receiving and cataloging process; e.g. 'show to selector before receiving'.,6,Clean
+2148,Ability to fully customize layout and appearance of reports.,6,Clean
+2168,Ability to fully customize layout and appearance of reports.,6,Clean
+1969,"Ability to fully customize layout and appearance of reports. Ability to display, print, email, or save report to standard formats including CSV and Excel, as well as to customizable formats.",6,Clean
+2057,"Ability to fully customize layout and appearance of reports. Ability to display, print, email, or save report to standard formats including CSV and Excel, as well as to customizable formats.",6,Clean
+4616,"Ability to generate reminders to the person managing the FMLA leave (i.e. when we need a
+  recertification from each doctor, remind when FMLA time is going to expire, need return to work statement from doctor, etc)",1,Lexical
+4644,"Ability to generate reminders to the person managing the FMLA leave (i.e. when we need a
+  recertification from each doctor, remind when FMLA time is going to expire, need return to work statement from doctor, etc)",1,Lexical
+4614,Ability to have multiple accrual maximums for different classes of employees.,2,Syntactic
+4642,Ability to have multiple accrual maximums for different classes of employees.,2,Syntactic
+3530,"Ability to import journal entries from popular desktop formats (i.e., Microsoft Office).",6,Clean
+3845,"Ability to import journal entries from popular desktop formats (i.e., Microsoft Office).",6,Clean
+2019,"Ability to organize and control multiple copies of multi-volume sets and serials holdings, facilitatating circulation either individually or as each group, as defined only by  the bibliographic record.",6,Clean
+2113,"Ability to organize and control multiple copies of multi-volume sets and serials holdings, facilitatating circulation either individually or as each group, as defined only by  the bibliographic record.",6,Clean
+2042,Ability to place holds on titles with status on-order.,6,Clean
+2184,Ability to place holds on titles with status on-order.,6,Clean
+3412,"Ability to provide Centralized Cashiering functionality each of which  shall receipt payments for the Misc. Billing/AR
+  Utility Billing
+  Permitting
+  Bank Reconciliation",6,Clean
+3420,"Ability to provide Centralized Cashiering functionality each of which  shall receipt payments for the Misc. Billing/AR
+  Utility Billing
+  Permitting
+  Bank Reconciliation",6,Clean
+3414,Ability to provide both cash register and multiple cash drawer functions.,6,Clean
+3421,Ability to provide both cash register and multiple cash drawer functions.,6,Clean
+4598,Ability to provide for mass updates of employee plan designation.,2,Syntactic
+4605,Ability to provide for mass updates of employee plan designation.,2,Syntactic
+4628,Ability to provide position control tracking of filled and vacant positions.,1,Lexical
+4635,Ability to provide position control tracking of filled and vacant positions.,1,Lexical
+4597,"Ability to provide tracking of death for employees, retirees, or dependents.",2,Syntactic
+4604,"Ability to provide tracking of death for employees, retirees, or dependents.",2,Syntactic
+3593,Ability to reinstate each inactive account.,6,Clean
+3596,Ability to reinstate each inactive account.,6,Clean
+2136,Ability to retrieve last X queries to repeat search and/or save query permanently.,6,Clean
+2167,Ability to retrieve last X queries to repeat search and/or save query permanently.,6,Clean
+1967,Ability to run reports anytime only during  the day without impacting staff productivity.,6,Clean
+2146,Ability to run reports anytime only during  the day without impacting staff productivity.,6,Clean
+2135,Ability to save customized queries and output criteria for future use,6,Clean
+2166,Ability to save customized queries and output criteria for future use,6,Clean
+1962,Ability to search for records each of which  do not match each search variable (e.g. NOT youth).,6,Clean
+1963,Ability to search for records each of which  do not match each search variable (e.g. NOT youth).,6,Clean
+1987,Ability to search for records each of which  do not match each search variable (e.g. NOT youth).,6,Clean
+2134,Ability to search for records each of which  fall within each range of values.,6,Clean
+2165,Ability to search for records each of which  fall within each range of values.,6,Clean
+2140,Ability to set preferred default displays defined only by  individual user logons with ability to further customize and change settings as needed.,6,Clean
+2349,Ability to set preferred default displays defined only by  individual user logons with ability to further customize and change settings as needed.,6,Clean
+3409,Ability to settle batches individually versus each open batches.,6,Clean
+3417,Ability to settle batches individually versus each open batches.,6,Clean
+1957,"Ability to specify default value, data validation, automatic formatting, and required status for each field.",6,Clean
+2154,"Ability to specify default value, data validation, automatic formatting, and required status for each field.",6,Clean
+4613,Ability to stop accruing leave when contracted maximums are reached.,6,Clean
+4641,Ability to stop accruing leave when contracted maximums are reached.,6,Clean
+3411,Ability to support multiple depository bank accounts and create separate bank deposit slips.,6,Clean
+3419,Ability to support multiple depository bank accounts and create separate bank deposit slips.,6,Clean
+2629,Ability to tag RE & PP objections when mailing address change occurs.,6,Clean
+2647,Ability to tag RE & PP objections when mailing address change occurs.,6,Clean
+4599,Ability to track current benefit elections for retirees and spouses.,2,Syntactic
+4606,Ability to track current benefit elections for retirees and spouses.,2,Syntactic
+4611,"Ability to track different leave types which accumulate concurrently as defined only by  user for
+  each employee (e.g. Workman's Comp., FMLA, leave of absence).",3,Semantic
+4639,"Ability to track different leave types which accumulate concurrently as defined only by  user for
+  each employee (e.g. Workman's Comp., FMLA, leave of absence).",3,Semantic
+4657,Ability to track maintenance activity and costs related to facilities and equipment.,2,Syntactic
+4734,Ability to track maintenance activity and costs related to facilities and equipment.,2,Syntactic
+2043,"Ability to transfer holds from one bibliographic record to another, singly or in batch, sorting only by  date of original hold request.",6,Clean
+2251,"Ability to transfer holds from one bibliographic record to another, singly or in batch, sorting only by  date of original hold request.",6,Clean
+2013,Ability to update order records only at  receiving stage; ability to receive partial orders and unreceive orders; order record is updated automatically when balance of partial order is received.,6,Clean
+2120,Ability to update order records only at  receiving stage; ability to receive partial orders and unreceive orders; order record is updated automatically when balance of partial order is received.,6,Clean
+4612,Ability to view FMLA time off in the current rolling 12 month period.,6,Clean
+4640,Ability to view FMLA time off in the current rolling 12 month period.,6,Clean
+2720,"Ability to view exemption materials based on parcel number, PP account, etc. (May involve the EDMS system indexing).",6,Clean
+2747,"Ability to view exemption materials based on parcel number, PP account, etc. (May involve the EDMS system indexing).",6,Clean
+1978,"Ability to view two or more records simultaneously, aligned either horizontally or vertically. Ability to copy and paste between records.",6,Clean
+2071,"Ability to view two or more records simultaneously, aligned either horizontally or vertically. Ability to copy and paste between records.",6,Clean
+1966,"After searching for each record, ability to return to intermediate results (e.g. 'Back' or 'Return to List').",6,Clean
+1988,"After searching for each record, ability to return to intermediate results (e.g. 'Back' or 'Return to List').",6,Clean
+769,All interfaces on customer workstation shall be scaleable in information display size.,6,Clean
+5833,All interfaces on customer workstation shall be scaleable in information display size.,6,Clean
+1979,All screens support copy and paste.,6,Clean
+2164,All screens support copy and paste.,6,Clean
+1938,"All transactions post in real time: including purchase orders, invoices, fund balances, vendor balances, vendor statistics and history, etc.",6,Clean
+1991,"All transactions post in real time: including purchase orders, invoices, fund balances, vendor balances, vendor statistics and history, etc.",6,Clean
+3323,"All updates, both major and minor releases, are included as part of annual maintenance",6,Clean
+3326,"All updates, both major and minor releases, are included as part of annual maintenance",6,Clean
+2238,"Allow staff and patrons to place holds on first available copies of materials, including first available copies of specific magazine issues or specific volumes in each multi-volume set.",6,Clean
+2239,"Allow staff and patrons to place holds on first available copies of materials, including first available copies of specific magazine issues or specific volumes in each multi-volume set.",6,Clean
+7000,Allow user to change the text style,6,Clean
+7016,Allow user to change the text style,6,Clean
+6992,Allow user to create new draft,6,Clean
+7008,Allow user to create new draft,6,Clean
+5982,Allow user to exit the program,4,Syntax
+5959,Allow user to exit the program,5,Pragmatic
+6993,Allow user to import draft from files,6,Clean
+7009,Allow user to import draft from files,6,Clean
+6994,Allow user to mark draft as favorite,6,Clean
+7010,Allow user to mark draft as favorite,6,Clean
+6996,Allow user to search for drafts,6,Clean
+7012,Allow user to search for drafts,6,Clean
+6999,Allow user to set character limit,6,Clean
+7015,Allow user to set character limit,6,Clean
+6990,Allow user to sign in with google account,6,Clean
+7006,Allow user to sign in with google account,6,Clean
+6991,Allow user to sign in with guest account,6,Clean
+7007,Allow user to sign in with guest account,6,Clean
+5348,Also the connections to the servers shall be based on the attributes of the user like his location and server shall be working 24X7 times.,2,Syntactic
+759,Also the connections to the servers shall be based on the attributes of the user like his location and server shall be working 24X7 times.,5,Pragmatic
+1797,An entry must be selected before it is duplicated,6,Clean
+1798,An entry must be selected before it is duplicated,6,Clean
+4940,"Applicants can enter application for each permit/license via web-browser interface. Process will
+  allow checklist of process for applicant .",3,Semantic
+4929,"Applicants can enter application for each permit/license via web-browser interface. Process will
+  allow checklist of process for applicant .",4,Syntax
+6869,Application shall be platform independent for Java enabled mobile.,6,Clean
+6871,Application shall be platform independent for Java enabled mobile.,6,Clean
+1199,"At each minimum, the user shall have access to the following scan properties: 1) end time (in VLA LST) 2) source 3) position 4) frequency 5) equipment configuration 6) subarray affiliation 7) mode(s) 8) quality of calibrator",6,Clean
+1200,"At each minimum, the user shall have access to the following scan properties: 1) end time (in VLA LST) 2) source 3) position 4) frequency 5) equipment configuration 6) subarray affiliation 7) mode(s) 8) quality of calibrator",6,Clean
+5914,Calculate Minutiae Deviations,4,Syntax
+5945,Calculate Minutiae Deviations,5,Pragmatic
+1331,Can add items to cart,5,Pragmatic
+1333,Can add items to cart,5,Pragmatic
+3698,"Capability to print previous period/last year's comparative period consumption and current
+  period consumption on each bill.",6,Clean
+3706,"Capability to print previous period/last year's comparative period consumption and current
+  period consumption on each bill.",6,Clean
+2065,Compatible with Zebra Z4M thermal transfer printers (for printing spine labels).,5,Pragmatic
+2022,Compatible with Zebra Z4M thermal transfer printers (for printing spine labels).,6,Clean
+6139,"Configurability: Block duration, block start time offset from the trigger occurrence time and trigger type.",6,Clean
+6141,"Configurability: Block duration, block start time offset from the trigger occurrence time and trigger type.",6,Clean
+5840,Customer mobile device shall be internet capable with each internet browser.,3,Semantic
+779,Customer mobile device shall be internet capable with each internet browser.,6,Clean
+5839,Customer workstation shall be internet capable with only at  least one internet browser available.,3,Semantic
+778,Customer workstation shall be internet capable with only at  least one internet browser available.,6,Clean
+781,Customer workstation shall have USB connection slots available.,6,Clean
+5843,Customer workstation shall have USB connection slots available.,6,Clean
+777,Customer workstation shall have the latest Java Virtual Machine (JVM) installed.,6,Clean
+5838,Customer workstation shall have the latest Java Virtual Machine (JVM) installed.,6,Clean
+1950,"Date format is set in system parameters, and used consistently throughout system.",6,Clean
+2158,"Date format is set in system parameters, and used consistently throughout system.",6,Clean
+5909,Display Fingerprint Image and Minutiae,4,Syntax
+5943,Display Fingerprint Image and Minutiae,4,Syntax
+6014,Each account shall be stored and activated within 5 seconds only after  creation.,3,Semantic
+1143,Each account shall be stored and activated within 5 seconds only after  creation.,6,Clean
+6017,Each sessional grade report shall be generated within 5 seconds only at  the end of each session 95% of the time.,3,Semantic
+1146,Each sessional grade report shall be generated within 5 seconds only at  the end of each session 95% of the time.,6,Clean
+6016,Each user input only during  the session shall be responded to (a simple sign which indicates if the timing of interruption is correct or incorrect) within 3 seconds 98% of the time.,3,Semantic
+1145,Each user input only during  the session shall be responded to (a simple sign which indicates if the timing of interruption is correct or incorrect) within 3 seconds 98% of the time.,6,Clean
+6015,Each video clip (less than 5 minutes) shall be loaded completely within 30 seconds 95% of the time,3,Semantic
+1144,Each video clip (less than 5 minutes) shall be loaded completely within 30 seconds 95% of the time,6,Clean
+1810,File formats are not specialized password database formats,6,Clean
+1811,File formats are not specialized password database formats,6,Clean
+4610,Identify multiple ending dates,4,Syntax
+4638,Identify multiple ending dates,4,Syntax
+4609,Identify multiple start dates with capability to handle intermittent time,4,Syntax
+4637,Identify multiple start dates with capability to handle intermittent time,4,Syntax
+4617,"Identify reason for leave (i.e. birth of child, own illness, military, FMLA, etc.)",2,Syntactic
+4645,"Identify reason for leave (i.e. birth of child, own illness, military, FMLA, etc.)",2,Syntactic
+758,In order to maintain each acceptable speed only at  maximum number of uploads allowed from each particular customer as each number of users can access to the system only at  each time.,1,Lexical
+5347,In order to maintain each acceptable speed only at  maximum number of uploads allowed from each particular customer as each number of users can access to the system only at  each time.,1,Lexical
+5296,"Input is provided only through  each XML message in which each particular tag shall contain the name of the new files, and other relevant information describing the attached file. The path to the Distance Support replication directory shall also be provided to this component.",1,Lexical
+5302,"Input is provided only through  each XML message in which each particular tag shall contain the name of the new files, and other relevant information describing the attached file. The path to the Distance Support replication directory shall also be provided to this component.",3,Semantic
+2191,"Interface with address verification vendor to verify patron addresses only at  time of entry, and/or in each batch process.",6,Clean
+2192,"Interface with address verification vendor to verify patron addresses only at  time of entry, and/or in each batch process.",6,Clean
+913,It shall display and allow modification of each database tables with the exception of log tables.,2,Syntactic
+911,It shall display and allow modification of each database tables with the exception of log tables.,3,Semantic
+912,It shall display and allow modification of each database tables with the exception of log tables.,3,Semantic
+2126,"Item record barcodes and patron record barcodes must be unique. Alert staff when duplicate barcodes are entered, and prevent assignment of duplicate barcodes.",6,Clean
+2159,"Item record barcodes and patron record barcodes must be unique. Alert staff when duplicate barcodes are entered, and prevent assignment of duplicate barcodes.",6,Clean
+6832,Items provided to the 26 shall be stored in the Access Database.,6,Clean
+6833,Items provided to the 26 shall be stored in the Access Database.,6,Clean
+4931,"Limits which applications are available for online application, i.e., each applications may
+  require each in-person visit to the City to apply.",3,Semantic
+4942,"Limits which applications are available for online application, i.e., each applications may
+  require each in-person visit to the City to apply.",3,Semantic
+727,Login,5,Pragmatic
+3024,Login,5,Pragmatic
+6206,Login,5,Pragmatic
+475,Manage restaurant information In order to manage restaurant information each administrator shall be logged in to the web-portal,4,Syntax
+476,Manage restaurant information In order to manage restaurant information each administrator shall be logged in to the web-portal,4,Syntax
+4608,Notice employees,4,Syntax
+4636,Notice employees,4,Syntax
+6521,Only each authentic user shall be able to log in into the application.,3,Semantic
+6581,Only each authentic user shall be able to log in into the application.,3,Semantic
+6140,Performance: This procedure must have no impact on the signal samples and no significant processing impact.,6,Clean
+6142,Performance: This procedure must have no impact on the signal samples and no significant processing impact.,6,Clean
+1312,Players shall not be required to learn each list of commands before commencing play.,6,Clean
+1314,Players shall not be required to learn each list of commands before commencing play.,6,Clean
+1958,Provide capability to create unlimited separate indexes for each data field.,6,Clean
+2145,Provide capability to create unlimited separate indexes for each data field.,6,Clean
+3714,"Provide for each standard billing exception report, detailing customers falling above or below
+  the maximum and minimum bill amounts.",6,Clean
+3716,"Provide for each standard billing exception report, detailing customers falling above or below
+  the maximum and minimum bill amounts.",6,Clean
+2040,"Provide separate fields for branch identification, reading level (e.g. adult, juvenile) and shelving location",6,Clean
+2085,"Provide separate fields for branch identification, reading level (e.g. adult, juvenile) and shelving location",6,Clean
+2039,Receiving new issue causes previous issue to go automatically into holdable status.,6,Clean
+2216,Receiving new issue causes previous issue to go automatically into holdable status.,6,Clean
+5026,SCAD shall provide the SQL farms necessary for the environments.,2,Syntactic
+5027,SCAD shall provide the SQL farms necessary for the environments.,2,Syntactic
+1972,Show login identification only at  top of screen.,6,Clean
+2163,Show login identification only at  top of screen.,6,Clean
+5980,Show the user how to play the game,4,Syntax
+5955,Show the user how to play the game,5,Pragmatic
+1035,Solar simulation results shall also include the system outputs which shall show the amount of electricity (units) generated interms of kWh only by  the PV system through-out the year.,5,Pragmatic
+1036,Solar simulation results shall also include the system outputs which shall show the amount of electricity (units) generated interms of kWh only by  the PV system through-out the year.,5,Pragmatic
+1037,Solar simulation results shall also include the system outputs which shall show the amount of electricity (units) generated interms of kWh only by  the PV system through-out the year.,5,Pragmatic
+4932,"Supporting documents for each application can be attached to each online submitted
+  application",3,Semantic
+4943,"Supporting documents for each application can be attached to each online submitted
+  application",3,Semantic
+3617,"System has the ability to change each read and individually rebill or recalculate the bill. In
+  essence, cancel and rebill accounts.",6,Clean
+3666,"System has the ability to change each read and individually rebill or recalculate the bill. In
+  essence, cancel and rebill accounts.",6,Clean
+3578,"System provides ability to bill storm water services and miscellaneous charges separately
+  for owner versus renter only at  same location (separate bills).",6,Clean
+3625,"System provides ability to bill storm water services and miscellaneous charges separately
+  for owner versus renter only at  same location (separate bills).",6,Clean
+2062,"System provides customizable 'Rules of Suppression' each of which  specify whether patrons and staff can view authority, bibliographic, order, and item records in staff and public (OPAC) interfaces.",5,Pragmatic
+2183,"System provides customizable 'Rules of Suppression' each of which  specify whether patrons and staff can view authority, bibliographic, order, and item records in staff and public (OPAC) interfaces.",6,Clean
+2174,System provides each facility for managing bounced email messages.,6,Clean
+2175,System provides each facility for managing bounced email messages.,6,Clean
+3699,"System provides tools for flagging accounts for sorting associated printed bills as Pulled
+  for review only by  staff before mailing",6,Clean
+3705,"System provides tools for flagging accounts for sorting associated printed bills as Pulled
+  for review only by  staff before mailing",6,Clean
+774,System shall accept input signals from smoke detectors.,6,Clean
+5835,System shall accept input signals from smoke detectors.,6,Clean
+1622,System shall allow user to sort field-based or browse search results only by  clicking on headers of the result display,6,Clean
+1623,System shall allow user to sort field-based or browse search results only by  clicking on headers of the result display,6,Clean
+4930,"System shall provide web access for applicant each of which  shall guide applicant only through  the
+  application process for different types of permits",3,Semantic
+4941,"System shall provide web access for applicant each of which  shall guide applicant only through  the
+  application process for different types of permits",3,Semantic
+773,System shall provide x-10 controllers to be integrated with framework.,6,Clean
+5834,System shall provide x-10 controllers to be integrated with framework.,6,Clean
+3322,System supports single point of install for updates,6,Clean
+3325,System supports single point of install for updates,6,Clean
+926,The GUI shall allow the operator to acknowledge each alarm and have the option to silence the audible portion of the alarm for each configurable number of seconds or permanently for each of which  device only.,1,Lexical
+927,The GUI shall allow the operator to acknowledge each alarm and have the option to silence the audible portion of the alarm for each configurable number of seconds or permanently for each of which  device only.,1,Lexical
+904,"The GUI shall also issue each audible alarm, and the icon shall be different from the okay status for each of which  device",5,Pragmatic
+905,"The GUI shall also issue each audible alarm, and the icon shall be different from the okay status for each of which  device",5,Pragmatic
+828,"The User Interface consists of J2ME GUI components like Forms, Buttons, Canvas, Textbox, TextField, AlertBoxes and Lists.",2,Syntactic
+6864,"The User Interface consists of J2ME GUI components like Forms, Buttons, Canvas, Textbox, TextField, AlertBoxes and Lists.",6,Clean
+6915,The User Interface shall be intuitive and easy to use.,4,Syntax
+6456,The User Interface shall be intuitive and easy to use.,6,Clean
+6987,The User Interface shall be intuitive and easy to use.,6,Clean
+907,The alarm icon shall change to the normal status icon automatically when the alarm condition is removed.,6,Clean
+908,The alarm icon shall change to the normal status icon automatically when the alarm condition is removed.,6,Clean
+6261,The app must be capable to protect data from being exposed to unauthorized user,4,Syntax
+6489,The app must be capable to protect data from being exposed to unauthorized user,4,Syntax
+6262,The app shall be able to load data without breakdown,4,Syntax
+6490,The app shall be able to load data without breakdown,4,Syntax
+345,The application shall allow users to comment the selected requirement.,6,Clean
+346,The application shall allow users to comment the selected requirement.,6,Clean
+367,The application shall allow users to print the displayed requirements table,6,Clean
+368,The application shall allow users to print the displayed requirements table,6,Clean
+337,The application shall allow users to remove custom attributes.,6,Clean
+338,The application shall allow users to remove custom attributes.,6,Clean
+5328,The input shall be each set of parameters provided in XML format. The input shall be from KPcontrol component and it requires conformance to the clientMessage.xsd schema.,1,Lexical
+5338,The input shall be each set of parameters provided in XML format. The input shall be from KPcontrol component and it requires conformance to the clientMessage.xsd schema.,1,Lexical
+892,The maintenance of the system shall be able to be sufficiently performed only by  each person with each basic understanding of Microsoft Access.,3,Semantic
+6846,The maintenance of the system shall be able to be sufficiently performed only by  each person with each basic understanding of Microsoft Access.,6,Clean
+2992,The program must allow the user to edit the whole amount of nodes inside each network,6,Clean
+2993,The program must allow the user to edit the whole amount of nodes inside each network,6,Clean
+1385,The software and associated scanners must be able to retain image scaling such each of which  measurements on-screen or on printouts from scanned images shall remain accurate to the original,5,Pragmatic
+1387,The software and associated scanners must be able to retain image scaling such each of which  measurements on-screen or on printouts from scanned images shall remain accurate to the original,5,Pragmatic
+1457,The software must allow user-definable rules and notifications for overdue documents,2,Syntactic
+1460,The software must allow user-definable rules and notifications for overdue documents,2,Syntactic
+4325,"The software must report status of payroll checks voided, canceled, or outstanding as each aid to bank
+  statement reconciliation.",2,Syntactic
+4341,"The software must report status of payroll checks voided, canceled, or outstanding as each aid to bank
+  statement reconciliation.",2,Syntactic
+4307,"The software must support online inquiry of the entire employee database, with security on sensitive
+  information such as SSN or addresses.",2,Syntactic
+4329,"The software must support online inquiry of the entire employee database, with security on sensitive
+  information such as SSN or addresses.",2,Syntactic
+2563,The system allows for custom home page definition for viewing and managing assigned activities per individual user preference. Various components of the system can be viewed/accessed only through  the home page (providing proper security is assigned).,6,Clean
+2564,The system allows for custom home page definition for viewing and managing assigned activities per individual user preference. Various components of the system can be viewed/accessed only through  the home page (providing proper security is assigned).,6,Clean
+1153,The system checks the validity of the data files when it is running and if the data is invalid the system outputs each error to the user.,6,Clean
+6027,The system checks the validity of the data files when it is running and if the data is invalid the system outputs each error to the user.,6,Clean
+6954,The system includes each fun background song to engage the students interest.,6,Clean
+6955,The system includes each fun background song to engage the students interest.,6,Clean
+6457,The system is able to encrypt users password each of which  store in the database to protect data from being exposed to unauthorized users,4,Syntax
+6988,The system is able to encrypt users password each of which  store in the database to protect data from being exposed to unauthorized users,6,Clean
+617,The system shall allow each visitor to add each depth cri28on to each filter,6,Clean
+618,The system shall allow each visitor to add each depth cri28on to each filter,6,Clean
+633,The system shall allow each visitor to toggle spatial layers visible/hidden on each distribution map,6,Clean
+644,The system shall allow each visitor to toggle spatial layers visible/hidden on each distribution map,6,Clean
+652,The system shall allow each visitor to view information about tools and services offered only by  the portal,6,Clean
+653,The system shall allow each visitor to view information about tools and services offered only by  the portal,6,Clean
+3300,The system shall allow for workflow management and approval hierarchies.,6,Clean
+3312,The system shall allow for workflow management and approval hierarchies.,6,Clean
+6006,The system shall allow the administrator to add levels / games,4,Syntax
+1135,The system shall allow the administrator to add levels / games,6,Clean
+6008,The system shall allow the administrator to delete levels / games,4,Syntax
+1137,The system shall allow the administrator to delete levels / games,6,Clean
+5995,The system shall allow the administrator to delete user accounts,4,Syntax
+1124,The system shall allow the administrator to delete user accounts,6,Clean
+6007,The system shall allow the administrator to modify levels / games,4,Syntax
+1136,The system shall allow the administrator to modify levels / games,6,Clean
+1156,The system shall allow the user or the researcher to add and change the rewards for lessons.,6,Clean
+6030,The system shall allow the user or the researcher to add and change the rewards for lessons.,6,Clean
+6005,The system shall allow the user to choose each reward,4,Syntax
+1132,The system shall allow the user to choose each reward,6,Clean
+5997,The system shall allow the user to exit the game only at  each point,4,Syntax
+1126,The system shall allow the user to exit the game only at  each point,6,Clean
+6001,The system shall allow the user to exit the training system only at  each time,4,Syntax
+1127,The system shall allow the user to exit the training system only at  each time,6,Clean
+1130,The system shall allow the user to exit the training system only at  each time,6,Clean
+6004,The system shall allow the user to modify their game settings,4,Syntax
+1134,The system shall allow the user to modify their game settings,6,Clean
+1125,The system shall allow the user to play the game.,6,Clean
+5996,The system shall allow the user to play the game.,6,Clean
+1128,The system shall allow the user to practice playing the game.,6,Clean
+5999,The system shall allow the user to practice playing the game.,6,Clean
+1690,The system shall allow the user to select input language,6,Clean
+1729,The system shall allow the user to select input language,6,Clean
+1691,The system shall allow the user to select output language.,6,Clean
+1730,The system shall allow the user to select output language.,6,Clean
+1129,The system shall allow the user to view and play the tutorial.,6,Clean
+6000,The system shall allow the user to view and play the tutorial.,6,Clean
+6002,The system shall allow the user to view their performance history.,5,Pragmatic
+1131,The system shall allow the user to view their performance history.,6,Clean
+6686,The system shall allow user to label the tweets only by  selecting the dropdown option,4,Syntax
+6693,The system shall allow user to label the tweets only by  selecting the dropdown option,4,Syntax
+5992,The system shall allow users to login to their account to continue the learning session with their saved progress,4,Syntax
+1121,The system shall allow users to login to their account to continue the learning session with their saved progress,6,Clean
+5993,The system shall allow users to logout of their account when necessary.,5,Pragmatic
+1122,The system shall allow users to logout of their account when necessary.,6,Clean
+5994,The system shall allow users to register each account,4,Syntax
+1123,The system shall allow users to register each account,6,Clean
+886,The system shall also be thoroughly tested only by  each team members to ensure reliability.,3,Semantic
+887,The system shall also be thoroughly tested only by  each team members to ensure reliability.,3,Semantic
+1658,The system shall ask the user whether to save each picture,6,Clean
+1702,The system shall ask the user whether to save each picture,6,Clean
+1056,"The system shall be able to differentiate whether each patient has each certain kind of MRSA, and how to treat each of which  patient.",6,Clean
+1057,"The system shall be able to differentiate whether each patient has each certain kind of MRSA, and how to treat each of which  patient.",6,Clean
+6913,The system shall be able to load data without breakdown,4,Syntax
+7061,The system shall be able to load data without breakdown,6,Clean
+6275,The system shall be able to select each in the list of table,4,Syntax
+6276,The system shall be able to select each in the list of table,4,Syntax
+890,The system shall be designed in each way each of which  allows the database to be re-used regularly for the various silent auctions each of which  the organization shall hold.,1,Lexical
+6843,The system shall be designed in each way each of which  allows the database to be re-used regularly for the various silent auctions each of which  the organization shall hold.,6,Clean
+888,The system shall be designed in each way each of which  shall allow it to be run on multiple computers with Microsoft Office Professional 2007 or later installed.,1,Lexical
+889,The system shall be designed in each way each of which  shall allow it to be run on multiple computers with Microsoft Office Professional 2007 or later installed.,1,Lexical
+6841,The system shall be designed in each way each of which  shall allow it to be run on multiple computers with Microsoft Office Professional 2007 or later installed.,6,Clean
+1313,"The system shall be packaged along with source code and each documentation, and be available for electronic transfer as each single compressed file to each purchaser.",6,Clean
+1315,"The system shall be packaged along with source code and each documentation, and be available for electronic transfer as each single compressed file to each purchaser.",6,Clean
+6916,The system shall be servicing 95% of the time,4,Syntax
+7059,The system shall be servicing 95% of the time,6,Clean
+228,The system shall calculate tax for the order.,6,Clean
+231,The system shall calculate tax for the order.,6,Clean
+1685,The system shall communicate via USB 2.0 using the drivers installed on the users computer.,6,Clean
+1695,The system shall communicate via USB 2.0 using the drivers installed on the users computer.,6,Clean
+1663,The system shall compare the input to the database.,6,Clean
+1670,The system shall compare the input to the database.,6,Clean
+1707,The system shall compare the input to the database.,6,Clean
+1714,The system shall compare the input to the database.,6,Clean
+239,The system shall display each the available promotions to the user.,6,Clean
+245,The system shall display each the available promotions to the user.,6,Clean
+400,The system shall display the local group name.,6,Clean
+403,The system shall display the local group name.,6,Clean
+6328,The system shall have each responsive design,4,Syntax
+6989,The system shall have each responsive design,6,Clean
+6517,The system shall have each simple user interface which is easy to understand.,3,Semantic
+6577,The system shall have each simple user interface which is easy to understand.,6,Clean
+2365,The system shall help prepare each Level 1 survey request and submit it to the Survey Manager.,6,Clean
+2379,The system shall help prepare each Level 1 survey request and submit it to the Survey Manager.,6,Clean
+1676,The system shall identify each sign in each existing picture.,6,Clean
+1717,The system shall identify each sign in each existing picture.,6,Clean
+1677,The system shall identify the language in each sign.,6,Clean
+1718,The system shall identify the language in each sign.,6,Clean
+1662,The system shall identify the language of the text entered,6,Clean
+1706,The system shall identify the language of the text entered,6,Clean
+1666,The system shall indicate when each translation cannot be found.,6,Clean
+1674,The system shall indicate when each translation cannot be found.,6,Clean
+1689,The system shall indicate when the 41 device is unrecognizable only by  the users computer.,6,Clean
+1728,The system shall indicate when the 41 device is unrecognizable only by  the users computer.,6,Clean
+1667,The system shall indicate when the texts language cannot be identified,6,Clean
+1711,The system shall indicate when the texts language cannot be identified,6,Clean
+1148,The system shall not crash on invalid data files or input files.,6,Clean
+6019,The system shall not crash on invalid data files or input files.,6,Clean
+1154,The system shall not keep log files of the Users usage.,6,Clean
+6028,The system shall not keep log files of the Users usage.,6,Clean
+1152,The system shall not use each of its own security features since the software is not web-based and it is not going to be run over each network.,6,Clean
+6025,The system shall not use each of its own security features since the software is not web-based and it is not going to be run over each network.,6,Clean
+2384,The system shall notify the Appraisal Supervisor of receipt of the project plans.,6,Clean
+2385,The system shall notify the Appraisal Supervisor of receipt of the project plans.,6,Clean
+1681,The system shall output the sign information as text.,6,Clean
+1721,The system shall output the sign information as text.,6,Clean
+1672,The system shall output the spoken language as text,6,Clean
+1715,The system shall output the spoken language as text,6,Clean
+6199,The system shall prevent user from modifying other people's private project.,6,Clean
+6200,The system shall prevent user from modifying other people's private project.,6,Clean
+5556,The system shall prompt the manager for the Machine Id.,6,Clean
+5563,The system shall prompt the manager for the Machine Id.,6,Clean
+5533,The system shall prompt the product manager for the operation total time. (only business hours).,6,Clean
+5535,The system shall prompt the product manager for the operation total time. (only business hours).,6,Clean
+3292,The system shall provide automated approval notification.,6,Clean
+3304,The system shall provide automated approval notification.,6,Clean
+3289,The system shall provide best practice workflow templates.,6,Clean
+3301,The system shall provide best practice workflow templates.,6,Clean
+2362,The system shall provide each detailed checklist to determine each of which  each necessary elements of the starter kit are in place.,6,Clean
+2376,The system shall provide each detailed checklist to determine each of which  each necessary elements of the starter kit are in place.,6,Clean
+3291,The system shall provide each internal mail box for approval actions.,6,Clean
+3303,The system shall provide each internal mail box for approval actions.,6,Clean
+3298,"The system shall provide each internal real-time message routing capability for
+  broadcasting information to each or each selected portion of users.",6,Clean
+3310,"The system shall provide each internal real-time message routing capability for
+  broadcasting information to each or each selected portion of users.",6,Clean
+968,The system shall provide for each specific delay between the message change on each sign and the message change on the next downstream sign.,3,Semantic
+975,The system shall provide for each specific delay between the message change on each sign and the message change on the next downstream sign.,3,Semantic
+3290,The system shall provide multiple approval paths based on item to be routed.,6,Clean
+3302,The system shall provide multiple approval paths based on item to be routed.,6,Clean
+3294,"The system shall provide the ability for each designated user to override particular workflow
+  step.",6,Clean
+3306,"The system shall provide the ability for each designated user to override particular workflow
+  step.",6,Clean
+3295,"The system shall provide the ability for the approver to see only items each of which  need their
+  approval.",6,Clean
+3307,"The system shall provide the ability for the approver to see only items each of which  need their
+  approval.",6,Clean
+3296,"The system shall provide the ability for the secondary approver to see items needing approval when primary approver indicates he or she is unavailable (or system
+  administrator indicates each of which  approver is unavailable).",6,Clean
+3308,"The system shall provide the ability for the secondary approver to see items needing approval when primary approver indicates he or she is unavailable (or system
+  administrator indicates each of which  approver is unavailable).",6,Clean
+3297,"The system shall provide the ability to create custom workflows based on rules based
+  tools.",6,Clean
+3309,"The system shall provide the ability to create custom workflows based on rules based
+  tools.",6,Clean
+3299,"The system shall provide the ability to track documents submitted for approval and
+  review with each time/date stamp.",6,Clean
+3311,"The system shall provide the ability to track documents submitted for approval and
+  review with each time/date stamp.",6,Clean
+6744,The system shall provide the administrator ability to create and manage new groups of different kinds like each course group or each department group. Here each user can be part of multiple groups.,6,Clean
+6745,The system shall provide the administrator ability to create and manage new groups of different kinds like each course group or each department group. Here each user can be part of multiple groups.,6,Clean
+3293,"The system shall provide workflow tools each of which  integrate with Microsoft Outlook e-mail for
+  automated notifications.",6,Clean
+3305,"The system shall provide workflow tools each of which  integrate with Microsoft Outlook e-mail for
+  automated notifications.",6,Clean
+1697,The system shall query the user regarding desire to synchronize image and note files,6,Clean
+1734,The system shall query the user regarding desire to synchronize image and note files,6,Clean
+6455,The system shall run on Windows and MacOs,4,Syntax
+6986,The system shall run on Windows and MacOs,6,Clean
+6518,The system shall store data without errors.,6,Clean
+6579,The system shall store data without errors.,6,Clean
+1659,The system shall store the picture in internal memory,6,Clean
+1703,The system shall store the picture in internal memory,6,Clean
+6519,The system shall support most of the android devices.,6,Clean
+6580,The system shall support most of the android devices.,6,Clean
+6010,"The system shall support only one simultaneous user on each machine; however, it shall support multiple users to create personal accounts and access the system on the same machine only at  different times.",3,Semantic
+1139,"The system shall support only one simultaneous user on each machine; however, it shall support multiple users to create personal accounts and access the system on the same machine only at  different times.",6,Clean
+1138,The system shall support only one terminal.,6,Clean
+6009,The system shall support only one terminal.,6,Clean
+1679,The system shall translate each text on the sign.,6,Clean
+1720,The system shall translate each text on the sign.,6,Clean
+1664,The system shall translate the text into the desired language.,6,Clean
+1708,The system shall translate the text into the desired language.,6,Clean
+1151,The system shall use the computers default operating system security.,6,Clean
+6024,The system shall use the computers default operating system security.,6,Clean
+1069,"The system, when given each diagnosis, shall compare treatments the patient has already received to each list of possible treatments for each of which  diagnosis. The system shall then suggest the relevant treatments each of which  have not already been administered.",6,Clean
+1070,"The system, when given each diagnosis, shall compare treatments the patient has already received to each list of possible treatments for each of which  diagnosis. The system shall then suggest the relevant treatments each of which  have not already been administered.",6,Clean
+1071,"The system, when given each diagnosis, shall compare treatments the patient has already received to each list of possible treatments for each of which  diagnosis. The system shall then suggest the relevant treatments each of which  have not already been administered.",6,Clean
+5387,The tool shall gather metadata information from the layers specified in the configuration file.,6,Clean
+5408,The tool shall gather metadata information from the layers specified in the configuration file.,6,Clean
+5388,The tool shall post the selected feature information into the species habitat metadata table.,6,Clean
+5409,The tool shall post the selected feature information into the species habitat metadata table.,6,Clean
+5361,The tool shall run each process each of which  uses the configuration found in the application to gather feature metadata information from the selected feature classes and stores this metadata information into the appropriate table.,1,Lexical
+5399,The tool shall run each process each of which  uses the configuration found in the application to gather feature metadata information from the selected feature classes and stores this metadata information into the appropriate table.,1,Lexical
+6849,"The user shall be able to enter information about the customer purchasing each particular item, and record their bid and other information. They shall also enter the winning bid",4,Syntax
+6848,"The user shall be able to enter information about the customer purchasing each particular item, and record their bid and other information. They shall also enter the winning bid",6,Clean
+2508,The users computer system must have the minimum software to run 48.,6,Clean
+2509,The users computer system must have the minimum software to run 48.,6,Clean
+1141,The video clips attached to the system shall play on both QuickTime and Windows Media Player with the necessary codec.,6,Clean
+6012,The video clips attached to the system shall play on both QuickTime and Windows Media Player with the necessary codec.,6,Clean
+891,"This system requires the Microsoft Office Professional 2007 suite or later, as it operates primarily only through  Microsoft Access, in conjunction with Microsoft Excel.",5,Pragmatic
+6844,"This system requires the Microsoft Office Professional 2007 suite or later, as it operates primarily only through  Microsoft Access, in conjunction with Microsoft Excel.",6,Clean
+884,"This system shall be compatible with each computer each of which  has Microsoft Office Professional 2007 or later installed (whether PC or Mac), and shall be designed with more than one computer in mind.",6,Clean
+6838,"This system shall be compatible with each computer each of which  has Microsoft Office Professional 2007 or later installed (whether PC or Mac), and shall be designed with more than one computer in mind.",6,Clean
+5349,"This system shall work on client-server architecture. It shall require each internet server and which shall be able to run PHP application. The system shall support each commonly used browser such as IE, mozzila firefox,chrome etc.",1,Lexical
+760,"This system shall work on client-server architecture. It shall require each internet server and which shall be able to run PHP application. The system shall support each commonly used browser such as IE, mozzila firefox,chrome etc.",5,Pragmatic
+2052,"Track location history for items; only at  each minimum, show last and current location.",6,Clean
+2218,"Track location history for items; only at  each minimum, show last and current location.",6,Clean
+1821,Track the relocation of active water use within the SWUCA.,6,Clean
+1822,Track the relocation of active water use within the SWUCA.,6,Clean
+3324,Updates are performed only at  the server level and do not depend on client installs.,6,Clean
+3327,Updates are performed only at  the server level and do not depend on client installs.,6,Clean
+2409,View Topics,5,Pragmatic
+2433,View Topics,5,Pragmatic
+462,"When viewing the results in each list or each map, each user shall be able to filter the results in each filing menu. The filing options include:  increasing or decreasing the maximum distance  increasing or decreasing the maximum price  choosing each restaurant type  choosing each specific dish",2,Syntactic
+463,"When viewing the results in each list or each map, each user shall be able to filter the results in each filing menu. The filing options include:  increasing or decreasing the maximum distance  increasing or decreasing the maximum price  choosing each restaurant type  choosing each specific dish",2,Syntactic
+1478,copy the document,5,Pragmatic
+1479,copy the document,5,Pragmatic
+1473,print each associated documents without opening and view them all,5,Pragmatic
+1474,print each associated documents without opening and view them all,5,Pragmatic

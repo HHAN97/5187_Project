@@ -1,0 +1,8 @@
+class_name,Original,Cleaned,Modeling,Train,Validation,Test,Human Review
+Lexical,474,463,446,312,67,67,17
+Syntactic,615,597,580,406,87,87,17
+Semantic,614,593,576,403,86,87,17
+Syntax,504,474,457,320,69,68,17
+Pragmatic,834,812,796,557,119,120,16
+Clean,4020,3822,3806,2664,571,571,16
+Total,7061,6761,6661,4662,999,1000,100

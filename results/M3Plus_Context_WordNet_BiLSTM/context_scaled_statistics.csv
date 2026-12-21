@@ -1,0 +1,5 @@
+,Train Mean,Train Std,Validation Mean,Validation Std
+mean_margin_uncertainty,-9.652833e-09,0.99806756,0.039799143,0.92880327
+max_margin_uncertainty,-4.2894377e-09,0.99806696,-0.01621649,0.9616395
+mean_sense_entropy,-5.753344e-09,0.9980676,0.057298798,0.9128149
+max_sense_entropy,6.2631544e-09,0.9980668,0.028134631,0.90464294

@@ -1,0 +1,7 @@
+comparison,level,agreement_pct,cohen_kappa,kappa_ci_low,kappa_ci_high,interpretation
+Xiangrong vs. Hanley,Six classes,71.0,0.6462983290645201,0.531610148956995,0.7453974494804506,Substantial
+Xiangrong vs. Hanley,Ambiguous vs. Clean,86.0,0.6450304259634888,0.4614702345159351,0.801980198019802,Substantial
+Xiangrong vs. Original labels,Six classes,69.0,0.628520071899341,0.5195166330574237,0.7340224356827737,Substantial
+Xiangrong vs. Original labels,Ambiguous vs. Clean,88.0,0.6437054631828978,0.46153628117913836,0.8059920675845236,Substantial
+Hanley vs. Original labels,Six classes,70.0,0.6405463695183321,0.5246977536354931,0.7455809825401224,Substantial
+Hanley vs. Original labels,Ambiguous vs. Clean,76.0,0.31506849315068497,0.09462785440340112,0.5076943005181347,Fair

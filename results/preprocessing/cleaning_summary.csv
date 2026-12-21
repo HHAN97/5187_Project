@@ -1,0 +1,6 @@
+stage,count
+Original dataset,7061
+Empty records removed,0
+Conflicting records isolated,93
+Consistent duplicates removed,207
+Remaining records,6761

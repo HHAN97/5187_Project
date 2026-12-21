@@ -1,0 +1,7 @@
+true_class,Lexical,Syntactic,Semantic,Syntax,Pragmatic,Clean
+Lexical,36,4,5,4,2,16
+Syntactic,3,35,9,3,2,35
+Semantic,5,9,39,1,4,29
+Syntax,0,6,5,35,7,15
+Pragmatic,4,5,10,4,66,31
+Clean,9,26,20,9,21,486

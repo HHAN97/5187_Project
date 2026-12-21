@@ -1,0 +1,7 @@
+{
+    "C": 1.0,
+    "class_weight": null,
+    "max_iter": 10000,
+    "dual": "auto",
+    "random_state": 42
+}

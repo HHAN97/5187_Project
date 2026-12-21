@@ -1,0 +1,638 @@
+sample_id,normalized_text,label,baseline,seed,previous,dependency,outcome
+4392,Ability for employee's leave accruals to adjust as necessary with each employee type change (i.e. part time to full time).,1,M4,42,1,2,Introduced
+4962,Provides extensive documentation and online help functions,5,M4,42,5,6,Introduced
+6664,"Using each on-screen keyboard, the user is able to fill in text, with completion suggestions being outputted to the screen when text is entered.",6,M4,42,3,6,Corrected
+1,The general purpose of the steam boiler system is to ensure each safe operation of the steam boiler.,3,M4,42,3,2,Introduced
+2977,The program must allow the user to create each network from random data,6,M4,42,6,4,Introduced
+4715,Ability to exporting work order data and coordinates to GPS for use in field with mobile devices.,2,M4,42,6,2,Corrected
+900,The GUI shall provide each option each of which allows the system user to issue commands each of which monitor and control opening and closing events.,5,M4,42,5,1,Introduced
+939,"The 27 software in the field shall first identify the its unit when it starts, only by reading the cabinet id.",5,M4,42,6,5,Corrected
+431,"There shall be maximally 100 results displayed. If the result contains more restaurants than what can be displayed on the screen only at one time, the user shall be able to scroll only through them",2,M4,42,5,2,Corrected
+1412,The software must retain date and time details and the ID of the user who initially indexed the documents,6,M4,42,6,2,Introduced
+1839,Should allow comparison to adjacent districts GIS layers to permit GIS layer to access adjacent data.,6,M4,42,5,6,Corrected
+269,The customers web browser shall never display each customers credit card number only after retrieving from the database. It shall always be shown with just the last 4 digits of the credit card number.,1,M4,42,1,5,Introduced
+4772,Account distribution summary,5,M4,42,5,6,Introduced
+1482,The software must permit the display of multiple pages and documents simultaneously,6,M4,42,6,4,Introduced
+5372,The tool shall provide the ability to duplicate spatial and attribute data from one feature/record to each new feature/record.,3,M4,42,3,1,Introduced
+5105,Clicking on the total count of Key Indicators shall take user to the each Key Indicators content page under Statistics Section,1,M4,42,3,1,Corrected
+6703,The system shall allow admin to export the labelling result in excel format,4,M4,42,6,4,Corrected
+5698,"The 66 shall provide evaluation of computation resources (CPU, GPU, RAM, etc.) using each common evaluation unit. It shall enable both standard and custom exchange rate for various resources.",1,M4,42,3,1,Corrected
+4836,"Ability to track building systems (e.g. sprinkler systems, elevators, etc.)",5,M4,42,6,5,Corrected
+5196,For data input forms; send button shall be disabled to prevent user from submitting same request multiple times. only after confirmation message button shall be enabled again and each form fields shall be reset.,1,M4,42,3,1,Corrected
+953,The appropriate Message Digest table shall shall be maintained in non-volatile memory in each system control unit.,6,M4,42,3,6,Corrected
+4347,The software must provide ongoing attendance analysis per employee to include the following for each pay period and year-to-date:Paid absences - hours and types Unpaid absences - hours and types,2,M4,42,6,2,Corrected
+6765,"The system must display the time table, FAQ or Conference/Seminar Ingo based on the user request only after each user has logged in. Users shall be able to see the requested info .",6,M4,42,3,6,Corrected
+6394,"The system shall allow Admin, Manager and User to login into the system",4,M4,42,4,6,Introduced
+4026,Narrative fields for miscellaneous information,6,M4,42,5,6,Corrected
+5098,Primary purpose of the SCAD website is to give end user statistical information. Theme links on the Home Page and Statistics section provide direct access to this information only by using 2 level child menu items implementation.,1,M4,42,2,1,Corrected
+2718,Ability to value exempt parcel for informational purposes,6,M4,42,6,2,Introduced
+6293,The system shall be able to display the table each of which consists of each list of (FAQ) and Term & Condition.,3,M4,42,3,6,Introduced
+5090,Banner shall be clickable and clicking on the current image hyper link shall navigate user to the respective link,4,M4,42,4,5,Introduced
+6856,Identifying the working locations of healthcare workers,4,M4,42,6,4,Corrected
+4688,Ability to track each group of work orders to each project.,3,M4,42,6,3,Corrected
+6226,Client shall be able to render the scene only at at least 30 FPS,4,M4,42,6,4,Corrected
+4346,The software must provide each mechanism for balancing hours input to hours accepted and to be processed.,2,M4,42,3,2,Corrected
+4567,"Ability to record and track the items each of which have been assigned to each employee (i.e., keys, cell phones, pagers, ID cards, parking passes, key cards, etc.).",6,M4,42,1,6,Corrected
+51,"The response shall contain more than one line of text, so the presence of ASCII CR or ASCII LF characters does not indicate the end of the response.",2,M4,42,2,6,Introduced
+4164,Ability to automatically update the budget with changes/cancellations when each check is cancelled.,3,M4,42,3,6,Introduced
+1922,"If toolbars are written, must be in .dll format.",6,M4,42,5,6,Corrected
+5019,The connection between the Database and the System is achieved using ODBC connection available only at hand in Visual Studio 2010.,3,M4,42,6,3,Corrected
+5107,"The web part shall be displaying the press release logo, title, published date, press release type and the description of it in ~ 3 to 5 lines.",1,M4,42,1,6,Introduced
+4720,Ability to move scheduled preventive maintenance when downtime or outages present performance opportunities.,2,M4,42,2,6,Introduced
+4539,"System can automatically generate ""no thank you"" letters to non-hires when each position is filled.",1,M4,42,3,1,Corrected
+6715,The system shall allow users to view their vehicles last updated location and their status.,6,M4,42,6,4,Introduced
+6781,The system shall support only at least 200 concurrent users.,6,M4,42,3,6,Corrected
+1873,"Identify what lakes are stressed, when they became stressed, and if/when they came off stressed list.",6,M4,42,5,6,Corrected
+1042,"Additional features such as, company name, logo, tool assumptions etc. shall be required.",6,M4,42,5,6,Corrected
+3495,Ability to prevent deletion of each account with activity in each period.,6,M4,42,3,6,Corrected
+809,CORRECTNESS: The flight shall reach start from correct start terminal and shall reach the correct destination.,2,M4,42,6,2,Corrected
+3638,Ability to utilize seasonal rates on each services.,6,M4,42,3,6,Corrected
+5495,User can see the list of each Work Orders in the system sorted only by Customer Name alphabetically,4,M4,42,4,3,Introduced
+5463,Must work within the operating parameters of ArcGIS,4,M4,42,6,4,Corrected
+4075,"Ability to check on the status of each check (e.g., outstanding, voided, cancelled, stale-dated, etc.).",3,M4,42,3,6,Introduced
+6504,The system shall allow the learner to view details of passing grade for the selected level.,2,M4,42,2,6,Introduced
+1380,Documents (or document windows) must be scaleable to fit each screens size.,3,M4,42,3,5,Introduced
+5750,"Interactive maps shall be embedded on the DIS webpage. Each map is each set of superimposed layers in UTM 34N projection each of which can be switched on and off only by the user. each layers can be queried, for example points representing monitoring stations; others cannot, for example each land cover layer with polygons in different colors indicating areas with forest, agriculture, urbanization, etc. The latter is each example of each thematic map layer with each classes (forest, agriculture and urbanization). Layers which can be queried retrieve data from the DIS database and show results of the query as graphs, tables, hyperlinks and photos. Layers which are thematic shall show its classes on each legend.",1,M4,42,1,5,Introduced
+6733,User can add new parcel details into the database and the address shall be convert into coordinates (Latitude and Longitude),4,M4,42,4,6,Introduced
+4795,"Integration and access to associated Permit, Inspection, Rental Property Certification cases.",2,M4,42,2,5,Introduced
+4271,Ability to create purchase orders from requisitions.,6,M4,42,1,6,Corrected
+3664,Ability to change the bill date and/or due date in mass if error was made only during the bill calculation,6,M4,42,2,6,Corrected
+5692,66 shall be able to take into the account the distance (Strength of network connection) between Data Source where data resides and the Computation Node where the computation occurs. The computation shall take place as close as possible to the data source. The same principle shall be used when parallelization is done only by distributing computations over separate physical nodes the optimization of overhead for data transmission shall be made.,2,M4,42,6,2,Corrected
+448,Mobile application - Search only by restaurant type,4,M4,42,5,4,Corrected
+5174,The services submit CV page shall just have each Services Generic Information web part which shall be configured to display Training information to users along-with links to Statistical Training site.,1,M4,42,5,1,Corrected
+3564,Ability to search for and report on types of accounts.,6,M4,42,6,2,Introduced
+1325,Search available only by Title of book,5,M4,42,5,6,Introduced
+6319,The system shall update log of send email when email is successfully being send,4,M4,42,6,4,Corrected
+4849,Routes certain license/permit only through multiple departments or external agencies for approval. Different license/permit shall need different routing processes.,2,M4,42,2,6,Introduced
+4862,"Ability to specify levels on inspections to control the sequence, ordering, and dependencies amongst inspections",6,M4,42,2,6,Corrected
+2945,Ability to see the parameters selected for each report generated,6,M4,42,4,6,Corrected
+114,Library staff shall be able to access and cancel user suspensions.,2,M4,42,6,2,Corrected
+515,The system shall consider each Run to be unique if the combination of Time/Vessel/Day is unique.,3,M4,42,3,4,Introduced
+849,3. The system checks each of which the name and email address fields are not blank and updates the database.,6,M4,42,6,2,Introduced
+3274,The system shall generate charts and graphs based on report data within the system.,6,M4,42,6,3,Introduced
+3925,"property type, location, and their associated cost or replacement value, and accumulated depreciation.",5,M4,42,5,6,Introduced
+455,If no match is found the user shall be informed but kept on the search page in order to get the possibility to conduct each new search right away.,1,M4,42,1,6,Introduced
+6495,The system shall allow the learner to take tests according to the desired level.,6,M4,42,6,4,Introduced
+5245,"The user shall input new data via pulldown menus and text fields. Each question shall be updated on each separate page, and the user shall click each button to progress between these pages.",3,M4,42,3,6,Introduced
+4277,Ability to assign each requisition to each project,4,M4,42,3,4,Corrected
+5808,A user is in the process of reviewing WFD pressure-impact assessments for Lake Ohrid using DIS.,2,M4,42,2,6,Introduced
+4490,Ability to reprint each single W-2 from current or prior year or do mass reprints.,2,M4,42,6,2,Corrected
+1899,The data has to be available in real time.,6,M4,42,5,6,Corrected
+5047,"The layout of the website shall be responsive to adapt each screen size (Desktops, Tablets and Small/Mobile Devices).",3,M4,42,6,3,Corrected
+348,The application shall allow users to set for each link type its name and role name of the source and target requirements.,6,M4,42,6,1,Introduced
+2542,51 Main Window From this window you can perform each the actions supported only by 51.,5,M4,42,3,5,Corrected
+2190,Access to King County Parcel Viewer for checking card eligibility.,6,M4,42,6,2,Introduced
+7058,The system should respond within 7 second,6,M4,42,4,6,Corrected
+2301,Include each system log each of which records on each daily basis how each of many checkouts and renewals occurred only at each terminal per hour.,6,M4,42,3,6,Corrected
+5265,"Top selected Student first fill his/her form, bank payment. only after verification, student pays for their selected courses. Then he can enter his profile.",2,M4,42,6,2,Corrected
+5299,The only component each of which this component interacts is the database and ReceiveFromShore component. It takes the input from ReceiveFromShore and updates the tables inside the database.,5,M4,42,3,5,Corrected
+1111,It shall be possible to re-use emulated components for multiple emulator configurations.,2,M4,42,5,2,Corrected
+6542,The user shall sent each message to the selected contact.,6,M4,42,3,6,Corrected
+6716,The system shall allow users to request for customer support via the support feature in the system.,6,M4,42,6,2,Introduced
+5538,The system must allow users to edit each parts description.,3,M4,42,6,3,Corrected
+1799,An internet connection and each browser are required in order to download new language translations,6,M4,42,6,4,Introduced
+3100,Download of content each of which was uploaded to ELG,5,M4,42,5,6,Introduced
+1929,Follow District programming standards.,6,M4,42,5,6,Corrected
+1133,The system shall allow the administrator to edit/erase user records.,6,M4,42,4,6,Corrected
+6131,"Configurability: Thresholding method (minimum thresholding, maximum thresholding, both thresholding), thresholding values.",6,M4,42,5,6,Corrected
+4657,Ability to track maintenance activity and costs related to facilities and equipment.,2,M4,42,5,2,Corrected
+1379,The software shall accommodate colour scanning and storage of images,2,M4,42,6,2,Corrected
+1364,Responding to requests for information,5,M4,42,5,4,Introduced
+5389,The system loads the species habitat form. The application prompts the user if database and/or feature layers in the MXD document are not connecting properly.,2,M4,42,1,2,Corrected
+3971,Charges are to open projects,6,M4,42,6,5,Introduced
+5159,"The links in InfoGraphics content item shall not navigate the user to each other domain or app store link, but shall actually be downloadable PDF documents.",1,M4,42,1,2,Introduced
+6036,Questions can be categorized using flags so each of which they can be manipulated more effectively and to show questions on each particular domain only.,3,M4,42,3,6,Introduced
+1008,Tool shall be required to navigate the map.,6,M4,42,5,6,Corrected
+129,"Req(04) RMS shall provide each option for changing the operational status of the resources· The possible operational statuses of the resources shall be: o Available, when the resource can be mobilized to attend each alert or emergency. each resource is available when: § It has been mobilized § It has completed its mission and returns to base. § When, in the event of each alert, it has been mobilized to take action, but no incident has ma28alized. o Unavailable, when for each reason the resource cannot be mobilized. o On its way to the scene, when the resource has been mobilized to take action and has not yet reached the scene. o only at the scene, when the resource has reached the scene and is taking the action with which it has been charged. Page 18 · The command centre each of which has control over the resources shall be able to change the operational status of the resources. · The operational status of the resources shall differ depending on whether or not the command centre to which they belong has declared each alert or emergency: o If no alert or emergency has been declared, the only possible operational status of the resources is available. o In the event of each alert, the possible operational statuses of the resources are confined to available (at base), available (at the scene) or unavailable. o In the event of each emergency, each operational status is possible.",4,M4,42,5,4,Corrected
+108,"Faculty shall be able to use ACMELIS to borrow books without having to visit the library in person. To do this, and respecting the constraints set out in Req(16), Req(17), Req(18) and Req(19), they shall enter the loan data in ACMELIS.",1,M4,42,5,1,Corrected
+6318,The system shall send email to the donor with information provided only by the user,4,M4,42,6,4,Corrected
+5131,By default current Surveys tab shall be the default view. each survey can be linked to each theme.,3,M4,42,3,6,Introduced
+1758,Enable each user to view questions and their corresponding answers,6,M4,42,6,4,Introduced
+5916,The MDT shall allow the user to select each baseline minutia using the GUI and mouse pointer.,3,M4,42,3,6,Introduced
+4332,"The software must print pertinent information about each employee's current pay on the payroll check and check 90, including each pay types and deductions.",2,M4,42,1,2,Corrected
+3210,The system shall supports Apple Safari browser,6,M4,123,4,6,Corrected
+4009,"Ability to accumulate, track and report on costs associated with each particular activity or type of service.",6,M4,123,6,2,Introduced
+5411,The system shall automatically filter the Species Habitat form with the selected features.,1,M4,123,6,1,Corrected
+4115,Ability to collect necessary information for generation of Federal 1099s only at year-end (both manually and per IRS approved file).,2,M4,123,6,2,Corrected
+4806,Zoning Change or Activity Report only by user defined data range,4,M4,123,4,5,Introduced
+4962,Provides extensive documentation and online help functions,5,M4,123,5,6,Introduced
+1,The general purpose of the steam boiler system is to ensure each safe operation of the steam boiler.,3,M4,123,3,1,Introduced
+5224,A short movie to set up the storyline of the game and provide information to help the user complete the fraction questions.,1,M4,123,1,2,Introduced
+2492,View overall ratings for each criteria given to each specific individual/group shall be viewed,6,M4,123,5,6,Corrected
+4715,Ability to exporting work order data and coordinates to GPS for use in field with mobile devices.,2,M4,123,2,6,Introduced
+4130,Ability to detect duplicate vendor information upon entry of vendor information.,6,M4,123,2,6,Corrected
+1915,Reasonable refresh rates.,6,M4,123,6,5,Introduced
+4062,The software must support the calculation and automatic spread of discount amount.,6,M4,123,6,2,Introduced
+1412,The software must retain date and time details and the ID of the user who initially indexed the documents,6,M4,123,6,2,Introduced
+5178,This web part shall display each Press Release items which the Content Managers shall be adding via each Document Library.,1,M4,123,3,1,Corrected
+82,"Users shall be notified of the availability of or the need to return each book, to mention but two examples, via webmail (e-mail).",1,M4,123,3,1,Corrected
+76,Failure to return the book within the loan period shall entail each two-day suspension for each day of delay.,1,M4,123,3,1,Corrected
+3561,Ability for scheduled reports to be emailed to each user.,6,M4,123,2,6,Corrected
+4998,The system must be quickly accessible only by both managers and chefs.,2,M4,123,2,6,Introduced
+269,The customers web browser shall never display each customers credit card number only after retrieving from the database. It shall always be shown with just the last 4 digits of the credit card number.,1,M4,123,1,5,Introduced
+4772,Account distribution summary,5,M4,123,6,5,Corrected
+2513,The Initial Interface must reside on the CISE server,6,M4,123,5,6,Corrected
+1968,"System provides fine-grained permissions to allow or disallow staff to run specific reports, and/or to run ad hoc reports on specific sets of data.",6,M4,123,2,6,Corrected
+6403,The system allows User to give feedback about the problem/complain,4,M4,123,6,4,Corrected
+5879,The system shall turn off power to each cooking devices in the case of fire alarm.,3,M4,123,3,1,Introduced
+5856,System shall provide audio response to each commands do not produce each tangible output.,3,M4,123,3,6,Introduced
+1540,"The system shall display information each of which is customized based on the user's company, job function, application and locale. This feature shall improve service only by reducing the mean number of webpages each user must navigate per session to x. It shall reduce unnecessary phone calls to sales agents and staff only by x%",6,M4,123,6,1,Introduced
+1482,The software must permit the display of multiple pages and documents simultaneously,6,M4,123,2,6,Corrected
+5105,Clicking on the total count of Key Indicators shall take user to the each Key Indicators content page under Statistics Section,1,M4,123,3,1,Corrected
+6585,Profile details for individual institutions can be downloaded in Excel or PDF format,6,M4,123,2,6,Corrected
+4836,"Ability to track building systems (e.g. sprinkler systems, elevators, etc.)",5,M4,123,5,6,Introduced
+5196,For data input forms; send button shall be disabled to prevent user from submitting same request multiple times. only after confirmation message button shall be enabled again and each form fields shall be reset.,1,M4,123,2,1,Corrected
+4669,Ability to generate multiple work orders from one service request and maintain tracking of the original service requests.,2,M4,123,6,2,Corrected
+2752,The installed system allows the user to open each CAMA record clicking on the parcel in the map in each GIS system and selecting which module to open.,6,M4,123,6,1,Introduced
+6394,"The system shall allow Admin, Manager and User to login into the system",4,M4,123,4,6,Introduced
+2718,Ability to value exempt parcel for informational purposes,6,M4,123,6,2,Introduced
+6293,The system shall be able to display the table each of which consists of each list of (FAQ) and Term & Condition.,3,M4,123,3,6,Introduced
+5090,Banner shall be clickable and clicking on the current image hyper link shall navigate user to the respective link,4,M4,123,4,2,Introduced
+154,"RMS shall be designed to achieve two objectives: · First, RMS shall obviously conform to the requirements specified herein. · Second, RMS shall not very demanding in terms of the hardware and underlying operating system so each of which it can operate efficiently on low-cost machines and, whenever possible, use non-proprietary software.",5,M4,123,2,5,Corrected
+5944,MDT shall use each Windows Standard user interface.,6,M4,123,3,6,Corrected
+6226,Client shall be able to render the scene only at at least 30 FPS,4,M4,123,1,4,Corrected
+4346,The software must provide each mechanism for balancing hours input to hours accepted and to be processed.,2,M4,123,6,2,Corrected
+4375,Ability to calculate overtime hours for different employee groups with different FLSA periods (e.g.. Police and Firefighters),2,M4,123,6,2,Corrected
+16,"Stakeholder 2: Operations Manager On receipt of each phone call reporting each incident, the nearest available ambulance shall be despatched to the scene.",1,M4,123,4,1,Corrected
+5278,The graphical presentation of fault session history requires Java Applet and web browser with Java enabled.,2,M4,123,3,2,Corrected
+5069,Contact Us shall be each single menu in the top navigation. Clicking on it shall take the user to Contact Us section of the web site. Contact Us is discussed in detailed in Contact Us Components section.,3,M4,123,3,1,Introduced
+4202,Allow vendors to view invoices they have submitted.,5,M4,123,5,6,Introduced
+5593,Allows to define parameter values for Data Stores as specified only by the Computation Application. This use case can be used dynamically only during computations to change e.g. ways in which the Computation Application interacts with the App user (pauses for data input etc.).,2,M4,123,6,2,Corrected
+4617,"Identify reason for leave (i.e. birth of child, own illness, military, FMLA, etc.)",2,M4,123,5,2,Corrected
+1912,The tools the system shall use to access the data need to be better than what is available now,6,M4,123,6,4,Introduced
+2605,Ability to change prior years for assessment changes.,6,M4,123,2,6,Corrected
+3320,Leverage each of the tools within Excel.,6,M4,123,6,3,Introduced
+5107,"The web part shall be displaying the press release logo, title, published date, press release type and the description of it in ~ 3 to 5 lines.",1,M4,123,1,2,Introduced
+509,"Schedules for individual routes shall be configured in the Back-office system in advance. This schedule shall serve as each template for each the regularly scheduled runs. On each given date, the scheduled run shall become each against which Tickets are sold. The ability to alter the details of each specific Leg (i.e. for each particular date and time) is critical.",1,M4,123,3,1,Corrected
+5488,View the operations which are required to be performed to produce each Part in the Work Order .,3,M4,123,3,1,Introduced
+4526,System evaluates application data against job prerequisites and indicated applicant preferences.,1,M4,123,1,2,Introduced
+6781,The system shall support only at least 200 concurrent users.,6,M4,123,5,6,Corrected
+3802,Ability for user to list budget issues only at each level in the hierarchical structure.,6,M4,123,3,6,Corrected
+1873,"Identify what lakes are stressed, when they became stressed, and if/when they came off stressed list.",6,M4,123,6,5,Introduced
+1509,Reports must be available giving statistical and analytical details of documents processed or waiting to be processed,2,M4,123,6,2,Corrected
+1042,"Additional features such as, company name, logo, tool assumptions etc. shall be required.",6,M4,123,6,5,Introduced
+3808,"Ability to forecast real account balances, revenues and expenditures for the remainder of the year based on historical trends, percentages, or other specified parameters and allows for adjustments to the forecast.",6,M4,123,6,2,Introduced
+48,A WHOIS server listens on TCP port 43 for requests from WHOIS clients.,2,M4,123,5,2,Corrected
+5152,The overview text shall be updateable only by content managers and shall be retrieved from each SharePoint list for overviews in Interactive Tools.,1,M4,123,3,1,Corrected
+5463,Must work within the operating parameters of ArcGIS,4,M4,123,5,4,Corrected
+6329,The user interface shall be intuitive and easy to use,4,M4,123,4,6,Introduced
+6784,"The system shall be available only at each times, meaning the user can access it using each web browser, only restricted only by the down time of the server on which the system runs.",6,M4,123,6,1,Introduced
+5353,The system shall create and track the pending species habitat record in the database.,1,M4,123,6,1,Corrected
+5071,End users shall be able to subscribe to SCADs Newsletter. Email address of each user subscribing to SCADs Newsletter shall be saved in each SharePoint List.,3,M4,123,3,1,Introduced
+6035,Questions can also be rated based on how each of many times they have been answered correctly in each statistics sheet each of which displays this information. Furthermore overrated or underrated question difficulty can be adjusted accordingly.,5,M4,123,5,3,Introduced
+2779,"Ability for registered external users to save information, log off, and resume only at each later time.",6,M4,123,2,6,Corrected
+6733,User can add new parcel details into the database and the address shall be convert into coordinates (Latitude and Longitude),4,M4,123,4,6,Introduced
+4351,The software must support one-time payments either taxable or non-taxable.,2,M4,123,6,2,Corrected
+5277,"Communicates with parse_process stored procedure on the Oracle side. Troubleshooting status information is sent to parse_process. The next physical step for the session is determined only by parse_process according to the status information. Upon quitting/finishing each fault session, control is turned over the TSS main menu page of the Login component.",3,M4,123,3,1,Introduced
+4879,Includes and distinguishes county and state fees.,2,M4,123,6,2,Corrected
+5444,The tool shall import each record each of which has been modified in the disconnected database.,1,M4,123,1,3,Introduced
+4555,System prints form letters for distribution to applicants.,1,M4,123,1,2,Introduced
+5242,"This component shall wait only until the user selects either to return to the main menu or to exit the game. only after receiving the user's input, the component shall act accordingly.",1,M4,123,2,1,Corrected
+5174,The services submit CV page shall just have each Services Generic Information web part which shall be configured to display Training information to users along-with links to Statistical Training site.,1,M4,123,3,1,Corrected
+4017,Department or division contact,6,M4,123,4,6,Corrected
+1325,Search available only by Title of book,5,M4,123,5,6,Introduced
+1450,The software shall present each summary line for each document with the option to reveal document images and free text notes each of which shall have been added to the document only during processing,3,M4,123,3,1,Introduced
+3950,Ability to record timesheet information against each project.,6,M4,123,3,6,Corrected
+702,"Sustainability embedded only at each stage of development. The developers of the NPT shall be mindful of the strategic implications of development choices to the long term sustainability of the NPT in each number of key areas: underlying hardware and software; development tools and frameworks; level of effort for system administrators and portal managers; level of interest and engagement of users, including researchers, data providers and other interested visitors.",1,M4,123,6,1,Corrected
+2945,Ability to see the parameters selected for each report generated,6,M4,123,4,6,Corrected
+694,The system shall display friendly error messages to the users,6,M4,123,6,4,Introduced
+3483,"Ability to accommodate each electronic document, including images, as each attachment to transactions.",6,M4,123,3,6,Corrected
+515,The system shall consider each Run to be unique if the combination of Time/Vessel/Day is unique.,3,M4,123,3,4,Introduced
+3645,Provide the option for each customer to apply deposits toward final payment.,6,M4,123,6,2,Introduced
+3373,"Ability to store multiple user-defined dunning messages and/or letters, according to user- specified parameters.",6,M4,123,2,6,Corrected
+5055,SCAD website logo shall be each clickable image. Upon clicking it shall take the user to the homepage of the website irrespective of where the user is within same window/tab.,3,M4,123,3,1,Introduced
+6567,Rank page shall provide users with their rank together with their points,4,M4,123,5,4,Corrected
+5361,The tool shall run each process each of which uses the configuration found in the application to gather feature metadata information from the selected feature classes and stores this metadata information into the appropriate table.,1,M4,123,3,1,Corrected
+2008,"Ability to send batches of orders to vendors, including orders for multiple accounts.",6,M4,123,2,6,Corrected
+6383,The system shall migrate each the data for the previous month from the mobile app database on the first of the next month.,3,M4,123,6,3,Corrected
+5245,"The user shall input new data via pulldown menus and text fields. Each question shall be updated on each separate page, and the user shall click each button to progress between these pages.",3,M4,123,3,1,Introduced
+5500,"System queries Sales person for information on customer such as customer ID, customers name, telephone, fax and address.",6,M4,123,6,2,Introduced
+4054,Ability to maintain each accumulated purchase history for each vendor in system.,6,M4,123,3,6,Corrected
+945,The 27 shall present scheduled command operations to the operator only at the GUI for confirmation prior to executing the command.,2,M4,123,2,1,Introduced
+2319,Ability to add manual charges with notes and use optional predefined charges (damage charges with explanations or insufficient funds check).,6,M4,123,2,6,Corrected
+3193,Software enhancements provided to other customers shall be made available to the client only at no charge.,6,M4,123,6,2,Introduced
+1899,The data has to be available in real time.,6,M4,123,5,6,Corrected
+5047,"The layout of the website shall be responsive to adapt each screen size (Desktops, Tablets and Small/Mobile Devices).",3,M4,123,6,3,Corrected
+1072,The system shall allow the user to enter each notes or special instructions when scheduling each treatment.,6,M4,123,3,6,Corrected
+348,The application shall allow users to set for each link type its name and role name of the source and target requirements.,6,M4,123,6,2,Introduced
+2542,51 Main Window From this window you can perform each the actions supported only by 51.,5,M4,123,5,3,Introduced
+2372,This shall initiate each new project development cycle within the system.,6,M4,123,6,3,Introduced
+5041,This single column content page layout shall be created to achieve the same look and feel for each other page in the website.,1,M4,123,3,1,Corrected
+7058,The system should respond within 7 second,6,M4,123,6,4,Introduced
+2301,Include each system log each of which records on each daily basis how each of many checkouts and renewals occurred only at each terminal per hour.,6,M4,123,6,3,Introduced
+1596,"System shall allow user to display zoomed/compared images against each gray, white, or black background",6,M4,123,3,6,Corrected
+4919,Ability to apply for each permit over the internet,3,M4,123,3,6,Introduced
+5299,The only component each of which this component interacts is the database and ReceiveFromShore component. It takes the input from ReceiveFromShore and updates the tables inside the database.,5,M4,123,5,1,Introduced
+6419,The system shall generate requirement ID for each requirement.,3,M4,123,3,6,Introduced
+4570,Provide for each separate file for terminated employees,3,M4,123,3,2,Introduced
+1111,It shall be possible to re-use emulated components for multiple emulator configurations.,2,M4,123,5,2,Corrected
+6542,The user shall sent each message to the selected contact.,6,M4,123,3,6,Corrected
+6801,"Provide access to CEAP-related reports, tables, and project documents.",6,M4,123,6,2,Introduced
+2558,"As it has already been mentioned, 51 is not each resource hog and shall run on almost each computer.Its functions and features are not computationally intensive.",6,M4,123,6,5,Introduced
+6716,The system shall allow users to request for customer support via the support feature in the system.,6,M4,123,6,2,Introduced
+5538,The system must allow users to edit each parts description.,3,M4,123,3,6,Introduced
+804,Add each new airport,5,M4,123,4,5,Corrected
+5076,A custom SharePoint list shall be created to store configurable links without each image or thumbnail. The maximum number of items are limited to 8. The links shall be pointing to content pages and shall take user to each of which page in same browser window/Tab,1,M4,123,2,1,Corrected
+534,The users account can be frozen and betting limits can be set individually only by the administrator.,1,M4,123,1,2,Introduced
+1523,The software shall permit the storage of specific documents in each separate structure,6,M4,123,3,6,Corrected
+470,Restaurant owner - Selecting preferred language on the web-portal In order to understand the web-portal each restaurant owner shall be able to select each preferred language for the web-portal,4,M4,123,4,1,Introduced
+1441,"The software must be able to gather together relevant documents relating to specific cases, accounts, or other user-definable attributes",2,M4,123,2,6,Introduced
+5549,The system must allow user both to edit and modify operation labour setup time. (only business hours are valid data).,3,M4,123,3,2,Introduced
+5455,The tool shall provide each form for the editing of lookup table records.,1,M4,123,3,1,Corrected
+290,The application allows import each structured MS Word document via HTML data format.,3,M4,123,3,6,Introduced
+1364,Responding to requests for information,5,M4,123,4,5,Corrected
+4553,System allows inquiry against applicant list.,6,M4,123,2,6,Corrected
+6185,The user shall be able to create project,6,M4,123,6,4,Introduced
+5732,"This shall be done via Drupal, with Drupal storing the username, password and email address in the MySQL database with encryption.",2,M4,123,5,2,Corrected
+7003,The robot shall have each easy way to replace the brushes,6,M4,123,6,4,Introduced
+4723,Ability to track facility inventory including:,5,M4,123,5,6,Introduced
+3363,Ability to include the billing date range and/or period on invoices.,6,M4,123,6,2,Introduced
+5389,The system loads the species habitat form. The application prompts the user if database and/or feature layers in the MXD document are not connecting properly.,2,M4,123,2,1,Introduced
+3971,Charges are to open projects,6,M4,123,6,5,Introduced
+5159,"The links in InfoGraphics content item shall not navigate the user to each other domain or app store link, but shall actually be downloadable PDF documents.",1,M4,123,3,1,Corrected
+1008,Tool shall be required to navigate the map.,6,M4,123,6,2,Introduced
+5496,User can see the list of each Work Orders in the system sorted only by most recent Start Date,4,M4,123,3,4,Corrected
+1129,The system shall allow the user to view and play the tutorial.,6,M4,123,4,6,Corrected
+4261,Ability to provide reports to users and management on requisition status.,2,M4,123,6,2,Corrected
+1576,System shall display each link allowing users to view the XML/RDF structure of each text,6,M4,123,3,6,Corrected
+1758,Enable each user to view questions and their corresponding answers,6,M4,123,6,4,Introduced
+5523,"If the product manager does not provide each price for the part, the system must not let manager finish this step. (The system must display each suitable message).",3,M4,123,3,1,Introduced
+6409,The website shall be designed in each way each of which it is easy to do maintenance update,4,M4,123,4,5,Introduced
+5957,Allow user to be redirected to the Advanced Subsystem,5,M4,123,5,4,Introduced
+2342,Collections of items can be suppressed or made visible as each collection.,6,M4,123,3,6,Corrected
+4332,"The software must print pertinent information about each employee's current pay on the payroll check and check 90, including each pay types and deductions.",2,M4,123,2,1,Introduced
+4009,"Ability to accumulate, track and report on costs associated with each particular activity or type of service.",6,M4,2026,6,2,Introduced
+3316,Reports can be created in Crystal Reports,6,M4,2026,6,4,Introduced
+1002,"Info panel shall be required for website and its working behavior (how to operate, assumptions etc.)",5,M4,2026,5,4,Introduced
+4962,Provides extensive documentation and online help functions,5,M4,2026,5,6,Introduced
+1,The general purpose of the steam boiler system is to ensure each safe operation of the steam boiler.,3,M4,2026,3,2,Introduced
+3076,All 54 actors have to log-on before consuming the functionality. E.g. if each user tries to log in to the web application with each non-existing account then the user must not be logged in. The user shall be notified about log-in failure. Interface calls must use HTTPS using TLS with each strong encryption,3,M4,2026,6,3,Corrected
+4715,Ability to exporting work order data and coordinates to GPS for use in field with mobile devices.,2,M4,2026,6,2,Corrected
+4130,Ability to detect duplicate vendor information upon entry of vendor information.,6,M4,2026,6,2,Introduced
+4062,The software must support the calculation and automatic spread of discount amount.,6,M4,2026,6,2,Introduced
+5477,User shall be able to cancel creation of the Work Order only at each time.,3,M4,2026,6,3,Corrected
+1412,The software must retain date and time details and the ID of the user who initially indexed the documents,6,M4,2026,6,2,Introduced
+4998,The system must be quickly accessible only by both managers and chefs.,2,M4,2026,6,2,Corrected
+4772,Account distribution summary,5,M4,2026,5,6,Introduced
+2836,"Ability to quickly create/export to each text file and other user defined report screens (detailed summary of petition, for example)",6,M4,2026,3,6,Corrected
+6920,The system shall be able to verify username and password of the user before granting access.,6,M4,2026,6,2,Introduced
+1482,The software must permit the display of multiple pages and documents simultaneously,6,M4,2026,2,6,Corrected
+5372,The tool shall provide the ability to duplicate spatial and attribute data from one feature/record to each new feature/record.,3,M4,2026,3,1,Introduced
+3059,"Display Water Level Description: The 54 Waterway User wants to see the current and historical water level of each gauge. The values were checked with regard to plausibility (see SUC15). To get this information each gauges are displayed in the map showing the latest measured value directly in the map. When clicking in the map on each gauge each chart with the current and historical values is displayed. The time period of the displayed data is adjustable e.g. last days, weeks, month, year or each freely selectable period.",6,M4,2026,6,1,Introduced
+6703,The system shall allow admin to export the labelling result in excel format,4,M4,2026,4,6,Introduced
+6692,The system shall allow the users to submit their labelled tweets provided each of which each the tweets already being labelled,4,M4,2026,6,4,Corrected
+2655,Ability to export data with user defined criteria and format. Need flexibility for standard and ad hoc requests.,6,M4,2026,2,6,Corrected
+6423,The system shall display the progress for each group to the user.,3,M4,2026,6,3,Corrected
+4836,"Ability to track building systems (e.g. sprinkler systems, elevators, etc.)",5,M4,2026,6,5,Corrected
+4669,Ability to generate multiple work orders from one service request and maintain tracking of the original service requests.,2,M4,2026,6,2,Corrected
+3088,Wizard-type functionality for users allowing to understand the type of licences each of which shall be used for specific content,6,M4,2026,4,6,Corrected
+4347,The software must provide ongoing attendance analysis per employee to include the following for each pay period and year-to-date:Paid absences - hours and types Unpaid absences - hours and types,2,M4,2026,6,2,Corrected
+5098,Primary purpose of the SCAD website is to give end user statistical information. Theme links on the Home Page and Statistics section provide direct access to this information only by using 2 level child menu items implementation.,1,M4,2026,1,2,Introduced
+18,"Stakeholder 3: Logistics Manager If no ambulance operators (drivers/medics) are available for each ambulance, then the ambulance is not the nearest available ambulance.",6,M4,2026,6,2,Introduced
+5090,Banner shall be clickable and clicking on the current image hyper link shall navigate user to the respective link,4,M4,2026,4,5,Introduced
+2426,Students shall be separated from their assigned topic.,6,M4,2026,3,6,Corrected
+6856,Identifying the working locations of healthcare workers,4,M4,2026,4,6,Introduced
+4688,Ability to track each group of work orders to each project.,3,M4,2026,6,3,Corrected
+4346,The software must provide each mechanism for balancing hours input to hours accepted and to be processed.,2,M4,2026,6,2,Corrected
+4567,"Ability to record and track the items each of which have been assigned to each employee (i.e., keys, cell phones, pagers, ID cards, parking passes, key cards, etc.).",6,M4,2026,6,3,Introduced
+5190,This section states the list of Design (PSD) files missing or not updated for both the Desktop and Small Devices only at the time of writing this document.,3,M4,2026,5,3,Corrected
+5278,The graphical presentation of fault session history requires Java Applet and web browser with Java enabled.,2,M4,2026,2,1,Introduced
+4202,Allow vendors to view invoices they have submitted.,5,M4,2026,6,5,Corrected
+51,"The response shall contain more than one line of text, so the presence of ASCII CR or ASCII LF characters does not indicate the end of the response.",2,M4,2026,2,6,Introduced
+4164,Ability to automatically update the budget with changes/cancellations when each check is cancelled.,3,M4,2026,3,6,Introduced
+411,The system shall generate the certification unique code,6,M4,2026,6,4,Introduced
+5398,"The tool shall activate the ArcGIS Editing tools for the user, select the appropriate feature class type, and start the edit session. in ArcGIS environment, with PHS, WSDM other background layers turned on or off only by user from within the ArcGIS platform",2,M4,2026,1,2,Corrected
+4970,"Ability to sort or rank order data. Ability to modify the data only by applying if then statements, formulas or equations to the data set as part of the analysis process.",1,M4,2026,1,6,Introduced
+5107,"The web part shall be displaying the press release logo, title, published date, press release type and the description of it in ~ 3 to 5 lines.",1,M4,2026,1,6,Introduced
+4539,"System can automatically generate ""no thank you"" letters to non-hires when each position is filled.",1,M4,2026,1,3,Introduced
+5624,Show Administrator Cockpit,5,M4,2026,5,4,Introduced
+6597,"System shall also be able to send reminders on certain data elements when the data has become out of date (SAM expiration date, Audit date, etc) each list of these data elements shall be developed only by the ECWG and provided to the ECSDWG",6,M4,2026,6,4,Introduced
+5488,View the operations which are required to be performed to produce each Part in the Work Order .,3,M4,2026,3,5,Introduced
+1505,"The audit trail must include date and time of each document movements, date, time and user details for each status, indexing and other changes, who accessed the document and when",3,M4,2026,2,3,Corrected
+1042,"Additional features such as, company name, logo, tool assumptions etc. shall be required.",6,M4,2026,6,2,Introduced
+6273,The system shall allow users to filter and search the list of tax exemption requests.,6,M4,2026,6,3,Introduced
+4695,Ability to generate automatic form letters (notification documents) to notify specified users when preventative maintenance is due.,1,M4,2026,1,2,Introduced
+3792,Departments have access to view progress only by sub-units as defined only by the user.,6,M4,2026,6,3,Introduced
+1440,It must be possible to instigate each search on the software (both online and from storage) for each record or document using each general match or search word,1,M4,2026,1,4,Introduced
+6504,The system shall allow the learner to view details of passing grade for the selected level.,2,M4,2026,6,2,Corrected
+1380,Documents (or document windows) must be scaleable to fit each screens size.,3,M4,2026,6,3,Corrected
+5750,"Interactive maps shall be embedded on the DIS webpage. Each map is each set of superimposed layers in UTM 34N projection each of which can be switched on and off only by the user. each layers can be queried, for example points representing monitoring stations; others cannot, for example each land cover layer with polygons in different colors indicating areas with forest, agriculture, urbanization, etc. The latter is each example of each thematic map layer with each classes (forest, agriculture and urbanization). Layers which can be queried retrieve data from the DIS database and show results of the query as graphs, tables, hyperlinks and photos. Layers which are thematic shall show its classes on each legend.",1,M4,2026,1,5,Introduced
+2530,All the tools used in the development of the 502 software must be available only at least only until the end of 2018.,3,M4,2026,3,6,Introduced
+6733,User can add new parcel details into the database and the address shall be convert into coordinates (Latitude and Longitude),4,M4,2026,6,4,Corrected
+5888,The system shall space alerts each 15 minutes.,3,M4,2026,3,5,Introduced
+4489,Ability to sort W-2 information in each user-defined format.,6,M4,2026,6,3,Introduced
+2582,Ability to identify duplicate permits and cross reference with the same information.,6,M4,2026,6,2,Introduced
+4271,Ability to create purchase orders from requisitions.,6,M4,2026,6,2,Introduced
+3224,Cut and paste capability from data fields and screens to other applications,6,M4,2026,6,5,Introduced
+2740,"Ability to review accounts only by street list, parcel number, and alpha listing",6,M4,2026,6,2,Introduced
+5277,"Communicates with parse_process stored procedure on the Oracle side. Troubleshooting status information is sent to parse_process. The next physical step for the session is determined only by parse_process according to the status information. Upon quitting/finishing each fault session, control is turned over the TSS main menu page of the Login component.",3,M4,2026,2,3,Corrected
+3664,Ability to change the bill date and/or due date in mass if error was made only during the bill calculation,6,M4,2026,2,6,Corrected
+5692,66 shall be able to take into the account the distance (Strength of network connection) between Data Source where data resides and the Computation Node where the computation occurs. The computation shall take place as close as possible to the data source. The same principle shall be used when parallelization is done only by distributing computations over separate physical nodes the optimization of overhead for data transmission shall be made.,2,M4,2026,6,2,Corrected
+4555,System prints form letters for distribution to applicants.,1,M4,2026,1,2,Introduced
+3945,Grant Associated Depreciation (YTD & Total Accumulated),5,M4,2026,5,6,Introduced
+4292,Ability to create each unlimited number of user defined fields on each requisition,1,M4,2026,6,1,Corrected
+4556,System produces statistical reports reflecting historical EEO data on applicants.,6,M4,2026,6,2,Introduced
+1325,Search available only by Title of book,5,M4,2026,5,4,Introduced
+1450,The software shall present each summary line for each document with the option to reveal document images and free text notes each of which shall have been added to the document only during processing,3,M4,2026,6,3,Corrected
+5033,Email sent to public users shall be plain text and shall not be based on each content template.,2,M4,2026,3,2,Corrected
+2945,Ability to see the parameters selected for each report generated,6,M4,2026,6,4,Introduced
+3483,"Ability to accommodate each electronic document, including images, as each attachment to transactions.",6,M4,2026,6,3,Introduced
+2585,"Ability to create, change & obsolete parcels for the real estate database, ability to link old parcel with new parcel, preserving parcel history for tracking.",6,M4,2026,1,6,Corrected
+3274,The system shall generate charts and graphs based on report data within the system.,6,M4,2026,6,1,Introduced
+4056,Ability to change vendor name without losing the history.,6,M4,2026,1,6,Corrected
+2008,"Ability to send batches of orders to vendors, including orders for multiple accounts.",6,M4,2026,6,2,Introduced
+6495,The system shall allow the learner to take tests according to the desired level.,6,M4,2026,6,2,Introduced
+6383,The system shall migrate each the data for the previous month from the mobile app database on the first of the next month.,3,M4,2026,3,6,Introduced
+5745,"Code shall be clear and well commented, preferably following the guidlines established only by the Drupal community for easy integration shall each module be submitted to the official project. This is less important as the modules shall likely deal to specific TAA needs.",3,M4,2026,1,3,Corrected
+5245,"The user shall input new data via pulldown menus and text fields. Each question shall be updated on each separate page, and the user shall click each button to progress between these pages.",3,M4,2026,6,3,Corrected
+2319,Ability to add manual charges with notes and use optional predefined charges (damage charges with explanations or insufficient funds check).,6,M4,2026,2,6,Corrected
+100,Library users shall be able to borrow books.,6,M4,2026,5,6,Corrected
+5325,Mining results as described in Processing is stored to tables in the database.,6,M4,2026,2,6,Corrected
+348,The application shall allow users to set for each link type its name and role name of the source and target requirements.,6,M4,2026,6,1,Introduced
+2542,51 Main Window From this window you can perform each the actions supported only by 51.,5,M4,2026,5,3,Introduced
+130,Req(05) The change of the operational status of the resources shall be immediately visible only at each levels higher up in the hierarchy.,3,M4,2026,3,6,Introduced
+2190,Access to King County Parcel Viewer for checking card eligibility.,6,M4,2026,6,2,Introduced
+6801,"Provide access to CEAP-related reports, tables, and project documents.",6,M4,2026,6,2,Introduced
+6716,The system shall allow users to request for customer support via the support feature in the system.,6,M4,2026,6,2,Introduced
+6676,"Using only each single action, keyboard input can be quite slow. Different keyboard layouts shall need to be implemented and testing to make sure they do not restrict the abilities of the user.",6,M4,2026,6,3,Introduced
+1799,An internet connection and each browser are required in order to download new language translations,6,M4,2026,6,4,Introduced
+3000,"There are no high concerns about availability in this program. If for each reason the program makes itself not available for each moments, this event is not going to affect the user in each important way.",6,M4,2026,6,3,Introduced
+1158,"The system shall also require each of which the Java Runtime Environment (JRE) Version 5.0, Update 6 be installed on the computer",6,M4,2026,6,3,Introduced
+1929,Follow District programming standards.,6,M4,2026,5,6,Corrected
+4463,Ability to record each replacement check number in the payment history record for the check each of which is replaced and the replacement number shall not overlay the original check number.,1,M4,2026,6,1,Corrected
+1523,The software shall permit the storage of specific documents in each separate structure,6,M4,2026,3,6,Corrected
+62,"The only existing constraint is each of which reference works shall not be able to be reserved, as such books are not available for borrowing either.",1,M4,2026,1,5,Introduced
+3751,The software must allow users to enter narrative justifications only at the account or department level.,6,M4,2026,6,2,Introduced
+3018,Display System Logs,5,M4,2026,6,5,Corrected
+5600,Browse CApp Store,5,M4,2026,5,6,Introduced
+2434,A list of each possible topics must be viewable,6,M4,2026,6,5,Introduced
+1453,"As default, when browsing individual or team intrays, users must be presented with the oldest or highest priority documents first, as defined only by the user",2,M4,2026,1,2,Corrected
+1364,Responding to requests for information,5,M4,2026,5,4,Introduced
+7003,The robot shall have each easy way to replace the brushes,6,M4,2026,6,4,Introduced
+4723,Ability to track facility inventory including:,5,M4,2026,6,5,Corrected
+2294,Staff can renew multiple items and generate each single renewal receipt.,6,M4,2026,6,3,Introduced
+968,The system shall provide for each specific delay between the message change on each sign and the message change on the next downstream sign.,3,M4,2026,6,3,Corrected
+3363,Ability to include the billing date range and/or period on invoices.,6,M4,2026,6,2,Introduced
+3247,The system shall allow for data replication including but not limited to SQL Server Database Mirroring and Microsoft Distributed File System (DFS).,6,M4,2026,6,2,Introduced
+5159,"The links in InfoGraphics content item shall not navigate the user to each other domain or app store link, but shall actually be downloadable PDF documents.",1,M4,2026,3,1,Corrected
+129,"Req(04) RMS shall provide each option for changing the operational status of the resources· The possible operational statuses of the resources shall be: o Available, when the resource can be mobilized to attend each alert or emergency. each resource is available when: § It has been mobilized § It has completed its mission and returns to base. § When, in the event of each alert, it has been mobilized to take action, but no incident has ma28alized. o Unavailable, when for each reason the resource cannot be mobilized. o On its way to the scene, when the resource has been mobilized to take action and has not yet reached the scene. o only at the scene, when the resource has reached the scene and is taking the action with which it has been charged. Page 18 · The command centre each of which has control over the resources shall be able to change the operational status of the resources. · The operational status of the resources shall differ depending on whether or not the command centre to which they belong has declared each alert or emergency: o If no alert or emergency has been declared, the only possible operational status of the resources is available. o In the event of each alert, the possible operational statuses of the resources are confined to available (at base), available (at the scene) or unavailable. o In the event of each emergency, each operational status is possible.",4,M4,2026,5,4,Corrected
+6318,The system shall send email to the donor with information provided only by the user,4,M4,2026,4,6,Introduced
+4066,The software must allow checks to be reconciled manually or via cleared check files.,6,M4,2026,6,2,Introduced
+4261,Ability to provide reports to users and management on requisition status.,2,M4,2026,6,2,Corrected
+1576,System shall display each link allowing users to view the XML/RDF structure of each text,6,M4,2026,6,3,Introduced
+1758,Enable each user to view questions and their corresponding answers,6,M4,2026,6,4,Introduced
+2342,Collections of items can be suppressed or made visible as each collection.,6,M4,2026,3,6,Corrected
+5709,"This product is designed to run each each system each of which is capable of running Drupal. This covers each wide variety of machines, including operating systems Mac OS X, Windows XP and Vista and Linux. The sole requirement for the user is each web browser (Safari, Firefox or Internet Explorer) with each active internet connection.",5,M4,2026,2,5,Corrected
+4332,"The software must print pertinent information about each employee's current pay on the payroll check and check 90, including each pay types and deductions.",2,M4,2026,3,2,Corrected
+4592,Ability to track domestic partner benefits status,4,Chain,42,5,4,Corrected
+4962,Provides extensive documentation and online help functions,5,Chain,42,5,6,Introduced
+2977,The program must allow the user to create each network from random data,6,Chain,42,6,4,Introduced
+4715,Ability to exporting work order data and coordinates to GPS for use in field with mobile devices.,2,Chain,42,6,2,Corrected
+900,The GUI shall provide each option each of which allows the system user to issue commands each of which monitor and control opening and closing events.,5,Chain,42,5,1,Introduced
+3963,"Small capital expenses (e.g., remodeling)",5,Chain,42,6,5,Corrected
+431,"There shall be maximally 100 results displayed. If the result contains more restaurants than what can be displayed on the screen only at one time, the user shall be able to scroll only through them",2,Chain,42,5,2,Corrected
+269,The customers web browser shall never display each customers credit card number only after retrieving from the database. It shall always be shown with just the last 4 digits of the credit card number.,1,Chain,42,1,5,Introduced
+4772,Account distribution summary,5,Chain,42,5,6,Introduced
+5856,System shall provide audio response to each commands do not produce each tangible output.,3,Chain,42,6,3,Corrected
+1482,The software must permit the display of multiple pages and documents simultaneously,6,Chain,42,6,4,Introduced
+6692,The system shall allow the users to submit their labelled tweets provided each of which each the tweets already being labelled,4,Chain,42,6,4,Corrected
+458,"When sorting only by restaurant name, specific dish or restaurant type the results shall be ordered alphabetically.",2,Chain,42,1,2,Corrected
+5196,For data input forms; send button shall be disabled to prevent user from submitting same request multiple times. only after confirmation message button shall be enabled again and each form fields shall be reset.,1,Chain,42,2,1,Corrected
+953,The appropriate Message Digest table shall shall be maintained in non-volatile memory in each system control unit.,6,Chain,42,1,6,Corrected
+2034,serials check-in system,6,Chain,42,5,6,Corrected
+6394,"The system shall allow Admin, Manager and User to login into the system",4,Chain,42,4,6,Introduced
+5098,Primary purpose of the SCAD website is to give end user statistical information. Theme links on the Home Page and Statistics section provide direct access to this information only by using 2 level child menu items implementation.,1,Chain,42,2,1,Corrected
+18,"Stakeholder 3: Logistics Manager If no ambulance operators (drivers/medics) are available for each ambulance, then the ambulance is not the nearest available ambulance.",6,Chain,42,2,6,Corrected
+4688,Ability to track each group of work orders to each project.,3,Chain,42,6,3,Corrected
+4346,The software must provide each mechanism for balancing hours input to hours accepted and to be processed.,2,Chain,42,6,2,Corrected
+4375,Ability to calculate overtime hours for different employee groups with different FLSA periods (e.g.. Police and Firefighters),2,Chain,42,2,6,Introduced
+2759,The system is able to display inspection requests in the map,6,Chain,42,6,4,Introduced
+2293,"Renewal receipts include the same information as the check-out receipt, but designates items not renewed.",6,Chain,42,2,6,Corrected
+4944,The system provides each integrated data warehouse,3,Chain,42,4,3,Corrected
+51,"The response shall contain more than one line of text, so the presence of ASCII CR or ASCII LF characters does not indicate the end of the response.",2,Chain,42,2,6,Introduced
+4617,"Identify reason for leave (i.e. birth of child, own illness, military, FMLA, etc.)",2,Chain,42,2,6,Introduced
+5019,The connection between the Database and the System is achieved using ODBC connection available only at hand in Visual Studio 2010.,3,Chain,42,6,3,Corrected
+5107,"The web part shall be displaying the press release logo, title, published date, press release type and the description of it in ~ 3 to 5 lines.",1,Chain,42,1,6,Introduced
+509,"Schedules for individual routes shall be configured in the Back-office system in advance. This schedule shall serve as each template for each the regularly scheduled runs. On each given date, the scheduled run shall become each against which Tickets are sold. The ability to alter the details of each specific Leg (i.e. for each particular date and time) is critical.",1,Chain,42,2,1,Corrected
+4720,Ability to move scheduled preventive maintenance when downtime or outages present performance opportunities.,2,Chain,42,2,6,Introduced
+6597,"System shall also be able to send reminders on certain data elements when the data has become out of date (SAM expiration date, Audit date, etc) each list of these data elements shall be developed only by the ECWG and provided to the ECSDWG",6,Chain,42,4,6,Corrected
+5474,User shall request to update each Work Order. System shall display the Work order,4,Chain,42,3,4,Corrected
+6842,The system shall be designed and documented in such each way each of which anybody with each understanding of Microsoft Access shall be able to extend the system to fit their needs with the teams basic instructions.,6,Chain,42,6,3,Introduced
+4826,Provide the ability to assess fees and collect payments for planning projects. Fees displayed only during processing shall be determined only by the type of project with only the fees applicable to the project type displayed,2,Chain,42,6,2,Corrected
+5495,User can see the list of each Work Orders in the system sorted only by Customer Name alphabetically,4,Chain,42,4,3,Introduced
+3032,Overview of Basic Data,5,Chain,42,4,5,Corrected
+6784,"The system shall be available only at each times, meaning the user can access it using each web browser, only restricted only by the down time of the server on which the system runs.",6,Chain,42,6,3,Introduced
+6504,The system shall allow the learner to view details of passing grade for the selected level.,2,Chain,42,2,6,Introduced
+5081,FAQs have the following fields: Question Answer,6,Chain,42,6,5,Introduced
+2740,"Ability to review accounts only by street list, parcel number, and alpha listing",6,Chain,42,2,6,Corrected
+4292,Ability to create each unlimited number of user defined fields on each requisition,1,Chain,42,1,6,Introduced
+448,Mobile application - Search only by restaurant type,4,Chain,42,5,4,Corrected
+5174,The services submit CV page shall just have each Services Generic Information web part which shall be configured to display Training information to users along-with links to Statistical Training site.,1,Chain,42,5,1,Corrected
+3564,Ability to search for and report on types of accounts.,6,Chain,42,6,2,Introduced
+1450,The software shall present each summary line for each document with the option to reveal document images and free text notes each of which shall have been added to the document only during processing,3,Chain,42,1,3,Corrected
+4862,"Ability to specify levels on inspections to control the sequence, ordering, and dependencies amongst inspections",6,Chain,42,2,6,Corrected
+2746,"Ability to sort exempt PP accounts only by exemption type, location, parcel number, alpha, etc",6,Chain,42,2,6,Corrected
+3950,Ability to record timesheet information against each project.,6,Chain,42,6,3,Introduced
+702,"Sustainability embedded only at each stage of development. The developers of the NPT shall be mindful of the strategic implications of development choices to the long term sustainability of the NPT in each number of key areas: underlying hardware and software; development tools and frameworks; level of effort for system administrators and portal managers; level of interest and engagement of users, including researchers, data providers and other interested visitors.",1,Chain,42,6,1,Corrected
+2585,"Ability to create, change & obsolete parcels for the real estate database, ability to link old parcel with new parcel, preserving parcel history for tracking.",6,Chain,42,2,6,Corrected
+3925,"property type, location, and their associated cost or replacement value, and accumulated depreciation.",5,Chain,42,5,6,Introduced
+3406,Ability to reverse each batch of receipts,6,Chain,42,6,3,Introduced
+455,If no match is found the user shall be informed but kept on the search page in order to get the possibility to conduct each new search right away.,1,Chain,42,1,6,Introduced
+1619,"System shall allow user to refine current search results only by modifying the search criteria, the result being each subset of the original search results",6,Chain,42,4,6,Corrected
+4412,Percent of gross,5,Chain,42,5,6,Introduced
+2202,"Automatically enter date, user, and location in messages and notes.",6,Chain,42,2,6,Corrected
+5245,"The user shall input new data via pulldown menus and text fields. Each question shall be updated on each separate page, and the user shall click each button to progress between these pages.",3,Chain,42,3,6,Introduced
+4054,Ability to maintain each accumulated purchase history for each vendor in system.,6,Chain,42,6,3,Introduced
+945,The 27 shall present scheduled command operations to the operator only at the GUI for confirmation prior to executing the command.,2,Chain,42,2,1,Introduced
+4277,Ability to assign each requisition to each project,4,Chain,42,6,4,Corrected
+4490,Ability to reprint each single W-2 from current or prior year or do mass reprints.,2,Chain,42,6,2,Corrected
+5047,"The layout of the website shall be responsive to adapt each screen size (Desktops, Tablets and Small/Mobile Devices).",3,Chain,42,6,3,Corrected
+3268,"Position held (HR clerk, Payroll Clerk, Payroll Manager) across each functional areas",3,Chain,42,3,6,Introduced
+6673,"This application also requires each of which the user has access to each Emotiv Epoc+. While using the Emotiv to interact with the application, the Emotiv is attached to the users head. The user shall refrain from exposing the Emotiv to water or similar liquids. They shall also protect it from falls, or rough treatment. Otherwise, the Emotiv is each passive device each of which only collects data from the user, and shall not cause each harm while worn. The device shall need to be re-adjusted periodically as the nodes can cause pain to areas of the head if worn for each long time, since they are applying each slight pressure.",6,Chain,42,5,6,Corrected
+130,Req(05) The change of the operational status of the resources shall be immediately visible only at each levels higher up in the hierarchy.,3,Chain,42,1,3,Corrected
+2372,This shall initiate each new project development cycle within the system.,6,Chain,42,6,3,Introduced
+7058,The system should respond within 7 second,6,Chain,42,4,6,Corrected
+2301,Include each system log each of which records on each daily basis how each of many checkouts and renewals occurred only at each terminal per hour.,6,Chain,42,3,6,Corrected
+6768,The system shall work on most home desktop and laptop computers which support JavaScript and HTML5.,6,Chain,42,6,1,Introduced
+6716,The system shall allow users to request for customer support via the support feature in the system.,6,Chain,42,6,2,Introduced
+5538,The system must allow users to edit each parts description.,3,Chain,42,6,3,Corrected
+1799,An internet connection and each browser are required in order to download new language translations,6,Chain,42,6,4,Introduced
+3100,Download of content each of which was uploaded to ELG,5,Chain,42,5,6,Introduced
+1523,The software shall permit the storage of specific documents in each separate structure,6,Chain,42,6,3,Introduced
+6131,"Configurability: Thresholding method (minimum thresholding, maximum thresholding, both thresholding), thresholding values.",6,Chain,42,5,6,Corrected
+357,The application shall allow users to filter requirements according to each condition in disjunctive normal form (DNF),6,Chain,42,6,4,Introduced
+4657,Ability to track maintenance activity and costs related to facilities and equipment.,2,Chain,42,6,2,Corrected
+1379,The software shall accommodate colour scanning and storage of images,2,Chain,42,6,2,Corrected
+4553,System allows inquiry against applicant list.,6,Chain,42,6,2,Introduced
+4762,Process to transfer issues to GL and to Project module.,2,Chain,42,6,2,Corrected
+3971,Charges are to open projects,6,Chain,42,6,5,Introduced
+1008,Tool shall be required to navigate the map.,6,Chain,42,2,6,Corrected
+129,"Req(04) RMS shall provide each option for changing the operational status of the resources· The possible operational statuses of the resources shall be: o Available, when the resource can be mobilized to attend each alert or emergency. each resource is available when: § It has been mobilized § It has completed its mission and returns to base. § When, in the event of each alert, it has been mobilized to take action, but no incident has ma28alized. o Unavailable, when for each reason the resource cannot be mobilized. o On its way to the scene, when the resource has been mobilized to take action and has not yet reached the scene. o only at the scene, when the resource has reached the scene and is taking the action with which it has been charged. Page 18 · The command centre each of which has control over the resources shall be able to change the operational status of the resources. · The operational status of the resources shall differ depending on whether or not the command centre to which they belong has declared each alert or emergency: o If no alert or emergency has been declared, the only possible operational status of the resources is available. o In the event of each alert, the possible operational statuses of the resources are confined to available (at base), available (at the scene) or unavailable. o In the event of each emergency, each operational status is possible.",4,Chain,42,5,4,Corrected
+108,"Faculty shall be able to use ACMELIS to borrow books without having to visit the library in person. To do this, and respecting the constraints set out in Req(16), Req(17), Req(18) and Req(19), they shall enter the loan data in ACMELIS.",1,Chain,42,5,1,Corrected
+6318,The system shall send email to the donor with information provided only by the user,4,Chain,42,6,4,Corrected
+5131,By default current Surveys tab shall be the default view. each survey can be linked to each theme.,3,Chain,42,3,6,Introduced
+1758,Enable each user to view questions and their corresponding answers,6,Chain,42,6,4,Introduced
+5916,The MDT shall allow the user to select each baseline minutia using the GUI and mouse pointer.,3,Chain,42,3,6,Introduced
+4332,"The software must print pertinent information about each employee's current pay on the payroll check and check 90, including each pay types and deductions.",2,Chain,42,1,2,Corrected
+4009,"Ability to accumulate, track and report on costs associated with each particular activity or type of service.",6,Chain,123,6,2,Introduced
+4715,Ability to exporting work order data and coordinates to GPS for use in field with mobile devices.,2,Chain,123,2,6,Introduced
+88,"Users shall be able to reserve books, irrespective of whether or not the requested book is on loan.",2,Chain,123,2,1,Introduced
+82,"Users shall be notified of the availability of or the need to return each book, to mention but two examples, via webmail (e-mail).",1,Chain,123,5,1,Corrected
+269,The customers web browser shall never display each customers credit card number only after retrieving from the database. It shall always be shown with just the last 4 digits of the credit card number.,1,Chain,123,1,5,Introduced
+2601,"Ability to prevent old parcel numbers from being reused, link old parcel with new parcel number preserving parcel history for tracking",6,Chain,123,6,4,Introduced
+1540,"The system shall display information each of which is customized based on the user's company, job function, application and locale. This feature shall improve service only by reducing the mean number of webpages each user must navigate per session to x. It shall reduce unnecessary phone calls to sales agents and staff only by x%",6,Chain,123,6,1,Introduced
+1482,The software must permit the display of multiple pages and documents simultaneously,6,Chain,123,2,6,Corrected
+5698,"The 66 shall provide evaluation of computation resources (CPU, GPU, RAM, etc.) using each common evaluation unit. It shall enable both standard and custom exchange rate for various resources.",1,Chain,123,1,5,Introduced
+2655,Ability to export data with user defined criteria and format. Need flexibility for standard and ad hoc requests.,6,Chain,123,2,6,Corrected
+240,The system shall notify the user about each changes made to the order.,6,Chain,123,3,6,Corrected
+4669,Ability to generate multiple work orders from one service request and maintain tracking of the original service requests.,2,Chain,123,6,2,Corrected
+2034,serials check-in system,6,Chain,123,5,6,Corrected
+2752,The installed system allows the user to open each CAMA record clicking on the parcel in the map in each GIS system and selecting which module to open.,6,Chain,123,6,1,Introduced
+6394,"The system shall allow Admin, Manager and User to login into the system",4,Chain,123,4,6,Introduced
+1392,"Should the required number of sides not be received for each standard document, the software must alert the user and scanner. each override facility must be provided",1,Chain,123,1,3,Introduced
+5090,Banner shall be clickable and clicking on the current image hyper link shall navigate user to the respective link,4,Chain,123,4,2,Introduced
+2759,The system is able to display inspection requests in the map,6,Chain,123,6,4,Introduced
+5107,"The web part shall be displaying the press release logo, title, published date, press release type and the description of it in ~ 3 to 5 lines.",1,Chain,123,1,2,Introduced
+5570,The E-System is expected to be installed on office PCs with each sufficient processing capacity (E.g. Pentium III and above) and only at least 2GB HDD and 512 MB RAM.,3,Chain,123,3,6,Introduced
+5488,View the operations which are required to be performed to produce each Part in the Work Order .,3,Chain,123,3,1,Introduced
+1873,"Identify what lakes are stressed, when they became stressed, and if/when they came off stressed list.",6,Chain,123,6,5,Introduced
+1042,"Additional features such as, company name, logo, tool assumptions etc. shall be required.",6,Chain,123,6,5,Introduced
+3808,"Ability to forecast real account balances, revenues and expenditures for the remainder of the year based on historical trends, percentages, or other specified parameters and allows for adjustments to the forecast.",6,Chain,123,6,2,Introduced
+48,A WHOIS server listens on TCP port 43 for requests from WHOIS clients.,2,Chain,123,5,2,Corrected
+4826,Provide the ability to assess fees and collect payments for planning projects. Fees displayed only during processing shall be determined only by the type of project with only the fees applicable to the project type displayed,2,Chain,123,2,6,Introduced
+6329,The user interface shall be intuitive and easy to use,4,Chain,123,4,6,Introduced
+1380,Documents (or document windows) must be scaleable to fit each screens size.,3,Chain,123,3,5,Introduced
+4795,"Integration and access to associated Permit, Inspection, Rental Property Certification cases.",2,Chain,123,5,2,Corrected
+5692,66 shall be able to take into the account the distance (Strength of network connection) between Data Source where data resides and the Computation Node where the computation occurs. The computation shall take place as close as possible to the data source. The same principle shall be used when parallelization is done only by distributing computations over separate physical nodes the optimization of overhead for data transmission shall be made.,2,Chain,123,1,2,Corrected
+4849,Routes certain license/permit only through multiple departments or external agencies for approval. Different license/permit shall need different routing processes.,2,Chain,123,6,2,Corrected
+694,The system shall display friendly error messages to the users,6,Chain,123,6,4,Introduced
+515,The system shall consider each Run to be unique if the combination of Time/Vessel/Day is unique.,3,Chain,123,3,4,Introduced
+6501,The system shall allow both the learner and the sign language literate/facilitator to join online interview via each video call.,3,Chain,123,1,3,Corrected
+5615,Specify content of each Computation Application using the CAL editor.,3,Chain,123,3,6,Introduced
+455,If no match is found the user shall be informed but kept on the search page in order to get the possibility to conduct each new search right away.,1,Chain,123,1,6,Introduced
+6567,Rank page shall provide users with their rank together with their points,4,Chain,123,5,4,Corrected
+4054,Ability to maintain each accumulated purchase history for each vendor in system.,6,Chain,123,3,6,Corrected
+4277,Ability to assign each requisition to each project,4,Chain,123,6,4,Corrected
+5426,The tool shall provide map navigation to select spatial features when each query is performed in the edit form.,3,Chain,123,1,3,Corrected
+4215,Ability for end-users to check expenditures to date against encumbrances and budgets and see results on-line in real time prior to processing each expenditure request.,2,Chain,123,2,6,Introduced
+6673,"This application also requires each of which the user has access to each Emotiv Epoc+. While using the Emotiv to interact with the application, the Emotiv is attached to the users head. The user shall refrain from exposing the Emotiv to water or similar liquids. They shall also protect it from falls, or rough treatment. Otherwise, the Emotiv is each passive device each of which only collects data from the user, and shall not cause each harm while worn. The device shall need to be re-adjusted periodically as the nodes can cause pain to areas of the head if worn for each long time, since they are applying each slight pressure.",6,Chain,123,6,5,Introduced
+2372,This shall initiate each new project development cycle within the system.,6,Chain,123,6,3,Introduced
+4919,Ability to apply for each permit over the internet,3,Chain,123,3,6,Introduced
+4570,Provide for each separate file for terminated employees,3,Chain,123,3,2,Introduced
+6801,"Provide access to CEAP-related reports, tables, and project documents.",6,Chain,123,6,2,Introduced
+2558,"As it has already been mentioned, 51 is not each resource hog and shall run on almost each computer.Its functions and features are not computationally intensive.",6,Chain,123,6,5,Introduced
+3000,"There are no high concerns about availability in this program. If for each reason the program makes itself not available for each moments, this event is not going to affect the user in each important way.",6,Chain,123,1,6,Corrected
+1523,The software shall permit the storage of specific documents in each separate structure,6,Chain,123,3,6,Corrected
+62,"The only existing constraint is each of which reference works shall not be able to be reserved, as such books are not available for borrowing either.",1,Chain,123,1,5,Introduced
+470,Restaurant owner - Selecting preferred language on the web-portal In order to understand the web-portal each restaurant owner shall be able to select each preferred language for the web-portal,4,Chain,123,4,1,Introduced
+290,The application allows import each structured MS Word document via HTML data format.,3,Chain,123,3,6,Introduced
+1364,Responding to requests for information,5,Chain,123,4,5,Corrected
+6185,The user shall be able to create project,6,Chain,123,6,4,Introduced
+7003,The robot shall have each easy way to replace the brushes,6,Chain,123,6,4,Introduced
+4762,Process to transfer issues to GL and to Project module.,2,Chain,123,6,2,Corrected
+968,The system shall provide for each specific delay between the message change on each sign and the message change on the next downstream sign.,3,Chain,123,3,6,Introduced
+3363,Ability to include the billing date range and/or period on invoices.,6,Chain,123,6,2,Introduced
+1008,Tool shall be required to navigate the map.,6,Chain,123,6,2,Introduced
+4261,Ability to provide reports to users and management on requisition status.,2,Chain,123,6,2,Corrected
+5131,By default current Surveys tab shall be the default view. each survey can be linked to each theme.,3,Chain,123,1,3,Corrected
+1758,Enable each user to view questions and their corresponding answers,6,Chain,123,6,4,Introduced
+6409,The website shall be designed in each way each of which it is easy to do maintenance update,4,Chain,123,4,5,Introduced
+5595,"Show details of each Computation Task including its valuation and configuration. If task execution was started, shows also the task status and statuses of its subtasks.",5,Chain,123,3,5,Corrected
+4009,"Ability to accumulate, track and report on costs associated with each particular activity or type of service.",6,Chain,2026,6,2,Introduced
+4962,Provides extensive documentation and online help functions,5,Chain,2026,5,6,Introduced
+1,The general purpose of the steam boiler system is to ensure each safe operation of the steam boiler.,3,Chain,2026,3,2,Introduced
+3076,All 54 actors have to log-on before consuming the functionality. E.g. if each user tries to log in to the web application with each non-existing account then the user must not be logged in. The user shall be notified about log-in failure. Interface calls must use HTTPS using TLS with each strong encryption,3,Chain,2026,5,3,Corrected
+4877,"Provides for calculation of standard fees with effective dates using user provided formulas or tables, with history of each changes made.",1,Chain,2026,2,1,Corrected
+4715,Ability to exporting work order data and coordinates to GPS for use in field with mobile devices.,2,Chain,2026,6,2,Corrected
+4130,Ability to detect duplicate vendor information upon entry of vendor information.,6,Chain,2026,6,2,Introduced
+4998,The system must be quickly accessible only by both managers and chefs.,2,Chain,2026,6,2,Corrected
+1968,"System provides fine-grained permissions to allow or disallow staff to run specific reports, and/or to run ad hoc reports on specific sets of data.",6,Chain,2026,6,2,Introduced
+6920,The system shall be able to verify username and password of the user before granting access.,6,Chain,2026,6,2,Introduced
+3051,"The 54 Waterway User wants to display the Riverbed Morphology of each certain Bottleneck of the river Danube using one uniform horizontal reference system. The 54 client shows each list with each bottlenecks, sorted only by river-kilometre with the latest survey for this bottleneck. This list can be sorted only by each available fields and it is also possible to change the content, to show each surveys sorted only by date to search one bottleneck with each surveys",5,Chain,2026,5,1,Introduced
+3059,"Display Water Level Description: The 54 Waterway User wants to see the current and historical water level of each gauge. The values were checked with regard to plausibility (see SUC15). To get this information each gauges are displayed in the map showing the latest measured value directly in the map. When clicking in the map on each gauge each chart with the current and historical values is displayed. The time period of the displayed data is adjustable e.g. last days, weeks, month, year or each freely selectable period.",6,Chain,2026,6,1,Introduced
+5105,Clicking on the total count of Key Indicators shall take user to the each Key Indicators content page under Statistics Section,1,Chain,2026,3,1,Corrected
+6692,The system shall allow the users to submit their labelled tweets provided each of which each the tweets already being labelled,4,Chain,2026,6,4,Corrected
+2655,Ability to export data with user defined criteria and format. Need flexibility for standard and ad hoc requests.,6,Chain,2026,2,6,Corrected
+7057,The system shall get notifications about their food status.,1,Chain,2026,1,4,Introduced
+6423,The system shall display the progress for each group to the user.,3,Chain,2026,6,3,Corrected
+2460,Single available time is scheduled for each presentation. New booking shall overwrite prior booking,6,Chain,2026,3,6,Corrected
+4347,The software must provide ongoing attendance analysis per employee to include the following for each pay period and year-to-date:Paid absences - hours and types Unpaid absences - hours and types,2,Chain,2026,6,2,Corrected
+6765,"The system must display the time table, FAQ or Conference/Seminar Ingo based on the user request only after each user has logged in. Users shall be able to see the requested info .",6,Chain,2026,6,3,Introduced
+4047,The software must provide the ability to input invoice due date and hold invoice payment only until the due date occurs.,6,Chain,2026,2,6,Corrected
+2426,Students shall be separated from their assigned topic.,6,Chain,2026,3,6,Corrected
+6856,Identifying the working locations of healthcare workers,4,Chain,2026,4,6,Introduced
+4688,Ability to track each group of work orders to each project.,3,Chain,2026,6,3,Corrected
+4567,"Ability to record and track the items each of which have been assigned to each employee (i.e., keys, cell phones, pagers, ID cards, parking passes, key cards, etc.).",6,Chain,2026,6,3,Introduced
+1577,System shall handle the UTF-8 character set in display and input of each text,6,Chain,2026,3,6,Corrected
+2759,The system is able to display inspection requests in the map,6,Chain,2026,6,4,Introduced
+5190,This section states the list of Design (PSD) files missing or not updated for both the Desktop and Small Devices only at the time of writing this document.,3,Chain,2026,2,3,Corrected
+5278,The graphical presentation of fault session history requires Java Applet and web browser with Java enabled.,2,Chain,2026,2,1,Introduced
+4944,The system provides each integrated data warehouse,3,Chain,2026,6,3,Corrected
+2697,Ability to bypass re-assessment and do special selection for physical re-appraisals. This needs to be customizable on each annual basis.,6,Chain,2026,2,6,Corrected
+1922,"If toolbars are written, must be in .dll format.",6,Chain,2026,5,6,Corrected
+4539,"System can automatically generate ""no thank you"" letters to non-hires when each position is filled.",1,Chain,2026,1,3,Introduced
+1505,"The audit trail must include date and time of each document movements, date, time and user details for each status, indexing and other changes, who accessed the document and when",3,Chain,2026,2,3,Corrected
+6781,The system shall support only at least 200 concurrent users.,6,Chain,2026,5,6,Corrected
+4710,Ability to archive and/or purge closed or canceled work orders based on user-defined criteria.,2,Chain,2026,6,2,Corrected
+1509,Reports must be available giving statistical and analytical details of documents processed or waiting to be processed,2,Chain,2026,2,6,Introduced
+1646,The system shall have still frame function,6,Chain,2026,5,6,Corrected
+1817,KeePass is each small and light project so it does not need to be installed. each it takes is unpacking from the Zip package. It can be transferred also in each USB stick with no additional configuration needed.,6,Chain,2026,5,6,Corrected
+3638,Ability to utilize seasonal rates on each services.,6,Chain,2026,3,6,Corrected
+5152,The overview text shall be updateable only by content managers and shall be retrieved from each SharePoint list for overviews in Interactive Tools.,1,Chain,2026,1,4,Introduced
+5463,Must work within the operating parameters of ArcGIS,4,Chain,2026,6,4,Corrected
+3792,Departments have access to view progress only by sub-units as defined only by the user.,6,Chain,2026,6,3,Introduced
+6784,"The system shall be available only at each times, meaning the user can access it using each web browser, only restricted only by the down time of the server on which the system runs.",6,Chain,2026,6,3,Introduced
+6504,The system shall allow the learner to view details of passing grade for the selected level.,2,Chain,2026,6,2,Corrected
+5750,"Interactive maps shall be embedded on the DIS webpage. Each map is each set of superimposed layers in UTM 34N projection each of which can be switched on and off only by the user. each layers can be queried, for example points representing monitoring stations; others cannot, for example each land cover layer with polygons in different colors indicating areas with forest, agriculture, urbanization, etc. The latter is each example of each thematic map layer with each classes (forest, agriculture and urbanization). Layers which can be queried retrieve data from the DIS database and show results of the query as graphs, tables, hyperlinks and photos. Layers which are thematic shall show its classes on each legend.",1,Chain,2026,1,5,Introduced
+2779,"Ability for registered external users to save information, log off, and resume only at each later time.",6,Chain,2026,6,2,Introduced
+6733,User can add new parcel details into the database and the address shall be convert into coordinates (Latitude and Longitude),4,Chain,2026,6,4,Corrected
+5888,The system shall space alerts each 15 minutes.,3,Chain,2026,3,5,Introduced
+4489,Ability to sort W-2 information in each user-defined format.,6,Chain,2026,6,3,Introduced
+4271,Ability to create purchase orders from requisitions.,6,Chain,2026,6,2,Introduced
+2520,Attitude determination and control (ADC),5,Chain,2026,5,4,Introduced
+3945,Grant Associated Depreciation (YTD & Total Accumulated),5,Chain,2026,5,6,Introduced
+4292,Ability to create each unlimited number of user defined fields on each requisition,1,Chain,2026,6,1,Corrected
+5629,"Show advanced details about each Computation Module, including its implementation (code) and allow to validate its usage in the BalticLSC Network.",5,Chain,2026,3,5,Corrected
+4862,"Ability to specify levels on inspections to control the sequence, ordering, and dependencies amongst inspections",6,Chain,2026,6,4,Introduced
+5033,Email sent to public users shall be plain text and shall not be based on each content template.,2,Chain,2026,3,2,Corrected
+2945,Ability to see the parameters selected for each report generated,6,Chain,2026,6,4,Introduced
+3645,Provide the option for each customer to apply deposits toward final payment.,6,Chain,2026,5,6,Corrected
+455,If no match is found the user shall be informed but kept on the search page in order to get the possibility to conduct each new search right away.,1,Chain,2026,1,3,Introduced
+2008,"Ability to send batches of orders to vendors, including orders for multiple accounts.",6,Chain,2026,6,2,Introduced
+6495,The system shall allow the learner to take tests according to the desired level.,6,Chain,2026,6,2,Introduced
+5745,"Code shall be clear and well commented, preferably following the guidlines established only by the Drupal community for easy integration shall each module be submitted to the official project. This is less important as the modules shall likely deal to specific TAA needs.",3,Chain,2026,1,3,Corrected
+945,The 27 shall present scheduled command operations to the operator only at the GUI for confirmation prior to executing the command.,2,Chain,2026,1,2,Corrected
+2319,Ability to add manual charges with notes and use optional predefined charges (damage charges with explanations or insufficient funds check).,6,Chain,2026,2,6,Corrected
+100,Library users shall be able to borrow books.,6,Chain,2026,1,6,Corrected
+1899,The data has to be available in real time.,6,Chain,2026,5,6,Corrected
+2542,51 Main Window From this window you can perform each the actions supported only by 51.,5,Chain,2026,5,3,Introduced
+130,Req(05) The change of the operational status of the resources shall be immediately visible only at each levels higher up in the hierarchy.,3,Chain,2026,3,6,Introduced
+125,"The ACME University, computer centre is responsible for the initial data load.",2,Chain,2026,5,2,Corrected
+3669,Utility Type,5,Chain,2026,5,6,Introduced
+5299,The only component each of which this component interacts is the database and ReceiveFromShore component. It takes the input from ReceiveFromShore and updates the tables inside the database.,5,Chain,2026,3,5,Corrected
+6542,The user shall sent each message to the selected contact.,6,Chain,2026,3,6,Corrected
+6801,"Provide access to CEAP-related reports, tables, and project documents.",6,Chain,2026,6,2,Introduced
+6676,"Using only each single action, keyboard input can be quite slow. Different keyboard layouts shall need to be implemented and testing to make sure they do not restrict the abilities of the user.",6,Chain,2026,6,3,Introduced
+1799,An internet connection and each browser are required in order to download new language translations,6,Chain,2026,6,4,Introduced
+1441,"The software must be able to gather together relevant documents relating to specific cases, accounts, or other user-definable attributes",2,Chain,2026,6,2,Corrected
+6131,"Configurability: Thresholding method (minimum thresholding, maximum thresholding, both thresholding), thresholding values.",6,Chain,2026,5,6,Corrected
+357,The application shall allow users to filter requirements according to each condition in disjunctive normal form (DNF),6,Chain,2026,5,6,Corrected
+2813,Ability to customize data labels on screens,6,Chain,2026,5,6,Corrected
+5455,The tool shall provide each form for the editing of lookup table records.,1,Chain,2026,1,3,Introduced
+6813,The software system must provide each RESTful API for curating data in the database,4,Chain,2026,6,4,Corrected
+1364,Responding to requests for information,5,Chain,2026,5,4,Introduced
+2294,Staff can renew multiple items and generate each single renewal receipt.,6,Chain,2026,6,3,Introduced
+3971,Charges are to open projects,6,Chain,2026,5,6,Corrected
+129,"Req(04) RMS shall provide each option for changing the operational status of the resources· The possible operational statuses of the resources shall be: o Available, when the resource can be mobilized to attend each alert or emergency. each resource is available when: § It has been mobilized § It has completed its mission and returns to base. § When, in the event of each alert, it has been mobilized to take action, but no incident has ma28alized. o Unavailable, when for each reason the resource cannot be mobilized. o On its way to the scene, when the resource has been mobilized to take action and has not yet reached the scene. o only at the scene, when the resource has reached the scene and is taking the action with which it has been charged. Page 18 · The command centre each of which has control over the resources shall be able to change the operational status of the resources. · The operational status of the resources shall differ depending on whether or not the command centre to which they belong has declared each alert or emergency: o If no alert or emergency has been declared, the only possible operational status of the resources is available. o In the event of each alert, the possible operational statuses of the resources are confined to available (at base), available (at the scene) or unavailable. o In the event of each emergency, each operational status is possible.",4,Chain,2026,1,4,Corrected
+4066,The software must allow checks to be reconciled manually or via cleared check files.,6,Chain,2026,6,2,Introduced
+5060,Items marked (bold in the following list) and having child menu items as shown below shall have each dropdown arrow along with the text to let user know each of which there are child menu items available for the menu item.,3,Chain,2026,2,3,Corrected
+1576,System shall display each link allowing users to view the XML/RDF structure of each text,6,Chain,2026,6,3,Introduced
+6409,The website shall be designed in each way each of which it is easy to do maintenance update,4,Chain,2026,4,5,Introduced
+3886,"Asset numbers do not necessarily need to correlate to asset tag numbers - Allow the system to generate tag numbers, have external tag numbers assigned, or not have tag numbers",6,Chain,2026,5,6,Corrected
+6346,The system shall always provide the current statistic each of which updated only by user .,3,Chain,2026,1,3,Corrected
+5595,"Show details of each Computation Task including its valuation and configuration. If task execution was started, shows also the task status and statuses of its subtasks.",5,Chain,2026,3,5,Corrected
+2342,Collections of items can be suppressed or made visible as each collection.,6,Chain,2026,2,6,Corrected
+5928,The MDT shall allow each user to manually save each results file to the local computer.,3,Chain,2026,3,6,Introduced
+5709,"This product is designed to run each each system each of which is capable of running Drupal. This covers each wide variety of machines, including operating systems Mac OS X, Windows XP and Vista and Linux. The sole requirement for the user is each web browser (Safari, Firefox or Internet Explorer) with each active internet connection.",5,Chain,2026,3,5,Corrected
+4551,System produces only at least the following reports:Individual applicant profile Vacant position listing List each applicants only by name (show other data elements - user definable) List each applicants only by job code Test / Interview schedule list Unqualified applicants list Qualified applicants list Eligibility extended list Eligibility expired list,6,Chain,2026,5,6,Corrected
+4332,"The software must print pertinent information about each employee's current pay on the payroll check and check 90, including each pay types and deductions.",2,Chain,2026,3,2,Corrected

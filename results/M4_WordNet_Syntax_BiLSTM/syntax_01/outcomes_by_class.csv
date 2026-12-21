@@ -1,0 +1,7 @@
+true_class,Both Correct,Corrected by M4,Introduced by M4,Both Incorrect,Net Corrected
+Lexical,51,14,58,78,-44
+Syntactic,68,37,30,126,7
+Semantic,87,33,24,117,9
+Syntax,99,11,21,73,-10
+Pragmatic,195,27,16,122,11
+Clean,1348,114,60,191,54

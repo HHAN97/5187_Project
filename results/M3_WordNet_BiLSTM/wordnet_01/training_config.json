@@ -1,0 +1,35 @@
+{
+    "model": "WordNetBiLSTM",
+    "data_hash": "cd8135adcf63eee14afe4c965eab60543ee536dc3ada46730a1b4bdd14a7a117",
+    "vocabulary_key": "1baa180780aac6ae",
+    "embedding_dim": 300,
+    "hidden_size": 128,
+    "wordnet_dim": 2,
+    "batch_size": 64,
+    "num_epochs": 20,
+    "learning_rate": 0.001,
+    "class_names": [
+        "Lexical",
+        "Syntactic",
+        "Semantic",
+        "Syntax",
+        "Pragmatic",
+        "Clean"
+    ],
+    "device": "cpu",
+    "torch_version": "2.14.1+cpu",
+    "training_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "training_samples": 4662,
+    "validation_samples": 999,
+    "vocabulary_size": 5993,
+    "optimizer": "Adam",
+    "loss_function": "CrossEntropyLoss",
+    "pooling": "Global Max Pooling",
+    "embedding_trainable": true,
+    "data_augmentation": false,
+    "selection_metric": "Validation Macro-F1"
+}

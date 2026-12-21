@@ -1,0 +1,6 @@
+feature_group,model_with,comparison_model,with_macro_f1,comparison_macro_f1,contribution_pp
+All contextual features,M3+ Full,M3 Static Only,0.5416806492824243,0.5156025410706979,2.6078108211726403
+Margin features,M3+ Full,M3+ Entropy,0.5416806492824243,0.5357079740672542,0.5972675215170087
+Entropy features,M3+ Full,M3+ Margin,0.5416806492824243,0.5348316503310262,0.6848998951398122
+Static WordNet features,M3+ Full,M3+ Context Only,0.5416806492824243,0.5356682526707345,0.6012396611689841
+Contextual instead of static,M3+ Context Only,M3 Static Only,0.5356682526707345,0.5156025410706979,2.006571160003656

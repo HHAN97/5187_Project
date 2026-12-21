@@ -1,0 +1,19 @@
+{
+    "primary_configuration": "full",
+    "primary_selection_metric": "Mean Validation Macro-F1",
+    "secondary_configuration": "context_only",
+    "secondary_analysis": "Lexical Ambiguity Performance",
+    "test_configurations": [
+        "static_only",
+        "static_margin",
+        "static_entropy",
+        "context_only",
+        "full"
+    ],
+    "training_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "checkpoint_selection": "Best Validation Macro-F1 per Seed"
+}

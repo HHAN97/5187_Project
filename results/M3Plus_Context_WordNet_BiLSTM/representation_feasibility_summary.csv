@@ -1,0 +1,4 @@
+method,samples,correct_predictions,top1_accuracy,mean_expected_rank,mean_similarity_margin
+A_target_aware,7,4,0.5714285714285714,2.0,0.12540667397635324
+B_definition_only,7,7,1.0,1.0,0.17690306901931763
+C_definition_examples,7,6,0.8571428571428571,1.1428571428571428,0.1816912932055337

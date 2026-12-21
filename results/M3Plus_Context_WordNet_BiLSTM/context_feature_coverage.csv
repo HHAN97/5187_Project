@@ -1,0 +1,3 @@
+,samples,content_tokens,wordnet_covered_tokens,polysemous_tokens,wordnet_coverage_pct,eligible_requirements,requirements_without_polysemy,requirement_coverage_pct
+Train,4662,52130,48645,42853,93.31478994820641,4644,18,99.61389961389962
+Validation,999,11328,10587,9377,93.45868644067797,992,7,99.2992992992993

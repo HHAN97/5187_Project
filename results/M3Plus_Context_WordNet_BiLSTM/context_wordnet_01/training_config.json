@@ -1,0 +1,58 @@
+{
+    "model": "ContextWordNetBiLSTM",
+    "data_hash": "411c3ec93372e3718cee9edc774027c031192df82b053fbd50734fc717aa3226",
+    "vocabulary_key": "1baa180780aac6ae",
+    "embedding_dim": 300,
+    "hidden_size": 128,
+    "batch_size": 64,
+    "num_epochs": 20,
+    "learning_rate": 0.001,
+    "class_names": [
+        "Lexical",
+        "Syntactic",
+        "Semantic",
+        "Syntax",
+        "Pragmatic",
+        "Clean"
+    ],
+    "device": "cpu",
+    "torch_version": "2.14.1+cu130",
+    "configuration": "full",
+    "feature_names": [
+        "avg_candidate_senses",
+        "polysemy_ratio",
+        "mean_margin_uncertainty",
+        "max_margin_uncertainty",
+        "mean_sense_entropy",
+        "max_sense_entropy"
+    ],
+    "wordnet_dim": 6,
+    "training_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "training_samples": 4662,
+    "validation_samples": 999,
+    "vocabulary_size": 5993,
+    "optimizer": "Adam",
+    "loss_function": "CrossEntropyLoss",
+    "pooling": "Global Max Pooling",
+    "embedding_trainable": true,
+    "semantic_encoder_trainable": false,
+    "data_augmentation": false,
+    "selection_metric": "Validation Macro-F1",
+    "context_feature_config": {
+        "representation_method": "B_definition_only",
+        "semantic_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "wordnet_version": "3.0",
+        "temperature": 0.1,
+        "batch_size": 64,
+        "normalize_embeddings": true,
+        "max_sequence_length": 256,
+        "minimum_candidate_senses": 2,
+        "no_polysemous_word_value": 0.0,
+        "nltk_version": "3.10.4",
+        "sentence_transformers_version": "5.7.0"
+    }
+}

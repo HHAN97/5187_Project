@@ -1,0 +1,14 @@
+{
+    "feature_names": [
+        "avg_candidate_senses",
+        "polysemy_ratio",
+        "mean_margin_uncertainty",
+        "max_margin_uncertainty",
+        "mean_sense_entropy",
+        "max_sense_entropy"
+    ],
+    "feature_dimension": 6,
+    "normalization": "StandardScaler",
+    "scaler_fit": "eligible_training_samples_only",
+    "missing_context_scaled_value": 0.0
+}

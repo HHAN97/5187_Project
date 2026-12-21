@@ -1,0 +1,7 @@
+label,class_name,total,single_word,very_short,long_text,very_long,very_short_pct,long_text_pct
+1,Lexical,474,0,0,11,3,0.0,2.32
+2,Syntactic,615,0,0,0,0,0.0,0.0
+3,Semantic,614,0,0,0,0,0.0,0.0
+4,Syntax,504,0,5,2,1,0.99,0.4
+5,Pragmatic,834,22,269,5,2,32.25,0.6
+6,Clean,4020,0,27,22,4,0.67,0.55

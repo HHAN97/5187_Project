@@ -1,0 +1,101 @@
+﻿annotation_id,requirement,manual_label,confidence,notes
+A001,"The GUI shall provide the ability to display the status of one device only at the detail level, showing each sensor data for each of which device",5,L,"unclear device referent in ""which device"""
+A002,Summary of average and median staff time for permit types for completed projects,4,H,no verb
+A003,list associated documents,5,M,does not identify what associated with
+A004,"The software must be licensed on each individual basis for smaller companies, as well as only through each multi-license deal for larger corporations.",3,H,does not identify the boundary of smaller company and lager corporation
+A005,Allows to create each Computation Application Request specifying details of each Computation Application user needs.,3,M,"scope of ""each"" across requests and applications"
+A006,System shall check whether the size of the video is less than 20 minutes or 1024 MB .,3,M,"duration or file size threshold, or both?"
+A007,Ability to provide for multiple salary schedules.,3,H,"boundary of ""multiple"""
+A008,Ability to preview individual records in MARC format only by highlighting each line in each browse list.,2,H,"""...MARC format only"" or ""only by highlighting..."""
+A009,Customer shall be able to function the heating and cooling only through traditional interfacing.,1,M,"""function"" as operate or make operational"
+A010,"All the above information is produced as part of viewing each old session, and is produced while executing each new session. In the latter case, since the session is in action, the data mining component can suggest skipping each event to another. The skipping suggestion is based on the history of the current fault.",1,M,"""session"" as viewing period or program run"
+A011,MAINTAINABILITY: The system shall maintain correct schedules of labs and the documentation of each the lab equipment.,2,M,"""of labs"" for schedules alone or documentation too?"
+A012,Ability to accommodate organizational changes and carry history forward.,2,M,carry history forward separately or as part of changes?
+A013,create each response document,5,H,who create the response document?
+A014,"Ability to support workflow for payroll processes including time entry, multiple-levels of payroll approval, payroll submission to Clerk-Treasurer, payroll correction.",2,H,"""multiple-levels"" for approval only or other steps too?"
+A015,The system shall receive text input from the user,6,H,
+A016,"Solar Radiation Tool shall be required for estimating Solar resource potential for each particular building level or, for cluster of buildings and selected area.",1,M,"""level"" as floor or scale of analysis"
+A017,Update Cluster Node details,5,H,missing information of details
+A018,It shall be possible to store frequently used search criteria,5,H,whose search history?
+A019,"As described under WM 8 each click on each queryable map, triggers each database query. Depending on the map layer three situations can be distinguished: No time-series or depth profiles; only each record with data about the clicked site is retrieved from the database Time-series as well as site data are retrieved as each 1-many relation: typically, 1 monitoring station, each of many samples Two independent variables, time and depth: typically, depth profiles in each lake or reservoir.",1,H,"""query"" as database operation or user request"
+A020,Allows the user to Cancel Registration and returns to Main Menu,2,M,"who returns to Main Menu, user or system?"
+A021,Ability to create sign-in sheets,6,H,
+A022,"Ability to verify, flag, and report on discrepancies in data elements moved between Register Of Deeds and Real Property Listing system",6,H,
+A023,"Ability to create and track each requisitions only by date, only by requester, only by budget, only by item, by action item, etc.",2,H,one filter only or combined filters?
+A024,"CFM keeps track of each creatures in the game, including the player.",3,L,"scope of ""each"" including the player"
+A025,Show credit statistics for Machine,5,M,what machine and what credit?
+A026,"Limit of detection or quantification, standard limits, outlier limits and inter-parameter constraints shall be used to draw visual attention to observed values outside these limits or values otherwise breaking the rules. The attention could be special background colors and each tooltip when such extreme values are shown as tables.",1,L,"""limit"" as detection threshold or permitted maximum"
+A027,Ability to perform HR-related transactions both real-time and in batch.,6,H,
+A028,The system shall allow each visitor to select the language used on the front end.,6,H,
+A029,"For registered users, email and/or mobile phone number shall be used only by each Forgot password function to return each temporary password via email or SMS to each forgetful user.",2,H,"""only by"" or ""only to return passwords""?"
+A030,The library shall maintain each component list consisting of Module Specification Files (MSF) or metadata each of which can be used in each emulator.,5,M,"unclear referent of ""which"""
+A031,The end position of the hand is must be into the angle of sight.,1,L,"""hand"" as body part or dial pointer"
+A032,"The color codes shall be stored in SharePoint Themes List. The schema for the list is mentioned in section (5.10.3). Content Managers shall be able to update color codes for each theme anytime, they wish. This change shall be reflected in Home Page, Statistics and Surveys sections of the website including anywhere else where themes branding shall be getting used.",6,M,
+A033,System supports rotating collections (such as large print and audiobook collections).,6,M,
+A034,The software must support each automatic payroll check reversal for voided checks.,6,H,
+A035,The system must have the provision so each of which the Farmer shall be able to make each application for the PGS local group.,4,H,"""so each of which"""
+A036,The services submit CV page shall just have each Services Generic Information web part which shall be configured to display Submit CV information to users along-with link to SCADs job portal.,1,M,"""link"" as hyperlink or portal integration"
+A037,The user interface must be GUI based.,6,H,
+A038,Generate tabular reports of selected data,4,M,missing final period after command
+A039,User shall able to select each area on to the map for calculating the solar radiation only through pre-processed datasets.,3,M,"scope of ""each area"" and dataset restriction"
+A040,The tool shall provide tools for querying species habitat data and navigate to each of which query result. (See section 4.3) The tool shall set the edit feature to the selected Species Habitat Feature Class type.,1,M,"""feature"" as geographic object or software function"
+A041,Checkout page consists of 3.5.2.1. each text box for promotion 3.5.2.2. each overview of the purchase,3,L,"number of text boxes and overviews implied by ""each"""
+A042,The MDT shall allow the user to select each target minutia on the other fingerprint.,3,M,every target or one at a time?
+A043,"Ability to estimate budget amounts of projects only by using standard costing for personnel, equipment, materials, and contract resources.",1,M,"""resources"" as contracted staff or supplies"
+A044,NFR-6. The system correctly maintains the date and time.,3,M,"no accuracy standard for ""correctly"""
+A045,System shall check whether sender and receiver are friends to allow sending only by SMS.,2,M,SMS only for sending or for the friendship check?
+A046,The system must support the scanning of different sizes and weights of paper including card,2,M,"""including card"" modifies paper or the full list?"
+A047,Downtime only after failure shall not exceed x hours.,5,M,missing external value for x
+A048,"The GUI shall display each separate window requesting confirmation of the command upon receiving each command either from the user only at the keyboard, or from each scheduled sequence of commands.",2,M,keyboard only for user input or all commands?
+A049,Each page in this section shall follow the layout mentioned for About Us in Content Page Layouts section,6,M,
+A050,"The system shall set the archive flag for the Species Habitat record, archives the associations, and archives the linked spatial features. The result shall be to prevent the record/feature from drawing or being captured only by spatial and tabular queries.",2,H,"""only"" for queries or drawing too?"
+A051,The systems back-end servers shall never display each customers password. The customers password shall be reset but never shown.,2,L,"scope of ""never"" across reset and display clauses"
+A052,The tool shall zoom to and highlight the current species habitat record displayed in the query/edit form if linked to spatial data and shall prompt user when the species habitat record is not linked to each spatial data.,6,M,
+A053,This shall explain what the user can do once the successfully login to the site.,5,H,"what does ""This"" refer to?"
+A054,The application shall be able to adapt to each softwares environment according to their phone size.,3,L,scope of adaptation across environments and phone sizes
+A055,Ability to set and track the # and dollar amount of requisitions to each certain vendor and require each justification note if usage exceeds either limit in each set # of days.,1,M,"""track"" as record totals or monitor against limits"
+A056,Edit Computation Module,5,M,which module details to edit?
+A057,DIS data for the general user; these files shall also function as templates for uploads only by logged-in users,1,M,"""templates"" as sample files or required formats"
+A058,Teacher shall be able to view each student's attendance record,6,H,
+A059,"The 54 Waterway User gets each overview of the situation and therefore the base data layers are shown. Depending on the scale of the map, layers are switched on or off or additional information is displayed. each common harmonized visualisation is needed. The visualization takes place according to the IENC standard; in addition, results of international projects like Danube Stream or RIS COMEX have to be considered.",3,M,"unclear meaning of ""considered"""
+A060,The system shall support Internet Explore.,6,M,
+A061,Send e-Tickets to passengers smart-phone (by email or text),4,H,"missing possessive in ""passengers smart-phone"""
+A062,Ability to view account alerts for delinquency,6,M,
+A063,Allow user to enter Twitter main screen,6,M,
+A064,The website shall support both English and Arabic,6,H,
+A065,"Complies with state and federal laws and statutes each of which protect the confidentiality, integrity and availability of student information such as regulations from FERPA (Family Educational Rights and Privacy Act) and HIPAA (Health Insurance Portability and Accountability Act).",6,M,
+A066,Ability to allow employees to register for class directly,6,M,
+A067,The system shall hash the password before storing it into the database.,6,H,
+A068,Activate / deactivate each Cluster Node,5,M,when to activate or deactivate?
+A069,Ability to interface to each contract file for contract items,4,M,"incomplete ""Ability to"" statement without final period"
+A070,KeePass must be downloaded and installed,5,M,who installs KeePass?
+A071,Enter Project Details,5,H,which project details?
+A072,The application shall allow users to save the opened document into each file.,3,H,"which files does ""each file"" include?"
+A073,Calendar to track leave (easily see how much time has been used instead of having to go to Big Ben to see it),4,M,noun phrase without a main verb or final period
+A074,The system shall allow the user to validate postage payment receipt.,1,M,"""receipt"" as proof of payment or receiving payment"
+A075,"If the internet service gets disrupted while sending information to the server, the information can be send again for verification.",4,H,"""be send"" → ""be sent"""
+A076,A search box shall allow users to let the software zoom in to labelled map features or let the user know each of which the searched feature does not exist. each visible layers shall be searched. The search shall start before typing of the full label has been completed.,4,H,"""each of which"" and ""each visible layers"""
+A077,Select Topic,5,M,which list of topics?
+A078,"The 27 software shall monitor, display, and update the database with the status of each system field elements.",2,M,"which actions share ""the database"" as object?"
+A079,The system shall allow each visitor to register,6,H,
+A080,The system shall allow admin to upload the tweet set in excel format,6,M,
+A081,The system shall allow users to make each reservation for their vehicle collection,4,M,missing final period
+A082,"The system shall allow each visitor to navigate (pan, zoom in and out) each distribution map",6,H,
+A083,The system must allow user both to edit and modify operation total time. (only business hours are valid data).,3,M,unspecified business hours
+A084,Offers each extended text editor options for writing comments or modifying questions using colored text to outline most useful phrases.,2,H,colored text for questions only or comments too?
+A085,Ability to carry forward approval and user contact information from the requisition to the purchase order.,1,M,"""approval"" as authorization or stored approval record"
+A086,The system shall save the details each of which have been entered only by the user and save it into the database.,4,M,"plural ""details"" but singular ""it"""
+A087,The system shall compile newly migrated data into spreadsheet reports for the track usage module.,6,M,
+A088,"User shall able to get online help, and user manual (both web-based and documented in PDF) to execute each functionalities of the Web-GIS tool.",1,M,"""online"" as web-based or in-app help"
+A089,"The software must separate different types of 1099's within system, and print year-end 1099's.",6,M,
+A090,Ability to store order status notes in the order record; e.g. if order status is 'canceled' we need to be able to store each reason like 'unrecognizable isbn' or 'title has been postponed'.,6,H,
+A091,The time taken to generate requirement shall be less than 5 seconds.,6,M,
+A092,Schedule of Disposals,5,M,missing context for disposal type and schedule
+A093,The system shall allow the data manager to import each institution resource,5,M,what counts as an institution resource?
+A094,Search option,5,M,search for what?
+A095,Provides identification for non-renewable license/permit/permit types and ability to automatically remove these upon expiration from active license/permit/permit list,2,M,"""non-renewable"" applies to licenses alone or all types?"
+A096,The system shall display the saved labelled tweets if user log in the system again,6,M,
+A097,"The webpages we work on shall provide good error output on forms the clients shall complete. Warning messages shall appear when something is incomplete, and Error messages shall appear in the unlikely event each of which something doesn't work as intended, as well as information on how to resolve the issue relevant to the user.",5,M,"""we"" and ""something"" depend on missing context"
+A098,Customer shall be able to function the air quality only through traditional interfacing.,1,M,"""function"" as operate or make operational"
+A099,"View the spatial impact of each person's application with other active applications on-line so the applicant or evaluator has each visual of who else is available to compete for quantities with. Also include application and permit data on-line, either with scanned documents or access to database. The historical data shall also be available, but viewing restrictions for certain legal documents has to be followed. Be able to query only by geographic area or permit number.",2,M,"""only"" for geographic area or both filters?"
+A100,The system shall allow User to buy the ticket,6,H,

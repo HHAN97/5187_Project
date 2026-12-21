@@ -1,0 +1,50 @@
+{
+    "dataset": "Fault-Prone SRS Dataset",
+    "original_samples": 7061,
+    "cleaned_samples": 6761,
+    "modeling_samples": 6661,
+    "train_samples": 4662,
+    "validation_samples": 999,
+    "test_samples": 1000,
+    "human_review_samples": 100,
+    "split_random_seed": 42,
+    "split_ratios": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "label_mapping": {
+        "1": "Lexical",
+        "2": "Syntactic",
+        "3": "Semantic",
+        "4": "Syntax",
+        "5": "Pragmatic",
+        "6": "Clean"
+    },
+    "annotation_quotas": {
+        "1": 17,
+        "2": 17,
+        "3": 17,
+        "4": 17,
+        "5": 16,
+        "6": 16
+    },
+    "model_input_column": "normalized_text",
+    "target_column": "label",
+    "source_encoding_used": "latin1",
+    "preprocessing": {
+        "whitespace_normalization": true,
+        "case_insensitive_duplicate_detection": true,
+        "preserve_case_in_model_input": true,
+        "preserve_punctuation": true,
+        "remove_stopwords": false,
+        "stemming": false,
+        "exclude_conflicting_labels": true,
+        "data_augmentation": false
+    },
+    "library_versions": {
+        "pandas": "2.2.3",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.6.1"
+    }
+}

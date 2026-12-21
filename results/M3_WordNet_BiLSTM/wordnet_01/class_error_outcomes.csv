@@ -1,0 +1,7 @@
+true_class,Both Correct,Corrected by M3,Introduced by M3,Both Incorrect,Net Corrected
+Lexical,73,36,16,76,20
+Syntactic,70,28,33,130,-5
+Semantic,79,32,26,124,6
+Syntax,107,13,10,74,3
+Pragmatic,200,11,23,126,-12
+Clean,1345,63,117,188,-54

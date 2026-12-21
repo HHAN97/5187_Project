@@ -1,0 +1,7 @@
+class_name,Train Coverage (%),Validation Coverage (%)
+Lexical,100.0,100.0
+Syntactic,100.0,100.0
+Semantic,100.0,100.0
+Syntax,99.6875,100.0
+Pragmatic,97.30700179533214,94.9579831932773
+Clean,99.92492492492492,99.82486865148861

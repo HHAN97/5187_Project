@@ -1,0 +1,7 @@
+,precision,recall,f1-score,support
+Lexical,0.0,0.0,0.0,67.0
+Syntactic,0.0,0.0,0.0,87.0
+Semantic,0.0,0.0,0.0,86.0
+Syntax,0.0,0.0,0.0,69.0
+Pragmatic,0.0,0.0,0.0,119.0
+Clean,0.5715715715715716,1.0,0.7273885350318471,571.0

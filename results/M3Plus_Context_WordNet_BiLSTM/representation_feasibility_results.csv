@@ -1,0 +1,22 @@
+sentence,target_word,method,expected_senses,top_prediction,correct,expected_rank,top_similarity,similarity_margin
+The customer deposited cash into an account at the bank.,bank,A_target_aware,"depository_financial_institution.n.01, bank.n.09",depository_financial_institution.n.01,True,1,0.6581693291664124,0.036762893199920654
+The customer deposited cash into an account at the bank.,bank,B_definition_only,"depository_financial_institution.n.01, bank.n.09",depository_financial_institution.n.01,True,1,0.4481489658355713,0.016734957695007324
+The customer deposited cash into an account at the bank.,bank,C_definition_examples,"depository_financial_institution.n.01, bank.n.09",depository_financial_institution.n.01,True,1,0.5207510590553284,0.08164292573928833
+Floodwater covered the grassy bank beside the stream.,bank,A_target_aware,bank.n.01,bank.n.03,False,3,0.5611599683761597,0.00677114725112915
+Floodwater covered the grassy bank beside the stream.,bank,B_definition_only,bank.n.01,bank.n.01,True,1,0.40160930156707764,0.16933944821357727
+Floodwater covered the grassy bank beside the stream.,bank,C_definition_examples,bank.n.01,bank.n.01,True,1,0.5063052177429199,0.14183813333511353
+The printer is connected to a physical port on the computer.,port,A_target_aware,interface.n.04,interface.n.04,True,1,0.7573762536048889,0.2187092900276184
+The printer is connected to a physical port on the computer.,port,B_definition_only,interface.n.04,interface.n.04,True,1,0.3982243239879608,0.2342066764831543
+The printer is connected to a physical port on the computer.,port,C_definition_examples,interface.n.04,interface.n.04,True,1,0.3982243239879608,0.2342066764831543
+Cargo ships unload containers when they arrive at the port.,port,A_target_aware,port.n.01,port.n.01,True,1,0.7117191553115845,0.1587294340133667
+Cargo ships unload containers when they arrive at the port.,port,B_definition_only,port.n.01,port.n.01,True,1,0.44905421137809753,0.11237356066703796
+Cargo ships unload containers when they arrive at the port.,port,C_definition_examples,port.n.01,port.n.01,True,1,0.44905421137809753,0.11237356066703796
+The restaurant served a glass of sweet port after dinner.,port,A_target_aware,port.n.02,port.n.01,False,4,0.6119734644889832,0.07494515180587769
+The restaurant served a glass of sweet port after dinner.,port,B_definition_only,port.n.02,port.n.02,True,1,0.4003138542175293,0.1960403025150299
+The restaurant served a glass of sweet port after dinner.,port,C_definition_examples,port.n.02,port.n.02,True,1,0.4003138542175293,0.1960403025150299
+The mouse hid behind a cupboard when the cat entered.,mouse,A_target_aware,mouse.n.01,mouse.n.04,False,3,0.5269460082054138,0.11798429489135742
+The mouse hid behind a cupboard when the cat entered.,mouse,B_definition_only,mouse.n.01,mouse.n.01,True,1,0.3392404317855835,0.0784006416797638
+The mouse hid behind a cupboard when the cat entered.,mouse,C_definition_examples,mouse.n.01,mouse.n.04,False,2,0.3615191876888275,0.02227875590324402
+The user moves the cursor by sliding the mouse across the desk.,mouse,A_target_aware,mouse.n.04,mouse.n.04,True,1,0.6754926443099976,0.26394450664520264
+The user moves the cursor by sliding the mouse across the desk.,mouse,B_definition_only,mouse.n.04,mouse.n.04,True,1,0.586165726184845,0.43122589588165283
+The user moves the cursor by sliding the mouse across the desk.,mouse,C_definition_examples,mouse.n.04,mouse.n.04,True,1,0.6383985280990601,0.4834586977958679

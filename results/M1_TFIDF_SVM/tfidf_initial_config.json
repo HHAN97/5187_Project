@@ -1,0 +1,13 @@
+{
+    "ngram_range": [
+        1,
+        2
+    ],
+    "min_df": 2,
+    "max_df": 1.0,
+    "lowercase": true,
+    "stop_words": null,
+    "sublinear_tf": true,
+    "norm": "l2",
+    "token_pattern": "\\w+(?:'\\w+)?|[^\\w\\s]"
+}

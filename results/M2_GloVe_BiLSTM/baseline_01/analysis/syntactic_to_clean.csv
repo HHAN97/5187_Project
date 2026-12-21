@@ -1,0 +1,32 @@
+﻿sample_id,class_name,prediction_42,prediction_123,prediction_2026,wrong_runs,always_predicted_clean,normalized_text
+4115,Syntactic,Clean,Clean,Clean,3,True,Ability to collect necessary information for generation of Federal 1099s only at year-end (both manually and per IRS approved file).
+4367,Syntactic,Clean,Clean,Clean,3,True,"Ability to accumulate earnings and deductions on each weekly, bi-weekly, monthly, quarterly, annual, period, or multi-fiscal year basis."
+4669,Syntactic,Clean,Clean,Clean,3,True,Ability to generate multiple work orders from one service request and maintain tracking of the original service requests.
+964,Syntactic,Clean,Clean,Clean,3,True,The system shall provide for password aging.
+212,Syntactic,Clean,Clean,Clean,3,True,"The system shall provide online help, FAQ customer support, and sitemap options for customer support."
+51,Syntactic,Clean,Clean,Clean,3,True,"The response shall contain more than one line of text, so the presence of ASCII CR or ASCII LF characters does not indicate the end of the response."
+304,Syntactic,Clean,Clean,Clean,3,True,"The application shall display the document in each requirements table containing the following columns: ID, Description, Discussion, Links and each column for each custom requirement attribute."
+4826,Syntactic,Clean,Clean,Clean,3,True,Provide the ability to assess fees and collect payments for planning projects. Fees displayed only during processing shall be determined only by the type of project with only the fees applicable to the project type displayed
+4325,Syntactic,Clean,Clean,Clean,3,True,"The software must report status of payroll checks voided, canceled, or outstanding as each aid to bank statement reconciliation."
+4351,Syntactic,Clean,Clean,Clean,3,True,The software must support one-time payments either taxable or non-taxable.
+4879,Syntactic,Clean,Clean,Clean,3,True,Includes and distinguishes county and state fees.
+6032,Syntactic,Clean,Clean,Clean,3,True,Offers multiple language support for global use.
+4088,Syntactic,Clean,Clean,Clean,3,True,Ability to automatically balance encumbrances in expenditure accounts to control accounts and reserve for encumbrance accounts.
+6799,Syntactic,Clean,Clean,Clean,3,True,"Users shall wish to examine time-series data, e.g. stream discharge data, over each user-specified time frame in order to select only those data desired for download. Charting tools in association with the query engine are desirable."
+928,Syntactic,Clean,Clean,Clean,3,True,The GUI shall provide each screen for authorized users to change system mode.
+2394,Syntactic,Clean,Clean,Clean,3,True,"Numerous tasks shall be created only by the following: Task Type - shall be one of Brainstorm, Signup, Schedule, Submit or Assessment Task Title Task Description Task Commencement Date Task Completion Date Task Late Submission Date Details specific to individual tasks"
+4260,Syntactic,Clean,Clean,Clean,3,True,Ability to provide for multiple lines of input per individual requisition.
+1438,Syntactic,Clean,Clean,Clean,3,True,All documents must be retrievable only by the selection of one or more identifiers
+5209,Syntactic,Clean,Clean,Clean,3,True,System shall view commenting interface only for the friends shared items.
+5808,Syntactic,Clean,Clean,Clean,3,True,A user is in the process of reviewing WFD pressure-impact assessments for Lake Ohrid using DIS.
+5725,Syntactic,Clean,Clean,Clean,3,True,"The interfaces with other software components or products, including other systems, utility software, databases, and operating systems"
+4140,Syntactic,Clean,Clean,Clean,3,True,Ability to allow for decentralized payment approval with centralized check printing.
+4490,Syntactic,Clean,Clean,Clean,3,True,Ability to reprint each single W-2 from current or prior year or do mass reprints.
+4215,Syntactic,Clean,Clean,Clean,3,True,Ability for end-users to check expenditures to date against encumbrances and budgets and see results on-line in real time prior to processing each expenditure request.
+4574,Syntactic,Clean,Clean,Clean,3,True,Ability to track post retirement benefit costs and who is eligible.
+792,Syntactic,Clean,Clean,Clean,3,True,CORRECTNESS: The system shall generate each appropriate report about different activities of the lab and shall keep track of each records.
+5012,Syntactic,Clean,Clean,Clean,3,True,The data can be exported to the manager so as to make the system more portable.
+4701,Syntactic,Clean,Clean,Clean,3,True,Ability to automatically schedule tasks to the assigned trade group only at the first available time slot only after the scheduled start date.
+1379,Syntactic,Clean,Clean,Clean,3,True,The software shall accommodate colour scanning and storage of images
+4233,Syntactic,Clean,Clean,Clean,3,True,Ability to allow the selective inactivation or purging of vendor records only by user-defined criteria.
+4762,Syntactic,Clean,Clean,Clean,3,True,Process to transfer issues to GL and to Project module.

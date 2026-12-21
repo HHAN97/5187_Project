@@ -1,0 +1,6 @@
+category,count,percentage
+Single-word,22,0.31
+Very short (<= 3 words),301,4.26
+Short (<= 5 words),532,7.53
+Long (> 100 words),40,0.57
+Very long (> 200 words),10,0.14

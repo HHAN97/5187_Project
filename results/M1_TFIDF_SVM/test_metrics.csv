@@ -1,0 +1,2 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1
+M1 Optimized SVM,0.697,0.5921169903368045,0.5506220635996274,0.5690144688967472,0.6919821756127844

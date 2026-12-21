@@ -1,0 +1,32 @@
+{
+    "variants": [
+        "M4",
+        "Chain",
+        "Dependency"
+    ],
+    "seeds": [
+        42
+    ],
+    "epochs": 1,
+    "batch": 64,
+    "lr": 0.001,
+    "pilot": true,
+    "device": "cpu",
+    "torch": "2.14.1+cpu",
+    "spacy": "3.8.21",
+    "parser": "3.8.0",
+    "features": [
+        "avg_candidate_senses",
+        "polysemy_ratio",
+        "noun_ratio",
+        "verb_ratio",
+        "adjective_ratio",
+        "adverb_ratio",
+        "passive_subject_ratio",
+        "coordination_ratio",
+        "clausal_modifier_ratio"
+    ],
+    "vocabulary": "1baa180780aac6ae",
+    "architecture": "residual_mean_graph_v1",
+    "development_hash": "4ed5dfba8bedd3a2b832b07d190fb2c00e87eb9442b801c40db4194970ac9150"
+}
