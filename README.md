@@ -20,10 +20,10 @@ This project compares six models for detecting ambiguity in English software req
 | M2 | GloVe-BiLSTM | 0.700 | 0.566 ± 0.011 | 0.692 |
 | M3 | M2 with static WordNet sense counts | 0.686 | 0.558 ± 0.013 | 0.686 |
 | M4 | M3 with seven part-of-speech and dependency ratios | 0.695 | 0.548 ± 0.018 | 0.687 |
-| M3+ Full | M3 with context-aware sense uncertainty | 0.691 | 0.547 ± 0.011 | 0.684 |
+| M3+ | M3 with context-aware sense uncertainty | 0.691 | 0.547 ± 0.011 | 0.684 |
 | M4+ | M4 with a dependency graph over BiLSTM states | 0.692 | 0.557 ± 0.016 | 0.687 |
 
-M1 achieved the highest test Macro-F1. Neural scores are averages over three seeds. The ± values show the standard deviation.
+M1 achieved the highest test Macro-F1. Neural scores are averages over three seeds. The ± values show the standard deviation. M3+ refers to the full configuration with all static and contextual features, and M4+ refers to the dependency-graph variant. M3+ and M4+ were trained in different computational environments from M1–M4 and should be compared with their own controls, which are reported in notebook 10.
 
 ## Files
 - [requirements.txt](requirements.txt) — Python dependencies required to run the notebooks.
